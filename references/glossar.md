@@ -1,0 +1,69 @@
+# Glossar Behindertenhilfe Tirol
+
+Stand: 20.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+
+## Grundbegriffe (TTHG)
+
+- Mensch mit Behinderungen (§ 3 lit. a): langfristige körperliche, psychische, intellektuelle Beeinträchtigungen oder Sinnesbeeinträchtigungen, die in Wechselwirkung mit Barrieren an voller, wirksamer, gleichberechtigter Teilhabe hindern können. Immer Plural „Behinderungen“. „Langfristig“ = Dauer über sechs Monate (EB).
+- Teilhabe am gesellschaftlichen Leben (§ 3 lit. b): Leistungen unterstützen beim Überwinden von Barrieren, können Teilhabe aber nicht herstellen; Abgrenzung zu Leistungen der Versorgung, z. B. Pflege nach dem Tiroler Mindestsicherungsgesetz (EB zu §§ 1, 2)
+- Peer-Beraterin (§ 3 lit. c): eigene Betroffenheit und spezifische Ausbildung (EB)
+- Mobile Leistung (§ 3 lit. d): im häuslichen Umfeld, aufsuchend; häusliches Umfeld = grundsätzlich gewöhnlicher Wohnort (EB)
+- Ambulante Leistung (§ 3 lit. e): in einer Einrichtung ohne Wohn- bzw. Übernachtungsmöglichkeit
+- Stationäre Leistung (§ 3 lit. f): in einer Einrichtung mit Wohn- bzw. Übernachtungsmöglichkeit
+- Dienstleisterin (§ 3 lit. g): erbringt Leistungen auf Grundlage einer Rahmenvereinbarung
+- Einrichtung (§ 3 lit. h): örtlich gebundene Anlage für ambulante oder stationäre Leistungen
+- Einkommen (§ 3 lit. i)
+- Leistung (§ 5) ≠ Zuschuss (§ 15)
+- Persönliches Budget (§ 5 Abs. 2): Leistung in Form eines Zuschusses
+- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB)
+- Rechtsanspruch (§ 2 Abs. 3): auf Leistung, nicht auf Ausmaß, bestimmte Dienstleisterin oder Ort
+- Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
+- Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
+- Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
+- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41)
+- Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
+- Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
+- Bedarfs- und Entwicklungsplan (§ 44), Teilhabebeirat (§ 47), Nutzerinnenvertretung, Angehörigenvertretung (§ 48), Schlichtungsstelle (§ 36)
+
+## Begriffe aus Leistungsbeschreibungen
+
+- Nutzerin, Vertretungsbefugte, Kostenträgerin
+- Leistungsvereinbarung (Dienstleisterin – Nutzerin) ≠ Rahmenvereinbarung
+- Begleitschlüssel: Verhältnis Mitarbeiterin : Nutzerin in der konkreten Begleitung; größerer Wert = Mindeststandard, kleinerer = Kalkulationsgröße
+- Personalschlüssel: VZÄ inkl. indirekter Zeiten im Verhältnis zu Nutzerinnen
+- Qualifizierungsgrad (QG), Mindestqualifizierungsgrad, Vollzeitäquivalent (VZÄ)
+- facheinschlägig, Matrix (facheinschlägige Ausbildungen)
+- Sozialpsychiatrische Zusatzqualifikation (100 h)
+- Rahmenbegleitzeiten, Rahmenöffnungszeiten, Einzel-/Gruppensetting
+- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026)
+- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026)
+- Dislozierte Arbeitsplätze: dauerhafte Außenstandorte ambulanter Leistungen (z. B. in Unternehmen)
+- Zusatzleistung: nur gemeinsam mit Hauptleistung (Intensivbegleitung)
+- Co-Trainerschaft der Erziehungsberechtigten (ASS-Förderung)
+- Recovery, Entstigmatisierung, Ziel-Ergebnis-Zyklen (Sozialpsychiatrie)
+- Nachsorge (Berufsvorbereitung – Sozialpsychiatrie)
+- Struktur-, Prozess-, Ergebnisstandards, Mitarbeiterinnengespräch (MAG), Reflexion professioneller Praxis, Abschlussbericht
+- Gewaltschutzkonzept, Interventionsplan, Prävention/Intervention (Anlage 21 zur VO)
+
+## Begriffe aus Verordnungen (Finanzierung)
+
+- Leistungscode, tagsatzfinanziert ≠ stundensatzfinanziert
+- Ganztages-, Halbtages-, Kurzzeitunterbringungs-, Intensivtarif; Sondertarif (dienstleisterinnenspezifisch), erhöhter Tarif (Tagesstruktur, inkl. Fahrtkostenpauschale); Tarifstufen nach Q-Grad (= Qualifizierungsgrad, Anlage Tarife)
+- Platzhaltegebühr, Anwesenheitstag, Wohntarif, Fahrtkostenpauschale, Genehmigungszeitraum
+- Kostenbeitrag aus Einkommen / aus Unterhalt / aus Pflegegeld
+- Kindesunterhalt (Prozentwertmethode), Ehegattinnenunterhalt, Regelbedarf, Existenzminimum
+
+## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
+
+- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
+- Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+## Abkürzungen
+
+- TTHG · UN-BRK · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+
+## Organisation
+
+- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung)
+- Bezirksverwaltungsbehörden (§ 26 TTHG)
+- Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)

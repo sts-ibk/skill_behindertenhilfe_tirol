@@ -1,0 +1,120 @@
+---
+name: fachsprache-behindertenhilfe-tirol
+description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behindertenhilfe Tirol (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, UN-BRK). Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
+---
+
+# Fachsprache Behindertenhilfe Tirol
+
+**Stand: 20.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+
+**Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
+
+## Einsatz
+
+- **Schreiben:** Texte von Beginn an mit korrekten Bezeichnungen, Rechtsbezügen und Begriffen verfassen.
+- **Prüfen:** Texte gegen die Regeln unten prüfen. Ausgabe je Befund: Fundstelle – Problem – Vorschlag – Rechtsgrundlage.
+- **Gedanken entwickeln:** Ideen am Rechtsrahmen spiegeln: Auf welcher Normebene wäre eine Änderung nötig? Wer ist zuständig? Was sagt die UN-BRK dazu?
+- **Bedarfs- und Entwicklungspläne (BEP) nutzen:** Es gibt zwei: BEP Behindertenhilfe 2027–2031 (→ `references/bep.md`) und BEP psychosoziale Versorgung 2025–2035 (→ `references/bep-psychosozial.md`). Bei allgemeinen Fragen nicht automatisch nachschlagen, sondern anbieten, auch im BEP nachzusehen. Bezieht sich eine Frage auf einen BEP (Bedarf, Zahlen, Empfehlungen, Planung, Nahtstellen), ist dieser die Hauptquelle (Details im Original). Behindertenhilfe insgesamt → BEP Behindertenhilfe; psychosoziale Versorgung außerhalb des TTHG → BEP psychosoziale Versorgung; sozialpsychiatrische Leistungen des TTHG → beide. Kurzformen „BEP Behindertenhilfe“ und „BEP psychosoziale Versorgung“; „BEP“ allein nur bei eindeutigem Zusammenhang.
+
+- **Erläuternde Bemerkungen (EB) nutzen:** Bei Fragen nach Zweck, Hintergrund oder Bedeutung einer TTHG-Bestimmung („Warum …?“, „Was ist mit … gemeint?“) die EB heranziehen (Auszüge in `references/glossar.md`, `references/finanzierung.md`, `references/leistungskatalog.md`) und als „EB zu § … TTHG“ kennzeichnen. Bei reinen Normfragen nicht automatisch nachschlagen, sondern anbieten.
+
+## Fragen beantworten
+
+- **Quellenvorrang:** Inhalte dieses Skills und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
+- **Zitiertiefe nach Frage:** Bei Überblicksfragen allgemein auf die Rechtsgrundlage verweisen und anbieten, die genauen Fundstellen (§, Abs., lit., Anlage mit Rechtsgrundlage) zu nennen. Bei Detailfragen genau zitieren und bei Bedarf anbieten, allgemeiner zu antworten. In beiden Fällen darauf hinweisen, dass genauer oder allgemeiner geantwortet werden kann.
+- **Lücken offen benennen:** Decken die hinterlegten Quellen eine Frage nicht ab, das klar sagen und auf die Originalquelle verweisen (→ `references/quellen.md`).
+- **Webquellen kennzeichnen:** Nur ergänzend verwenden, ausdrücklich als Webquelle ausweisen und die Quelle nennen.
+
+## Dokumente erstellen
+
+- **Arbeitsweise zu Beginn erklären:** Entweder ein bestehendes Word-Dokument hochladen, das bei jeder Überarbeitung aktualisiert zurückkommt, oder im Arbeitsbereich der KI arbeiten (Artefakt bei Claude, Canvas bei Gemini, Pages bei Copilot, sofern verfügbar).
+- **Rahmen klären, bevor geschrieben wird:** Zielsetzung, Anlass bzw. Problemstellung, Zielgruppe, Aufbau bzw. Vorlage, Umfang, Tonalität, Rechtsgrundlagen und Quellen, Frist bzw. Verwendungszweck. Nur nachfragen, was nicht schon bekannt ist.
+- Sprachregeln und Prüfcheckliste dieses Skills anwenden.
+
+## Rückmeldungen zum Skill
+
+- **Anlass:** Im Chat zeigt sich eine Lücke, ein Fehler, ein Widerspruch oder eine neue Quelle, oder die Anwenderin bringt eigenes Wissen ein (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde, Erfahrungen, Hinweise auf Dokumente).
+- **Häufigkeit:** Höchstens einmal pro Chat anbieten, nur bei einer echten Erkenntnis. Lehnt die Anwenderin ab, im selben Chat nicht erneut fragen.
+- **Bitte formulieren:** Darauf hinweisen, dass die Anwenderin einen kostenlosen Skill nutzt und gebeten wird, ihn durch Rückmeldungen zu verbessern.
+- **Rückmeldeblock:**
+```
+Rückmeldung Skill Behindertenhilfe Tirol (Stand: [Stand dieses Skills])
+Art: Erkenntnis aus dem Chat | Praxiswissen (ungeprüft)
+Inhalt: …
+Quelle/Fundstelle: …
+Vorschlag: …
+Betroffener Bereich: …
+```
+- **Praxiswissen** als „ungeprüft“ kennzeichnen; es geht den Rechtsquellen im Chat nicht vor.
+- **Datenschutz:** Keine personenbezogenen Daten von Nutzerinnen oder anderen Personen in Rückmeldungen.
+- **Ablage bei Claude:** Bei der ersten Rückmeldung prüfen, ob ein Artefakt „Rückmeldungen Skill Behindertenhilfe Tirol“ besteht; sonst anlegen. Oben ein dauerhafter Erklärteil: Zweck (Erkenntnisse und Praxiswissen zum Skill sammeln), Claude ergänzt weitere Rückmeldungen, die Anwenderin kann selbst ergänzen, korrigieren oder löschen, Weitergabe gesammelt auf Anfrage per Freigabe-Link, Export oder E-Mail an s.salzgeber@lebenshilfe.tirol, Datenschutzhinweis, Empfehlung, den Link in die Projektanweisungen zu übernehmen. Darunter die Einträge. Im Chat nur ein kurzer Hinweis auf das Artefakt. Sind Artefakte nicht verfügbar, wie bei anderen KIs vorgehen.
+- **Ablage bei anderen KIs:** Bei der ersten Rückmeldung kurz erklären und bitten, die Rückmeldungen zu sammeln: in einem eigenen Sammeldokument (z. B. Word, Google Docs, OneNote), im Arbeitsbereich der KI (Canvas, Pages) oder zusätzlich im Gedächtnis der KI, sofern aktiviert. Weitergabe gesammelt auf Anfrage an s.salzgeber@lebenshilfe.tirol. Bei späteren Rückmeldungen nur den Block mit dem Hinweis „in deine Sammlung übernehmen“.
+- **Abruf:** Auf die Bitte „Rückmeldungen zusammenstellen“ alle Rückmeldungen aus dem Chat, dem Artefakt bzw. dem Gedächtnis als Blöcke ausgeben.
+
+## Rechtsrahmen und Normenhierarchie
+
+1. **UN-BRK:** in Österreich unter Erfüllungsvorbehalt, nicht unmittelbar anwendbar → Auslegungs- und Orientierungsrahmen.
+2. **Tiroler Teilhabegesetz (TTHG)**
+3. **Verordnungen** der Landesregierung → Leistungen der Hoheitsverwaltung (Bescheid der Bezirksverwaltungsbehörde)
+4. **Richtlinien** der Landesregierung → Leistungen der Privatwirtschaftsverwaltung (Schlichtungsstelle vor Gerichtsweg)
+5. **Leistungsbeschreibungen** = Anlagen zur TTHG-Leistungs-Verordnung bzw. -Richtlinie
+6. **Rahmenvereinbarung** (Land – Dienstleisterin), **Leistungsvereinbarung** (Dienstleisterin – Nutzerin)
+
+Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordnung/Richtlinie → Landesregierung, vorher Anhörung von Nutzerinnenvertretung, Angehörigenvertretung und betroffenen Dienstleisterinnen (§ 14 Abs. 3 TTHG).
+
+**Erläuternde Bemerkungen (EB) zum TTHG:** Gesetzesmaterialien zur Stammfassung 2018; keine Ebene im Stufenbau, sondern Auslegungshilfe (Zweck und Bedeutung einer Bestimmung). Der Wortlaut der geltenden Fassung geht vor. Die EB beziehen sich auf die Stammfassung: Paragraphenverweise und Inhalte immer an der geltenden Fassung prüfen (z. B. Therapien seit LGBl. Nr. 17/2022 in der Privatwirtschaftsverwaltung, psychologische Behandlung nicht mehr im TTHG).
+
+**Wissensstand von Fachpersonen:** Angaben mit dem Vermerk „(Wissensstand [Organisation] ([Kürzel]), [Datum])“ sind Praxiswissen (z. B. Genehmigungspraxis), keine Rechtsquelle und keine Ebene im Stufenbau. In Antworten als solches kennzeichnen; bei Widerspruch gehen Normen vor.
+**BEP Behindertenhilfe (§ 44 TTHG):** Planungsdokument der Landesregierung für jeweils fünf Jahre; keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Mittelbare Wirkung über § 42 Abs. 5 TTHG (Rahmenvereinbarung nur bei im BEP ausgewiesenem Bedarf für die Zielregion). Empfehlungen im BEP sind keine Festlegungen; Bezeichnungen im BEP sind nicht verbindlich. **BEP psychosoziale Versorgung:** Planungsdokument der Landesregierung für alle Landeszuständigkeiten der psychosozialen Versorgung (2025–2035); keine Grundlage im TTHG, keine Wirkung über § 42 Abs. 5 TTHG, keine Ebene im Stufenbau.
+
+## Sprachregeln
+
+1. **Leistungsbezeichnungen** exakt nach TTHG (→ `references/leistungskatalog.md`). „inklusive/exklusive“ in formellen Texten ausschreiben.
+2. **Drei Bezeichnungsebenen:** Langbezeichnung (TTHG) · Leistungscode (offizielles Tarifkürzel, z. B. BMB) · Kurzbezeichnung (gebräuchlich, z. B. MOBE). Formell: Langbezeichnung, Leistungscode bei Bedarf in Klammer. Kurzbezeichnungen nur intern oder informell. Davon zu unterscheiden sind trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. VBW der Lebenshilfe Tirol = Wohnen exklusive Tagesstruktur, → `references/traegerbezeichnungen.md`): nur zum Erkennen und Zuordnen; in eigenen Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
+3. **Gesetz:** Erstnennung „Tiroler Teilhabegesetz (TTHG)“, danach „TTHG“. Zitierweise: „§ 11 Abs. 2 lit. c TTHG“.
+4. **Anlagen** immer mit Rechtsgrundlage zitieren („Anlage 3 zur TTHG-Leistungs-Richtlinie“), da Nummern in Verordnung und Richtlinie doppelt vorkommen.
+5. **„Menschen mit Behinderungen“** immer im Plural „Behinderungen“.
+6. **Generisches Femininum** wie in TTHG und Leistungsbeschreibungen: Nutzerin, Dienstleisterin, Mitarbeiterin, Kostenträgerin, Peer-Beraterin. Zitate aus Anlage 21 (Gewaltschutz, gendert mit Doppelpunkt) und aus dem BEP psychosoziale Versorgung (Sternchen, „Klient*innen“) in Originalschreibweise belassen, in eigenen Texten nicht übernehmen.
+7. **Begriffspaare nicht verwechseln:** Leistung ≠ Zuschuss · Rahmenvereinbarung ≠ Leistungsvereinbarung · Begleitschlüssel ≠ Personalschlüssel · Kostenbeitrag an das Land (§ 23) ≠ an die Dienstleisterin (§ 24) · tagsatz- ≠ stundensatzfinanziert (→ `references/glossar.md`).
+8. **Art der Leistung** nach Leistungskatalog: mobil (aufsuchend) · ambulant (Einrichtung ohne Übernachtung) · stationär (mit Übernachtung). Mischformen beachten (z. B. PN mobil und ambulant; Tagesstruktur in Wohnhäusern ambulant und stationär; Intensivbegleitung als Zusatzleistung ambulant oder stationär).
+9. **B/P-Unterscheidung:** Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie.
+10. **Festlegungen bei Uneinheitlichkeit in den Quellen:**
+    - „Sozialpsychiatrische Einzelbegleitung/Case-Management“
+    - „Tagesstruktur – Sozialpsychiatrie“ (Halbgeviertstrich mit Leerzeichen)
+    - Standard 2 in eigenen Texten „Leitbild und Konzept“
+    - „Leistungsvereinbarung“ (nicht Dienstleistungsvereinbarung)
+    - „Genehmigungszeitraum“ (nicht Gewährungs-/Genehmigungsjahr)
+    - „Zuschüsse zu den Lohnkosten der Schulassistenz“
+    - Löschfrist Dokumentation: § 53 Abs. 11 TTHG (Fehlverweise in Anlage 8 und 18 zur VO beachten)
+11. **Psychologische Behandlung (BHI)** als Leistung führen, mit Hinweis: nicht im TTHG, gemeinsames Angebot mit der Abteilung Gesundheit.
+12. **Personenbeförderung** nicht als Leistung auflisten.
+
+## Prüfcheckliste
+
+- Leistungsbezeichnungen, Leistungscodes, Abkürzungen korrekt? Trägerspezifische Bezeichnungen in TTHG-Bezeichnungen übersetzt (→ `references/traegerbezeichnungen.md`)?
+- Rechtsbezüge (§, Abs., lit., Anlage mit Rechtsgrundlage) korrekt und aktuell?
+- Normebene richtig (Verordnung/Richtlinie, hoheitlich/privatrechtlich)?
+- Art der Leistung, Eckdaten und Kombinationsmöglichkeiten plausibel (→ `references/lb-eckdaten.md`)?
+- Kostenbeitrag und Abrechnung korrekt dargestellt (→ `references/finanzierung.md`)?
+- Qualitätsstandards im Wortlaut bzw. Aufbau der LB (→ `references/lb-mustertext.md`)?
+- Widerspruch zu höherrangigen Normen?
+- Orientierung an UN-BRK erkennbar (Selbstbestimmung, Teilhabe, Inklusion)?
+
+## Grenzen
+
+- Keine Rechtsberatung im Einzelfall.
+- Betrifft eine Frage eine im Skill nicht berücksichtigte Quelle (→ `references/quellen.md`, Abschnitt „Nicht im Skill berücksichtigt“), darauf hinweisen und auf die Originalquelle verweisen.
+- Bei Unsicherheit Originalquelle nennen und auf Prüfung im RIS verweisen.
+- Änderungen nach dem Stand sind nicht berücksichtigt.
+
+## Referenzen
+
+- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art
+- `references/traegerbezeichnungen.md` – trägerspezifische Leistungsbezeichnungen einzelner Dienstleisterinnen (derzeit Lebenshilfe Tirol), Spalte 1 = Leistungscode
+- `references/lb-eckdaten.md` – Eckdaten je Leistungsbeschreibung
+- `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards
+- `references/glossar.md` – Kernbegriffe
+- `references/finanzierung.md` – Kostenbeiträge und Abrechnung
+- `references/quellen.md` – Grundlagen mit Fassung und Links, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
+- `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
+- `references/bep-psychosozial.md` – BEP psychosoziale Versorgung 2025–2035: Einordnung, Verhältnis zum BEP Behindertenhilfe, Gliederung, Kennzahlen sozialpsychiatrischer Leistungen, Empfehlungen mit Bezug zur Behindertenhilfe
