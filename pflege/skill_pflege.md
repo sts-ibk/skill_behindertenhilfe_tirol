@@ -119,6 +119,9 @@ Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen v
 ## Neue Dienstleisterin in traegerbezeichnungen.md ergänzen
 Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode einreihen; Kürzel und Quelle in der Legende von traegerbezeichnungen.md und in references/quellen.md eintragen; Status hier ergänzen; Stand-Datum aktualisieren.
 
+## Weitergabe
+`zum_weitergeben/` enthält ein ZIP (SKILL.md, references/, quellen/ im Ordner fachsprache-behindertenhilfe-tirol/) und eine Gesamt-Markdown-Datei (SKILL.md und alle references/*.md; Quelltexte nur verlinkt), jeweils mit Stand-Datum im Dateinamen. Erzeugen mit `pflege/build_weitergabe.sh` (aus dem Repo-Hauptordner); nach jeder Skill-Änderung neu erzeugen und mitcommitten.
+
 ## Offene Aufgaben
 - Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Förder, Sucht)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
@@ -126,4 +129,4 @@ Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode ein
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Funktionsadresse für Rückmeldungen festlegen und die persönliche Adresse in SKILL.md (Abschnitt „Rückmeldungen zum Skill“) ersetzen
 - Rückmeldungen periodisch bei den Anwenderinnen anfordern, prüfen und einarbeiten
-- Weitergabeform klären: getrennte md-Dateien oder eine Einzeldatei für andere KIs (offen); README für Empfängerinnen schreiben
+- Weitergabeform testen: ZIP oder Gesamt-Markdown (beide in `zum_weitergeben/`); danach entscheiden; README für Empfängerinnen schreiben
