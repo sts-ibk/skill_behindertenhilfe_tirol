@@ -5,7 +5,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Stand: 20.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Stand: 27.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -20,7 +20,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 ## Fragen beantworten
 
-- **Quellenvorrang:** Inhalte dieses Skills und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
+- **Quellenvorrang:** Inhalte dieses Skills, die in `references/quellen.md` verlinkten Quelltexte und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Kann die KI keine Links öffnen, mit den Inhalten dieses Skills arbeiten und für Details auf den Quelltext-Link verweisen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
 - **Zitiertiefe nach Frage:** Bei Überblicksfragen allgemein auf die Rechtsgrundlage verweisen und anbieten, die genauen Fundstellen (§, Abs., lit., Anlage mit Rechtsgrundlage) zu nennen. Bei Detailfragen genau zitieren und bei Bedarf anbieten, allgemeiner zu antworten. In beiden Fällen darauf hinweisen, dass genauer oder allgemeiner geantwortet werden kann.
 - **Lücken offen benennen:** Decken die hinterlegten Quellen eine Frage nicht ab, das klar sagen und auf die Originalquelle verweisen (→ `references/quellen.md`).
 - **Webquellen kennzeichnen:** Nur ergänzend verwenden, ausdrücklich als Webquelle ausweisen und die Quelle nennen.
@@ -115,6 +115,6 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards
 - `references/glossar.md` – Kernbegriffe
 - `references/finanzierung.md` – Kostenbeiträge und Abrechnung
-- `references/quellen.md` – Grundlagen mit Fassung und Links, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
+- `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
 - `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
 - `references/bep-psychosozial.md` – BEP psychosoziale Versorgung 2025–2035: Einordnung, Verhältnis zum BEP Behindertenhilfe, Gliederung, Kennzahlen sozialpsychiatrischer Leistungen, Empfehlungen mit Bezug zur Behindertenhilfe
