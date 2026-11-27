@@ -18,7 +18,7 @@ Stand: 27.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 3. Status in dieser Datei aktualisieren; references/quellen.md (inkl. Link auf den Quelltext) und Stand-Datum in allen geänderten Skill-Dateien aktualisieren.
 
 ## Quelltexte (`quellen/`)
-- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`.
+- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`, `qualifikationen/`.
 - Dateinamen klein, ohne Umlaute und Leerzeichen, ohne Fassungsangabe (z. B. `leistungs-vo-anlage-09-tagesstruktur.md`); Fassung und Abrufdatum stehen im Dokumentkopf. So bleiben die Links stabil.
 - Neue Fassung: Inhalt derselben Datei ersetzen, nie eine neue Datei anlegen. Frühere Fassungen bleiben in der Git-Historie abrufbar; kein Archivordner nötig.
 - Erste Zeile jeder Datei: Hinweis „Quelltext zum Skill … · aus Word umgewandelt am … · Maßgeblich ist die Originalquelle“.
@@ -52,6 +52,10 @@ Stand: 27.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 ### Planungsdokumente
 - ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md)
 - ✔ BEP psychosoziale Versorgung 2025–2035 (Quelltext: plaene/bep-psychosozial-2025-2035.md; bep-psychosozial.md)
+
+### Qualifikationen
+- ✔ Ausbildungs-/Qualifikationsmatrix, Entwurf 27.11.2026 (Version 0.1, für AG Qualität, nicht beschlossen) (Quelltext: qualifikationen/qualifikationsmatrix.md; qualifikationen.md, glossar.md). Erzeugt aus der normalisierten Excel-Fassung (Blätter Matrix_Zuordnung, Ausbildungen, Vorgaengerausb., abgelehnte Ausb., Fussnoten, Gruppen, Leistungen) mit `pflege/matrix2md.py`; einleitende Anmerkungen und Tabelle „Nicht mehr anerkannte Ausbildungen“ aus der Word-Fassung (nicht in Excel). Nicht übernommen: Versionen, Matrix (Kreuztabelle, Kontrolle: 381 Zellen = 381 Einträge), Matrix_Historie, KI-Protokoll, Prüfungen, Hilf_Fussnoten, Bearbeiternamen. Excel und Word nicht im Repo.
+- Künftig: Word-Fassung von der Seite der Abteilung; bei neuer Fassung Word-Strukturprüfung (W1–W7 laut Kapitel „Datenpflege und -integrität“ der Word-Datei), Quelltext neu erzeugen, Abweichungen zur Vorversion melden. Pflege der Excel weiterhin in Excel (KI-Protokoll, Office.js), nicht hier.
 
 ### Trägerspezifische Bezeichnungen
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
@@ -128,4 +132,5 @@ Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode ein
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Rückmeldungen periodisch bei den Anwenderinnen anfordern, prüfen und einarbeiten
+- Nach Beschluss der Qualifikationsmatrix: Status in quellen.md, qualifikationen.md und SKILL.md anpassen, Quelltext aus der beschlossenen Fassung neu erzeugen
 - Weitergabeform testen: ZIP oder Gesamt-Markdown (beide in `zum_weitergeben/`); danach entscheiden; README für Empfängerinnen schreiben

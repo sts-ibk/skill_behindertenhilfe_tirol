@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 20.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -32,7 +32,7 @@ Stand: 20.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Begleitschlüssel: Verhältnis Mitarbeiterin : Nutzerin in der konkreten Begleitung; größerer Wert = Mindeststandard, kleinerer = Kalkulationsgröße
 - Personalschlüssel: VZÄ inkl. indirekter Zeiten im Verhältnis zu Nutzerinnen
 - Qualifizierungsgrad (QG), Mindestqualifizierungsgrad, Vollzeitäquivalent (VZÄ)
-- facheinschlägig, Matrix (facheinschlägige Ausbildungen)
+- facheinschlägig, Matrix (facheinschlägige Ausbildungen): Ausbildungs-/Qualifikationsmatrix, legt je Leistung die leistungsbezogen facheinschlägige Qualifizierung (100 %, 75 %, 50 %) und die Leitungsbefugnis (LB) fest → qualifikationen.md
 - Sozialpsychiatrische Zusatzqualifikation (100 h)
 - Rahmenbegleitzeiten, Rahmenöffnungszeiten, Einzel-/Gruppensetting
 - Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026)

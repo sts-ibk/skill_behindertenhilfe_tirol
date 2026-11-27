@@ -23,6 +23,9 @@ Stand: 27.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 - Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (§ 44 TTHG), veröffentlicht November 2026 → bep.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/plaene/bep-behindertenhilfe-2027-2031.md)
 - Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, beschlossen von der Landesregierung am 18.02.2025 (keine Grundlage im TTHG) → bep-psychosozial.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/plaene/bep-psychosozial-2025-2035.md)
 
+## Qualifikationen (keine Rechtsnormen)
+- Ausbildungs-/Qualifikationsmatrix Behindertenhilfe Tirol: **Entwurf vom 27.11.2026 (Version 0.1), wird in die AG Qualität eingebracht, nicht beschlossen** → qualifikationen.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/qualifikationen/qualifikationsmatrix.md). Die geltende Fassung veröffentlicht das Land Tirol.
+
 ## Trägerspezifische Bezeichnungen (keine Rechtsnormen)
 - Lebenshilfe Tirol: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 → traegerbezeichnungen.md
 
