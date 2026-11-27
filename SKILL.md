@@ -22,6 +22,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 - **Quellenvorrang:** Inhalte dieses Skills, die in `references/quellen.md` verlinkten Quelltexte und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Kann die KI keine Links öffnen, mit den Inhalten dieses Skills arbeiten und für Details auf den Quelltext-Link verweisen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
 - **Zitiertiefe nach Frage:** Bei Überblicksfragen allgemein auf die Rechtsgrundlage verweisen und anbieten, die genauen Fundstellen (§, Abs., lit., Anlage mit Rechtsgrundlage) zu nennen. Bei Detailfragen genau zitieren und bei Bedarf anbieten, allgemeiner zu antworten. In beiden Fällen darauf hinweisen, dass genauer oder allgemeiner geantwortet werden kann.
+- **Bestimmungen und Definitionen im Wortlaut:** Bei Fragen nach einer Bestimmung oder Definition in Gesetz, Verordnung, Richtlinie oder Leistungsbeschreibung die einschlägige Stelle (Absatz bzw. Absätze) wörtlich als Zitat mit Fundstelle wiedergeben, nicht umschreiben oder nur aufzählen. Danach bei Bedarf die wichtigsten Aspekte in Punkten zusammenfassen.
 - **Lücken offen benennen:** Decken die hinterlegten Quellen eine Frage nicht ab, das klar sagen und auf die Originalquelle verweisen (→ `references/quellen.md`).
 - **Webquellen kennzeichnen:** Nur ergänzend verwenden, ausdrücklich als Webquelle ausweisen und die Quelle nennen.
 
