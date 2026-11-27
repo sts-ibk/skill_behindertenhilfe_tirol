@@ -1,0 +1,129 @@
+# Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
+
+Stand: 27.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+
+## Trennung der Ebenen
+- Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
+- Pflegeebene = `pflege/*` und die Projektanweisungen: Bearbeitungsstatus, Zuordnung zu Skill-Dateien, Projektdateien, offene Aufgaben.
+- Verweise laufen nur von hier auf den Skill, nie umgekehrt. Keine Inhalte doppelt führen: Fassungen und Quellenliste stehen nur in references/quellen.md, Status und Zuordnung nur hier.
+- Im Skill keine Projekt-Dateinamen und keine Arbeitsvermerke verwenden; auf die Quelltexte in `quellen/` (Links in references/quellen.md) und die Originalquelle (RIS bzw. Land Tirol) verweisen. Der Skill verweist nie auf `pflege/`.
+
+## Schreibregeln für die Skill-Dateien
+- Generisches Femininum wie im TTHG (z. B. Nutzerin, Dienstleisterin, Mitarbeiterin, Sachverständige, Bearbeiterin) – auch in den Skill-Dateien selbst, nicht nur in den Texten, die mit dem Skill entstehen. Ausnahme: wörtliche Zitate in Originalschreibweise.
+- Keine Gesamtüberarbeitung: Bestehende Dateien werden nicht auf einmal umgeschrieben. Immer wenn eine md-Datei ohnehin geändert wird, die ganze Datei auf generisches Femininum prüfen und angleichen.
+
+## Ablauf bei neuen Quellen
+1. Betroffene Skill-Dateien und Änderungen kurz auflisten.
+2. Nach Freigabe: Quelltext als Markdown in `quellen/` ablegen (siehe „Quelltexte“), Änderungen in den Skill-Dateien vornehmen und ins Repo committen (Commit-Nachricht: was und warum).
+3. Status in dieser Datei aktualisieren; references/quellen.md (inkl. Link auf den Quelltext) und Stand-Datum in allen geänderten Skill-Dateien aktualisieren.
+
+## Quelltexte (`quellen/`)
+- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`.
+- Dateinamen klein, ohne Umlaute und Leerzeichen, ohne Fassungsangabe (z. B. `leistungs-vo-anlage-09-tagesstruktur.md`); Fassung und Abrufdatum stehen im Dokumentkopf. So bleiben die Links stabil.
+- Neue Fassung: Inhalt derselben Datei ersetzen, nie eine neue Datei anlegen. Frühere Fassungen bleiben in der Git-Historie abrufbar; kein Archivordner nötig.
+- Erste Zeile jeder Datei: Hinweis „Quelltext zum Skill … · aus Word umgewandelt am … · Maßgeblich ist die Originalquelle“.
+- Umwandlung aus Word mit pandoc (`-t gfm`, Bilder entfernen); verschachtelte Tabellen bleiben HTML-Tabellen. Nach der Umwandlung Tabellen (v. a. Beträge) stichprobenartig gegen das Original prüfen.
+- Links im Skill zeigen auf `https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/…`.
+
+## Bearbeitungsstatus
+✔ = eingearbeitet · ◐ = teilweise · ✖ = noch nicht eingearbeitet. In Klammer: Quelltext in `quellen/` und Fundstelle im Skill. Fassungen und Links → references/quellen.md.
+
+### Gesetz
+- ✔ TTHG (Quelltext: gesetz/tthg.md; alle Skill-Dateien)
+
+### Verordnungen
+- ✔ Tarif- und Abrechnungs-Verordnung samt Anlage Tarife (Quelltext: verordnungen/tarif-vo.md, verordnungen/tarife.md; finanzierung.md, leistungskatalog.md). VBl. Tirol Nr. 62/2025 ändert nur § 5 (in Kraft 06.06.2025, im Quelltext enthalten); Anlage Tarife zuletzt VBl. Tirol Nr. 92/2024 = Stand verordnungen/tarife.md
+- ✔ Kostenbeitrags-Verordnung (Quelltext: verordnungen/kostenbeitrags-vo.md; finanzierung.md)
+- ◐ TTHG-Leistungs-Verordnung: Stammtext ✔ (Quelltext: verordnungen/leistungs-vo.md; lb-eckdaten.md, quellen.md) · Anlagen 1–5, 7–21 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlage 6 ✖ (Quelltext vorhanden: verordnungen/leistungs-vo-anlage-06-eltern-kind-gruppe.md)
+- ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (nicht vorhanden)
+- ✖ Arbeitsplatzzuschuss-Verordnung, Aufwertungszahl-Verordnung 2026, Schlichtungsstelle-Verordnung (nicht vorhanden)
+
+### Richtlinien
+- ◐ TTHG-Leistungs-Richtlinie: Stammtext ✖ (nicht vorhanden) · Anlagen 3, 4, 11 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlagen 1, 2, 5–10 ✖ (Quelltexte vorhanden) · Anlage 11 = Anlage 21 zur VO, daher nicht gesondert in quellen/
+- ✔ Kostenbeitrags-Richtlinie (Quelltext: richtlinien/rl-kostenbeitrag.md; finanzierung.md)
+- ✖ Quelltext vorhanden: Sozialpädiatrische Versorgungs-Richtlinie · Persönliches Budget-Richtlinie · Förder-Richtlinie · Sucht-Richtlinie
+- ✔ Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Quelltext: richtlinien/rl-kurzzeit.md; finanzierung.md, glossar.md)
+- ✖ nicht vorhanden: Schulassistenz-Richtlinie · Therapien-Richtlinie (offen, ob noch eigenständig; Ergotherapie, Logopädie, Physiotherapie liegen als Anlagen 8–10 zur TTHG-Leistungs-Richtlinie vor; Therapien für Kinder und Jugendliche in Zentren auch über die Sozialpädiatrische Versorgungs-Richtlinie) · Begleitmaterial Persönliches Budget (Flyer, Infoheft, Leicht Lesen)
+
+### Gesetzesmaterialien
+- ✔ Erläuternde Bemerkungen zum TTHG, Stammfassung 2018 (Quelltext: gesetz/tthg-erlaeuternde-bemerkungen.md; skill.md, glossar.md, finanzierung.md, leistungskatalog.md). OCR-Scan: „§“ fehlt oder erscheint als „S“, „1“ teils als „I“ oder „l“ → Zitate am Original prüfen
+- ✖ Erläuterungen zu späteren TTHG-Novellen (nicht vorhanden)
+
+### Planungsdokumente
+- ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md)
+- ✔ BEP psychosoziale Versorgung 2025–2035 (Quelltext: plaene/bep-psychosozial-2025-2035.md; bep-psychosozial.md)
+
+### Trägerspezifische Bezeichnungen
+- ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
+
+### Erhebungen
+- ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
+
+## Wissensstand von Fachpersonen
+- Standardformulierung für Angaben von Fachpersonen ohne schriftliche Quelle: „(Wissensstand [Organisation] ([Kürzel]), [Datum])“, z. B. „(Wissensstand LHT (sts), 20.11.2026)“. Kennzeichnung je Aussage; Angaben aus Normen nicht vermischen.
+- Im Skill keine vollen Namen, nur Organisation und Kürzel. Kürzel-Zuordnung nur hier: sts – Lebenshilfe Tirol/argeSODiT.
+- Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
+- ✔ Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)
+
+## Aktualisierung der RIS-Quellen
+
+Teil der Pflege. Betrifft nur Rechtsvorschriften im RIS (TTHG und Verordnungen, nur Paragraphen). Bei Verordnungen kann die Änderung auch im Boten für Tirol bzw. Verordnungsblatt (VBl. Tirol) statt im LGBl. kundgemacht sein. Anlagen zur TTHG-Leistungs-Verordnung, Richtlinien und BEP sind im RIS nicht als Text verfügbar und werden manuell gepflegt (erst nach Aufforderung); für die Anlagen zur Verordnung gibt es einen Fassungsabgleich (siehe unten).
+
+### Auslöser
+- Wöchentlich als geplante Aufgabe „RIS-Prüfung Skill Behindertenhilfe Tirol“ (montags 06:47, Push-Benachrichtigung; eingerichtet 20.11.2026; ändert keine Skill-Dateien)
+- Auf Aufforderung, z. B. „Prüfe die RIS-Quellen“
+
+### Ablauf
+1. Prüfen (nur Metadaten): Je Quelle über den RIS-Connector die Angabe „zuletzt geändert durch LGBl. Nr. …“ abfragen und mit der Spalte „Zuletzt geändert durch“ unten vergleichen. Kein Textvergleich.
+2. Keine Änderung: Nur „Zuletzt geprüft“ unten aktualisieren.
+3. Änderung: Inkrafttretensdatum der Novelle feststellen. Alle Paragraphen der Quelle als RTF über ogd.ris.bka.gv.at herunterladen (Dokumentnummern über den Connector, Suche mit law_id), zu einer Word-Datei zusammenführen. Den Quelltext in `quellen/` (Spalte „Quelltext“ unten) vollständig durch die neue Fassung ersetzen, Dokumentkopf (Fassung, Abrufdatum) anpassen und committen. Dateiname bleibt gleich; die bisherige Fassung bleibt in der Git-Historie. Rückfall ohne Domain-Freigabe: Wortlaut über den Connector abrufen.
+4. Dokumentkopf mit maßgeblicher Fassung: „Fassung: zuletzt geändert durch LGBl. Nr. [Nr]/[Jahr] · abgerufen am TT.MM.JJJJ“.
+Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-Datei (inkl. Betragsaufzählungen und Tabellen), die dann mit pandoc in Markdown umgewandelt wird. Anlagen-Dokumente ohne Text nicht mit einlesen. Danach immer Vollständigkeit prüfen: alle Wörter der RIS-Texte müssen im Quelltext vorkommen (Lehre aus 20.11.2026: Absätze ohne Absatznummer wurden anfangs übersehen).
+5. Tabelle unten aktualisieren; Stefan benachrichtigen mit: Quelle, neue LGBl.-Nummer, Inkrafttreten, voraussichtlich betroffene Skill-Dateien.
+6. Änderungen an Skill-Dateien erst nach Freigabe (Ablauf bei neuen Quellen).
+
+### Voraussetzungen
+- Schreibzugriff auf das GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol (GitHub-Connector mit installierter Claude GitHub App)
+- RIS-Connector „RIS Austria“: eigener Connector unter Anpassen → Konnektoren, URL https://ris-austria.caseyjhand.com/mcp (Drittangebot, kann ausfallen; keine offizielle Lösung)
+- Einstellungen → Funktionen: Code-Ausführung und Dateierstellung aktiviert; erlaubte Domain ogd.ris.bka.gv.at (die RIS-Website www.ris.bka.gv.at ist für automatische Zugriffe gesperrt)
+- Geplante Aufgabe: Jeder Lauf startet ohne Gedächtnis an frühere Chats, muss diese Datei lesen und braucht dieselben Connectoren und Funktionen
+- Hinweis: Konsolidierte RIS-Texte sind informativ; verbindlich ist das Landesgesetzblatt
+
+### RIS-Quellen
+| Quelle | Gesetzesnummer | Zuletzt geändert durch | Quelltext | Zuletzt geprüft |
+|---|---|---|---|---|
+| TTHG | 20000709 | LGBl. Nr. 18/2026 | gesetz/tthg.md | 23.11.2026 |
+| Tarif- und Abrechnungs-Verordnung (nur Paragraphen; Anlage 1 Tarife nicht im RIS) | 20000728 | VBl. Tirol Nr. 62/2025 | verordnungen/tarif-vo.md | 23.11.2026 |
+| Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 23.11.2026 |
+| TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 23.11.2026 |
+
+Weitere Verordnungen erst aufnehmen, wenn sie im Skill berücksichtigt sind.
+
+### Anlagen zur TTHG-Leistungs-Verordnung (Abgleich)
+
+Die Anlagen werden von Stefan manuell von PDF in Word umgewandelt; Claude wandelt sie in Markdown um und legt sie in `quellen/verordnungen/` ab; ihr Text wird nicht automatisch ersetzt. Geprüft wird nur, ob jede hochgeladene Anlage zur geltenden Verordnung passt.
+
+- Prüfmerkmal: Kopfzeile der Anlage (Word bzw. Quelltext) „Tir. LGBl. – Kundgemacht am … – Nr. …“ gegen die RIS-Metadaten der jeweiligen Anlage („zuletzt geändert durch LGBl. Nr. …“; im RIS ist jede Anlage ein eigenes Dokument ohne Text).
+- Wöchentlich mitprüfen: Ändert sich die LGBl.-Nummer einer Anlage im RIS, Stefan melden, welche Anlagen neu umzuwandeln sind (Nummer, Titel, neue LGBl.-Nummer, Inkrafttreten). Keine Dateien ändern.
+- Bei neu hochgeladenen Anlagen: Kopfzeile gegen RIS prüfen und Ergebnis melden; passt sie nicht, ist es eine alte Fassung.
+- Anlagen zur TTHG-Leistungs-Richtlinie: nicht im RIS, kein automatischer Abgleich.
+
+| Anlagen | RIS: zuletzt geändert durch | in Kraft seit | Kopfzeile Quelltexte | Zuletzt geprüft |
+|---|---|---|---|---|
+| 1–20 | LGBl. Nr. 32/2026 | 01.05.2026 | Nr. 32 (kundgemacht 30.04.2026) – alle passend | 23.11.2026 |
+| 21 (Gewaltschutz) | LGBl. Nr. 35/2026 | 13.05.2026 | Nr. 35 (kundgemacht 12.05.2026) – passend | 23.11.2026 |
+
+## Dateinamen von Vorlagen
+Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen von Mehrfach-Downloads und bezeichnen keine Version. Namen im Repo: siehe „Quelltexte“.
+
+## Neue Dienstleisterin in traegerbezeichnungen.md ergänzen
+Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode einreihen; Kürzel und Quelle in der Legende von traegerbezeichnungen.md und in references/quellen.md eintragen; Status hier ergänzen; Stand-Datum aktualisieren.
+
+## Offene Aufgaben
+- Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Förder, Sucht)
+- Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
+- Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
+- BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
+- Funktionsadresse für Rückmeldungen festlegen und die persönliche Adresse in SKILL.md (Abschnitt „Rückmeldungen zum Skill“) ersetzen
+- Rückmeldungen periodisch bei den Anwenderinnen anfordern, prüfen und einarbeiten
+- Weitergabeform klären: getrennte md-Dateien oder eine Einzeldatei für andere KIs (offen); README für Empfängerinnen schreiben
