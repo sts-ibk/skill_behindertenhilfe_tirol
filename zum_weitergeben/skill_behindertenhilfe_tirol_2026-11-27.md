@@ -1,0 +1,1396 @@
+---
+name: fachsprache-behindertenhilfe-tirol
+description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behindertenhilfe Tirol (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, UN-BRK). Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
+---
+
+# Fachsprache Behindertenhilfe Tirol
+
+**Stand: 27.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+
+**Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
+
+## Einsatz
+
+- **Schreiben:** Texte von Beginn an mit korrekten Bezeichnungen, Rechtsbezügen und Begriffen verfassen.
+- **Prüfen:** Texte gegen die Regeln unten prüfen. Ausgabe je Befund: Fundstelle – Problem – Vorschlag – Rechtsgrundlage.
+- **Gedanken entwickeln:** Ideen am Rechtsrahmen spiegeln: Auf welcher Normebene wäre eine Änderung nötig? Wer ist zuständig? Was sagt die UN-BRK dazu?
+- **Bedarfs- und Entwicklungspläne (BEP) nutzen:** Es gibt zwei: BEP Behindertenhilfe 2027–2031 (→ `references/bep.md`) und BEP psychosoziale Versorgung 2025–2035 (→ `references/bep-psychosozial.md`). Bei allgemeinen Fragen nicht automatisch nachschlagen, sondern anbieten, auch im BEP nachzusehen. Bezieht sich eine Frage auf einen BEP (Bedarf, Zahlen, Empfehlungen, Planung, Nahtstellen), ist dieser die Hauptquelle (Details im Original). Behindertenhilfe insgesamt → BEP Behindertenhilfe; psychosoziale Versorgung außerhalb des TTHG → BEP psychosoziale Versorgung; sozialpsychiatrische Leistungen des TTHG → beide. Kurzformen „BEP Behindertenhilfe“ und „BEP psychosoziale Versorgung“; „BEP“ allein nur bei eindeutigem Zusammenhang.
+
+- **Erläuternde Bemerkungen (EB) nutzen:** Bei Fragen nach Zweck, Hintergrund oder Bedeutung einer TTHG-Bestimmung („Warum …?“, „Was ist mit … gemeint?“) die EB heranziehen (Auszüge in `references/glossar.md`, `references/finanzierung.md`, `references/leistungskatalog.md`) und als „EB zu § … TTHG“ kennzeichnen. Bei reinen Normfragen nicht automatisch nachschlagen, sondern anbieten.
+
+## Fragen beantworten
+
+- **Quellenvorrang:** Inhalte dieses Skills, die in `references/quellen.md` verlinkten Quelltexte und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Kann die KI keine Links öffnen, mit den Inhalten dieses Skills arbeiten und für Details auf den Quelltext-Link verweisen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
+- **Zitiertiefe nach Frage:** Bei Überblicksfragen allgemein auf die Rechtsgrundlage verweisen und anbieten, die genauen Fundstellen (§, Abs., lit., Anlage mit Rechtsgrundlage) zu nennen. Bei Detailfragen genau zitieren und bei Bedarf anbieten, allgemeiner zu antworten. In beiden Fällen darauf hinweisen, dass genauer oder allgemeiner geantwortet werden kann.
+- **Lücken offen benennen:** Decken die hinterlegten Quellen eine Frage nicht ab, das klar sagen und auf die Originalquelle verweisen (→ `references/quellen.md`).
+- **Webquellen kennzeichnen:** Nur ergänzend verwenden, ausdrücklich als Webquelle ausweisen und die Quelle nennen.
+
+## Dokumente erstellen
+
+- **Arbeitsweise zu Beginn erklären:** Entweder ein bestehendes Word-Dokument hochladen, das bei jeder Überarbeitung aktualisiert zurückkommt, oder im Arbeitsbereich der KI arbeiten (Artefakt bei Claude, Canvas bei Gemini, Pages bei Copilot, sofern verfügbar).
+- **Rahmen klären, bevor geschrieben wird:** Zielsetzung, Anlass bzw. Problemstellung, Zielgruppe, Aufbau bzw. Vorlage, Umfang, Tonalität, Rechtsgrundlagen und Quellen, Frist bzw. Verwendungszweck. Nur nachfragen, was nicht schon bekannt ist.
+- Sprachregeln und Prüfcheckliste dieses Skills anwenden.
+
+## Rückmeldungen zum Skill
+
+- **Anlass:** Im Chat zeigt sich eine Lücke, ein Fehler, ein Widerspruch oder eine neue Quelle, oder die Anwenderin bringt eigenes Wissen ein (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde, Erfahrungen, Hinweise auf Dokumente).
+- **Häufigkeit:** Höchstens einmal pro Chat anbieten, nur bei einer echten Erkenntnis. Lehnt die Anwenderin ab, im selben Chat nicht erneut fragen.
+- **Bitte formulieren:** Darauf hinweisen, dass die Anwenderin einen kostenlosen Skill nutzt und gebeten wird, ihn durch Rückmeldungen zu verbessern.
+- **Rückmeldeblock:**
+```
+Rückmeldung Skill Behindertenhilfe Tirol (Stand: [Stand dieses Skills])
+Art: Erkenntnis aus dem Chat | Praxiswissen (ungeprüft)
+Inhalt: …
+Quelle/Fundstelle: …
+Vorschlag: …
+Betroffener Bereich: …
+```
+- **Praxiswissen** als „ungeprüft“ kennzeichnen; es geht den Rechtsquellen im Chat nicht vor.
+- **Datenschutz:** Keine personenbezogenen Daten von Nutzerinnen oder anderen Personen in Rückmeldungen.
+- **Ablage bei Claude:** Bei der ersten Rückmeldung prüfen, ob ein Artefakt „Rückmeldungen Skill Behindertenhilfe Tirol“ besteht; sonst anlegen. Oben ein dauerhafter Erklärteil: Zweck (Erkenntnisse und Praxiswissen zum Skill sammeln), Claude ergänzt weitere Rückmeldungen, die Anwenderin kann selbst ergänzen, korrigieren oder löschen, Weitergabe gesammelt auf Anfrage per Freigabe-Link, Export oder E-Mail an s.salzgeber@lebenshilfe.tirol, Datenschutzhinweis, Empfehlung, den Link in die Projektanweisungen zu übernehmen. Darunter die Einträge. Im Chat nur ein kurzer Hinweis auf das Artefakt. Sind Artefakte nicht verfügbar, wie bei anderen KIs vorgehen.
+- **Ablage bei anderen KIs:** Bei der ersten Rückmeldung kurz erklären und bitten, die Rückmeldungen zu sammeln: in einem eigenen Sammeldokument (z. B. Word, Google Docs, OneNote), im Arbeitsbereich der KI (Canvas, Pages) oder zusätzlich im Gedächtnis der KI, sofern aktiviert. Weitergabe gesammelt auf Anfrage an s.salzgeber@lebenshilfe.tirol. Bei späteren Rückmeldungen nur den Block mit dem Hinweis „in deine Sammlung übernehmen“.
+- **Abruf:** Auf die Bitte „Rückmeldungen zusammenstellen“ alle Rückmeldungen aus dem Chat, dem Artefakt bzw. dem Gedächtnis als Blöcke ausgeben.
+
+## Rechtsrahmen und Normenhierarchie
+
+1. **UN-BRK:** in Österreich unter Erfüllungsvorbehalt, nicht unmittelbar anwendbar → Auslegungs- und Orientierungsrahmen.
+2. **Tiroler Teilhabegesetz (TTHG)**
+3. **Verordnungen** der Landesregierung → Leistungen der Hoheitsverwaltung (Bescheid der Bezirksverwaltungsbehörde)
+4. **Richtlinien** der Landesregierung → Leistungen der Privatwirtschaftsverwaltung (Schlichtungsstelle vor Gerichtsweg)
+5. **Leistungsbeschreibungen** = Anlagen zur TTHG-Leistungs-Verordnung bzw. -Richtlinie
+6. **Rahmenvereinbarung** (Land – Dienstleisterin), **Leistungsvereinbarung** (Dienstleisterin – Nutzerin)
+
+Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordnung/Richtlinie → Landesregierung, vorher Anhörung von Nutzerinnenvertretung, Angehörigenvertretung und betroffenen Dienstleisterinnen (§ 14 Abs. 3 TTHG).
+
+**Erläuternde Bemerkungen (EB) zum TTHG:** Gesetzesmaterialien zur Stammfassung 2018; keine Ebene im Stufenbau, sondern Auslegungshilfe (Zweck und Bedeutung einer Bestimmung). Der Wortlaut der geltenden Fassung geht vor. Die EB beziehen sich auf die Stammfassung: Paragraphenverweise und Inhalte immer an der geltenden Fassung prüfen (z. B. Therapien seit LGBl. Nr. 17/2022 in der Privatwirtschaftsverwaltung, psychologische Behandlung nicht mehr im TTHG).
+
+**Wissensstand von Fachpersonen:** Angaben mit dem Vermerk „(Wissensstand [Organisation] ([Kürzel]), [Datum])“ sind Praxiswissen (z. B. Genehmigungspraxis), keine Rechtsquelle und keine Ebene im Stufenbau. In Antworten als solches kennzeichnen; bei Widerspruch gehen Normen vor.
+**BEP Behindertenhilfe (§ 44 TTHG):** Planungsdokument der Landesregierung für jeweils fünf Jahre; keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Mittelbare Wirkung über § 42 Abs. 5 TTHG (Rahmenvereinbarung nur bei im BEP ausgewiesenem Bedarf für die Zielregion). Empfehlungen im BEP sind keine Festlegungen; Bezeichnungen im BEP sind nicht verbindlich. **BEP psychosoziale Versorgung:** Planungsdokument der Landesregierung für alle Landeszuständigkeiten der psychosozialen Versorgung (2025–2035); keine Grundlage im TTHG, keine Wirkung über § 42 Abs. 5 TTHG, keine Ebene im Stufenbau.
+
+## Sprachregeln
+
+1. **Leistungsbezeichnungen** exakt nach TTHG (→ `references/leistungskatalog.md`). „inklusive/exklusive“ in formellen Texten ausschreiben.
+2. **Drei Bezeichnungsebenen:** Langbezeichnung (TTHG) · Leistungscode (offizielles Tarifkürzel, z. B. BMB) · Kurzbezeichnung (gebräuchlich, z. B. MOBE). Formell: Langbezeichnung, Leistungscode bei Bedarf in Klammer. Kurzbezeichnungen nur intern oder informell. Davon zu unterscheiden sind trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. VBW der Lebenshilfe Tirol = Wohnen exklusive Tagesstruktur, → `references/traegerbezeichnungen.md`): nur zum Erkennen und Zuordnen; in eigenen Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
+3. **Gesetz:** Erstnennung „Tiroler Teilhabegesetz (TTHG)“, danach „TTHG“. Zitierweise: „§ 11 Abs. 2 lit. c TTHG“.
+4. **Anlagen** immer mit Rechtsgrundlage zitieren („Anlage 3 zur TTHG-Leistungs-Richtlinie“), da Nummern in Verordnung und Richtlinie doppelt vorkommen.
+5. **„Menschen mit Behinderungen“** immer im Plural „Behinderungen“.
+6. **Generisches Femininum** wie in TTHG und Leistungsbeschreibungen: Nutzerin, Dienstleisterin, Mitarbeiterin, Kostenträgerin, Peer-Beraterin. Zitate aus Anlage 21 (Gewaltschutz, gendert mit Doppelpunkt) und aus dem BEP psychosoziale Versorgung (Sternchen, „Klient*innen“) in Originalschreibweise belassen, in eigenen Texten nicht übernehmen.
+7. **Begriffspaare nicht verwechseln:** Leistung ≠ Zuschuss · Rahmenvereinbarung ≠ Leistungsvereinbarung · Begleitschlüssel ≠ Personalschlüssel · Kostenbeitrag an das Land (§ 23) ≠ an die Dienstleisterin (§ 24) · tagsatz- ≠ stundensatzfinanziert (→ `references/glossar.md`).
+8. **Art der Leistung** nach Leistungskatalog: mobil (aufsuchend) · ambulant (Einrichtung ohne Übernachtung) · stationär (mit Übernachtung). Mischformen beachten (z. B. PN mobil und ambulant; Tagesstruktur in Wohnhäusern ambulant und stationär; Intensivbegleitung als Zusatzleistung ambulant oder stationär).
+9. **B/P-Unterscheidung:** Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie.
+10. **Festlegungen bei Uneinheitlichkeit in den Quellen:**
+    - „Sozialpsychiatrische Einzelbegleitung/Case-Management“
+    - „Tagesstruktur – Sozialpsychiatrie“ (Halbgeviertstrich mit Leerzeichen)
+    - Standard 2 in eigenen Texten „Leitbild und Konzept“
+    - „Leistungsvereinbarung“ (nicht Dienstleistungsvereinbarung)
+    - „Genehmigungszeitraum“ (nicht Gewährungs-/Genehmigungsjahr)
+    - „Zuschüsse zu den Lohnkosten der Schulassistenz“
+    - Löschfrist Dokumentation: § 53 Abs. 11 TTHG (Fehlverweise in Anlage 8 und 18 zur VO beachten)
+11. **Psychologische Behandlung (BHI)** als Leistung führen, mit Hinweis: nicht im TTHG, gemeinsames Angebot mit der Abteilung Gesundheit.
+12. **Personenbeförderung** nicht als Leistung auflisten.
+
+## Prüfcheckliste
+
+- Leistungsbezeichnungen, Leistungscodes, Abkürzungen korrekt? Trägerspezifische Bezeichnungen in TTHG-Bezeichnungen übersetzt (→ `references/traegerbezeichnungen.md`)?
+- Rechtsbezüge (§, Abs., lit., Anlage mit Rechtsgrundlage) korrekt und aktuell?
+- Normebene richtig (Verordnung/Richtlinie, hoheitlich/privatrechtlich)?
+- Art der Leistung, Eckdaten und Kombinationsmöglichkeiten plausibel (→ `references/lb-eckdaten.md`)?
+- Kostenbeitrag und Abrechnung korrekt dargestellt (→ `references/finanzierung.md`)?
+- Qualitätsstandards im Wortlaut bzw. Aufbau der LB (→ `references/lb-mustertext.md`)?
+- Widerspruch zu höherrangigen Normen?
+- Orientierung an UN-BRK erkennbar (Selbstbestimmung, Teilhabe, Inklusion)?
+
+## Grenzen
+
+- Keine Rechtsberatung im Einzelfall.
+- Betrifft eine Frage eine im Skill nicht berücksichtigte Quelle (→ `references/quellen.md`, Abschnitt „Nicht im Skill berücksichtigt“), darauf hinweisen und auf die Originalquelle verweisen.
+- Bei Unsicherheit Originalquelle nennen und auf Prüfung im RIS verweisen.
+- Änderungen nach dem Stand sind nicht berücksichtigt.
+
+## Referenzen
+
+- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art
+- `references/traegerbezeichnungen.md` – trägerspezifische Leistungsbezeichnungen einzelner Dienstleisterinnen (derzeit Lebenshilfe Tirol), Spalte 1 = Leistungscode
+- `references/lb-eckdaten.md` – Eckdaten je Leistungsbeschreibung
+- `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards
+- `references/glossar.md` – Kernbegriffe
+- `references/finanzierung.md` – Kostenbeiträge und Abrechnung
+- `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
+- `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
+- `references/bep-psychosozial.md` – BEP psychosoziale Versorgung 2025–2035: Einordnung, Verhältnis zum BEP Behindertenhilfe, Gliederung, Kennzahlen sozialpsychiatrischer Leistungen, Empfehlungen mit Bezug zur Behindertenhilfe
+
+
+---
+
+> **Hinweis zu dieser Gesamtdatei:** Alle Referenzdateien folgen unten als eigene Abschnitte. Verweise wie `references/glossar.md` meinen den Abschnitt mit diesem Dateinamen. Die Quelltexte (Gesetz, Verordnungen, Richtlinien, Pläne) sind in `references/quellen.md` verlinkt.
+
+
+---
+
+## Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (BEP psychosoziale Versorgung) (`references/bep-psychosozial.md`)
+
+Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, Langversion (im Auftrag des Amts der Tiroler Landesregierung, datiert Januar 2025, von der Landesregierung am 18.02.2025 beschlossen, ca. 127 Seiten plus Anhang mit Tabellen). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2023.
+
+### Einordnung
+- Planungsdokument für alle betroffenen Landeszuständigkeiten der psychosozialen Versorgung (Gesundheit, Behindertenhilfe, Kinder- und Jugendhilfe u. a.), nicht nur für die Behindertenhilfe. Planungszeitraum 2025–2035.
+- Keine Grundlage im TTHG: Der BEP psychosoziale Versorgung ist nicht der Bedarfs- und Entwicklungsplan nach § 44 TTHG; § 42 Abs. 5 TTHG (Rahmenvereinbarung nur bei im BEP ausgewiesenem Bedarf) bezieht sich auf den BEP Behindertenhilfe.
+- Keine Rechtsnorm, keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Umsetzung für die Landeszuständigkeiten „nach politischem Auftrag im Rahmen der vorhandenen budgetären Ressourcen“; laufende landesinterne Evaluierung.
+- Erarbeitung: Steuerungsgruppe (Landesdirektion für Gesundheit/Abt. Öffentliche Gesundheit; Abt. Inklusion und Kinder- und Jugendhilfe; Abt. Gesundheitsrecht und Krankenanstalten/Tiroler Gesundheitsfonds), vier Expertise-Gruppen (ambulante; mobile sowie web- und telefonbasierte; stationäre Versorgung; Kinder und Jugendliche) mit je einer Betroffenenvertretung, Resonanz-Expertise-Gruppe; Begleitung durch BDO Health Care Consulting GmbH. Hintergrund: Beirat für psychosoziale Versorgung in Tirol (seit 2017).
+- Empfehlungen sind Prüfaufträge („Prüfung der Möglichkeiten …“), keine Festlegungen. Den Empfehlungen ist jeweils eine Zuständigkeit zugeordnet (Fachabteilungen des Landes, AMS, PVA, Bildungsdirektion u. a.).
+- Koordination der Weiterentwicklung laut Empfehlung: Abteilung Inklusion und Kinder- und Jugendhilfe, Fachbereich psychosoziale Versorgung und Förderungen, in Abstimmung mit der Gruppe Landesdirektion für Gesundheit.
+
+### Verhältnis zum BEP Behindertenhilfe
+- Direkte Überschneidung nur bei den sozialpsychiatrischen Leistungen des TTHG (PN, PABI/PATH, PABV, PWG, PWGG, PWGJ).
+- Die relevanten Empfehlungen des BEP psychosoziale Versorgung sind in Kap. 7 des BEP Behindertenhilfe übernommen (S. 206, mit Original-Nummerierung). Begründungen, Versorgungsanalyse und Daten außerhalb der Behindertenhilfe stehen nur im BEP psychosoziale Versorgung.
+- Zahlen nicht vermischen: BEP psychosoziale Versorgung zählt Klient*innen 2023 je Einrichtung, BEP Behindertenhilfe Nutzerinnen 2019–2024 je Leistung (z. B. PN 2023: 3.205 Klient*innen; BEP Behindertenhilfe PN 2024: 3.371 Nutzerinnen).
+
+### Nutzung
+- Allgemeine Fragen: nicht automatisch nachschlagen; anbieten, auch im BEP psychosoziale Versorgung nachzusehen.
+- Fragen zur psychosozialen Versorgung insgesamt (Krisendienste, Beratungsstellen, Psychiatrie, Rehabilitation, Wohnungslosenhilfe, Versorgung von Kindern und Jugendlichen): BEP psychosoziale Versorgung ist Hauptquelle.
+- Fragen zu sozialpsychiatrischen Leistungen des TTHG: beide Pläne heranziehen; für Planung und Empfehlungen der Behindertenhilfe zuerst BEP Behindertenhilfe (Kap. 6 und 7), für Hintergrund und Versorgungskontext BEP psychosoziale Versorgung (Kap. 6.3.10–6.3.11, 6.4.1, 6.5.3, 7.4–7.7).
+- Mit Kapitel und Seite zitieren. Bezeichnungen und Schreibweise nicht übernehmen, wenn sie vom TTHG oder von den Sprachregeln des Skills abweichen (siehe unten).
+
+### Gliederung (Seite)
+- 1 Einleitung (1) · 2 Zeitgeschichtliche Entwicklung (4) · 3 Demographische/Epidemiologische Entwicklung (7): Bevölkerung, Prävalenz psychischer Erkrankungen, stationäre Aufenthalte in Tiroler Fondskrankenanstalten (14)
+- 4 Rechtliche Grundlagen (15): UN-BRK, UN-Kinderrechtskonvention, Zielsteuerung Gesundheit 2024–2028, ASVG, Unterbringungsgesetz, TTHG (22), Sucht-Richtlinie und Tiroler Suchtkonzept 2022–2032 (25), Tiroler Mindestsicherungsgesetz (26)
+- 5 Planungs- und Strategiepapiere (27): Europäischer Aktionsplan psychische Gesundheit, ÖSG, RSG Tirol, Gesundheitsziele Österreich, Nationale Strategie zur psychischen Gesundheit
+- 6 Strukturen der psychosozialen Versorgung (33), vier Säulen:
+  - web- und telefonbasiert (36): Notruf- und Krisendienste, Beratungsdienste
+  - ambulant (42): Psychosoziale Beratungsstellen, Selbsthilfe, Spitalsambulanzen, Tagesbehandlung, ambulante psychiatrische Rehabilitation, niedergelassener Bereich, Gesund aus der Krise, Tagesstruktur – Sozialpsychiatrie (63), Berufsvorbereitung – Sozialpsychiatrie (68)
+  - mobil (69): Sozialpsychiatrische Einzelbegleitung/Case-Management (69), Betreutes Wohnen für (wohnungslose) Menschen mit psychosozialem Unterstützungsbedarf (75), Home-Treatment für Kinder und Jugendliche (83)
+  - stationär (83): Fondskrankenanstalten, medizinisch-psychiatrische Rehabilitation, Begleitetes Wohnen – Sozialpsychiatrie (PWG, PWGG, PWGJ) (87)
+- 7 Analyse der Versorgungssituation und Empfehlungen (93): Methodik (93) · Übergeordnete Empfehlungen (95) · web- und telefonbasiert (99) · ambulant (101; Empfehlungen 102) · mobil (105; 106) · stationär (108; 109) · Kinder und Jugendliche (110; 113)
+- Impressum (127) · Literaturverzeichnis, Datenquellen, Anhang (Tabellen)
+
+### Kennzahlen zu den sozialpsychiatrischen Leistungen des TTHG (2023, Datenquelle Abt. Inklusion und Kinder- und Jugendhilfe)
+- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.)
+- Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol, pro mente tirol, PSP, start pro mente (S. 63 ff.)
+- Berufsvorbereitung – Sozialpsychiatrie (PABV): 3 Klient*innen, 57 Plätze (ARTIS Innsbruck und Wörgl); Finanzierung durch das Land nur für wenige Plätze (S. 68 f.)
+- Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie (PWG): 116 · inklusive Tagesstruktur (PWGG): 55 · Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (PWGJ): 17 Klient*innen; gesamt 188 Klient*innen, 124 Plätze, 60,85 VZÄ; Dienstleisterinnen pro mente tirol und PSP (S. 87 ff.)
+
+### Empfehlungen mit Bezug zur Behindertenhilfe (Auswahl)
+Übergeordnet (Kap. 7.2):
+- Koordination durch die Abteilung Inklusion und Kinder- und Jugendhilfe; regionale Vernetzung; Ausbau Nahtstellenmanagement (Helferinnenkonferenzen, Leitinstitution, institutionsübergreifendes Case-Management)
+- Übergänge vom Jugend- in den Erwachsenenbereich (Transitionspsychiatrie)
+- Haltung: Recovery-Orientierung, trialogisches Arbeiten, Genesungsbegleitung stärken
+- Hilfe zur Selbsthilfe vor ambulant/mobil vor stationär; mobile Unterstützung in selbstbestimmten Wohnformen als erste Wahl
+- Website „Psychosoziale Angebote Tirol“ (www.psychosoziale-angebote.tirol) weiterführen und bekannter machen
+
+Ambulant (Kap. 7.4.2):
+- Tagesstruktur – Sozialpsychiatrie: Prüfung einer Leistung „Inklusive Arbeit“ für die Sozialpsychiatrie (Nr. 29). Umgesetzt: Inklusive Arbeit gibt es auch für die Sozialpsychiatrie (Leistungscode PIA, → leistungskatalog.md).
+- Zuständigkeit AMS: Bewusstseinskampagne für Arbeitgeberinnen, Ausweitung geförderter Arbeitsplätze
+- Wohnen: abgestufte Wohnprojekte (24-Stunden- bis stundenweise Begleitung) in allen Bezirken; Zugang zu selbstverantworteten Wohnungen mit PN; Angebote für Frauen mit psychischen Erkrankungen von Schwangerschaft bis Wohnen mit Betreuung
+
+Mobil (Kap. 7.5.2), Sozialpsychiatrische Einzelbegleitung/Case-Management:
+- Fortführung bei stationären Aufenthalten; verbindliche Standards für die Zusammenarbeit von Krankenanstalten und mobilen Diensten (Helferinnenkonferenzen, Entlassungsgespräche)
+- Ausbau nach dem Grundsatz „mobil vor stationär“; regionale Verbesserung
+- Abrechenbarkeit mediengestützter Begleitung (Video, Telefon, Chat) zur Sicherung der Kontinuität
+- vereinfachter TTHG-Antrag für die Eintrittsphase (drei bis sechs Monate); einheitliche Handhabung an den Bezirksverwaltungsbehörden (z. B. Nachreichfristen)
+- Schnittstelle Behindertenhilfe und Pflege bei älteren Personen; Recovery-Schulungen für Mitarbeiterinnen der Verwaltung unter Einbezug von Peers
+- Home-Treatment für Erwachsene auf Basis der Evaluierung des Pilotprojekts für Kinder und Jugendliche (Nr. 48)
+
+Kinder und Jugendliche (Kap. 7.7.2), Fachbereich Behindertenhilfe und Kinder- und Jugendhilfe:
+- Krisen-Einrichtung im Bereich des TTHG
+- stationäre sozialpsychiatrische Angebote für unmündige Jugendliche
+- regionalisierter Zugang zur Jugendwohngemeinschaft SPACE (PWGJ); Außenwohnmodell analog zur Kinder- und Jugendhilfe
+- Sozialpsychiatrische Einzelbegleitung/Case-Management auch für Kinder und Jugendliche
+
+### Hinweise zu Bezeichnungen und Fehlern im BEP psychosoziale Versorgung
+- Schreibweise: gendert mit Sternchen (Klient*innen, Dienstleister*innen) und verwendet „Klient*innen“ statt „Nutzerinnen“. In eigenen Texten generisches Femininum und „Nutzerin“ nach TTHG; Zitate in Originalschreibweise belassen.
+- Abweichende Bezeichnungen (nicht übernehmen): „Case Management“ bzw. „CaseManagement“ (richtig: Sozialpsychiatrische Einzelbegleitung/Case-Management) · „Tagesstruktur-Sozialpsychiatrie“ ohne Leerzeichen (richtig: Tagesstruktur – Sozialpsychiatrie) · PATH als „Tagesbetreuung Psychiatrie“, PABI als „Beschäftigungsinitiative“ (Einrichtungsbezeichnungen, keine Leistungsbezeichnungen) · „Vollzeitbetreutes/Teilzeitbetreutes Wohnen“ (Angebotsformen, keine TTHG-Leistungen) · „Begleitetes Wohnen – Sozialpsychiatrie“ als Sammelbegriff für PWG, PWGG und PWGJ (keine eigene Leistung).
+- Nicht verwechseln: „Betreutes Wohnen für (wohnungslose) Menschen mit psychosozialem Unterstützungsbedarf“ (Kap. 6.4.2, Wohnungslosenhilfe) ist keine Leistung nach TTHG.
+- TTHG wird in der Fassung LGBl. Nr. 102/2023 zitiert; maßgeblich ist die aktuelle Fassung (→ quellen.md).
+- Zielgruppe Tagesstruktur – Sozialpsychiatrie (S. 63) verkürzt dargestellt („Erwachsene sowie Jugendliche ab 15 Jahren mit Autismus“); maßgeblich ist Anlage 11 zur TTHG-Leistungs-Verordnung.
+
+
+---
+
+## Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (BEP Behindertenhilfe) (`references/bep.md`)
+
+Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (im Auftrag des Amts der Tiroler Landesregierung, veröffentlicht November 2026, ca. 216 Seiten inkl. Anhang). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2019–2024.
+
+### Einordnung
+- Grundlage § 44 TTHG: Die Landesregierung stellt die Ergebnisse der Planung jeweils für fünf Jahre dar. Grundsätze: mobil vor stationär, berufliche Integration vor Tagesstruktur in Einrichtungen, ausgewogene regionale Verteilung (§ 44 Abs. 2).
+- Keine Rechtsnorm, keine Ebene im Stufenbau, keine Grundlage für Ansprüche.
+- Mittelbare Wirkung: Rahmenvereinbarungen nur, wenn der Bedarf für die Zielregion im BEP ausgewiesen ist (§ 42 Abs. 5 TTHG).
+- Empfehlungen = Ergebnisse von elf Expertise-Gruppen (Nutzerinnen, Angehörige, Dienstleisterinnen, Fördernehmerinnen, Bezirksverwaltungsbehörden), reflektiert durch die Reflexions-Gruppe (Tiroler Monitoringausschuss, Behindertenanwalt, Volksanwaltschaft – Kommission 1), eingeordnet durch die Abteilung Inklusion und Kinder- und Jugendhilfe. Keine verbindlichen Festlegungen.
+
+### Abgrenzung zum BEP psychosoziale Versorgung
+- Zweiter Bedarfs- und Entwicklungsplan des Landes: Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, beschlossen 18.02.2025 (→ bep-psychosozial.md). Kurzformen: „BEP Behindertenhilfe“ und „BEP psychosoziale Versorgung“; „BEP“ allein nur, wenn der Zusammenhang eindeutig ist.
+- Nur der BEP Behindertenhilfe beruht auf § 44 TTHG und wirkt über § 42 Abs. 5 TTHG.
+- Überschneidung bei den sozialpsychiatrischen Leistungen (PN, PABI/PATH, PABV, PWG, PWGG, PWGJ): Kap. 7 (S. 206) übernimmt die relevanten Empfehlungen des BEP psychosoziale Versorgung mit Original-Nummerierung. Begründungen und Versorgungskontext im BEP psychosoziale Versorgung nachschlagen. Zahlen beider Pläne nicht vermischen (unterschiedliche Jahre und Zählweise).
+
+### Nutzung
+- Allgemeine Fragen: nicht automatisch im BEP nachschlagen; anbieten, auch im BEP nachzusehen.
+- Fragen mit Bezug zum BEP (Bedarf, Zahlen, Empfehlungen, Planung, Nahtstellen): BEP ist Hauptquelle; Details im Original nachschlagen, mit Kapitel und Seite zitieren.
+- Leistungsbeschreibungen und Konzepte: Empfehlungen zur betreffenden Leistung (Kap. 6) heranziehen. Bezeichnungen aus dem BEP nicht übernehmen, wenn sie vom TTHG abweichen.
+
+### Gliederung (Seite)
+- 1 Einleitung (1) · 2 Zeitgeschichtliche Entwicklung der Behindertenhilfe in Österreich (4)
+- 3 Rechtliche Grundlagen (6): UN-BRK, UN-Leitlinien zur Deinstitutionalisierung, UN-Kinderrechtskonvention, TTHG
+- 4 Planungs- und Strategiepapiere (18): UN-Nachhaltigkeitsziele, EU-Strategie 2021–2030, Staatenprüfung Österreich 2023, Nationaler Aktionsplan Behinderung, Tiroler Aktionsplan UN-BRK, Gemeindeaktionsplan, BEP psychosoziale Versorgung Tirol 2025–2035
+- 5 Leistungen und Zuschüsse nach TTHG (32): Nutzerinnen, Aufwendungen 2024, genehmigte/abgerechnete Einheiten (mobil, ambulant, stationär), Details je Leistung (38–116: Kurzbeschreibung mit Rechtsgrundlage; Nutzerinnen 2019–2024 nach Geschlecht; 2024 nach Bezirken, Altersgruppen bzw. Umfang), Beratung und Bewusstseinsbildung (117), qualitative Auswertung (121)
+- 6 Empfehlungen (123): Methodik (123) · § 6 Mobile Unterstützungsleistungen (126; Persönliche Assistenz 129) · § 7 Kommunikation und Orientierung (138) · § 9 Pädagogische Förderung (140) · § 10 Tagesstruktur – Wohnen für Kinder und Jugendliche (152) · § 11 Arbeit – Tagesstruktur (156) · § 12 Wohnen (165) · § 15 Zuschüsse (177) · Persönliches Budget (185) · Beratung und Bewusstseinsbildung (187) · Deinstitutionalisierung (192) · Ergänzungen Tiroler Monitoringausschuss (196) · Zusammenfassung aus Sicht der Abteilung (198)
+- 7 Nahtstellen (200): landesintern (Bildungsdirektion, Elementarbildung, Kinder- und Jugendhilfe, Psychosoziale Versorgung, Öffentlichkeitsarbeit, Pflege; Tiroler Aktionsplan, Gemeindeaktionsplan, BEP psychosoziale Versorgung) · extern (Dienstleisterinnen, Bund, Sozialversicherungsträgerinnen) (209)
+- 8 Ausblick durch die Landesrätinnen (212) · Quellenverzeichnis (214) · Anhang: Übersicht über die Dienstleisterinnen (216)
+
+Einordnung jeder Empfehlung durch die Abteilung mit Symbolen: Zuständigkeit (✓ zuständig · ⁓ teilweise/nicht allein · X nicht zuständig) · Umsetzung (✓ in Planung/umgesetzt · ⁓ teilweise) · rechtliche Änderungen nötig (✓) · Beitrag zur Deinstitutionalisierung (✓).
+
+### Kennzahlen
+- Nutzerinnen gesamt: 8.982 (2019) → 9.772 (2024); 2024: 0–19 J. 3.725 · 20–64 J. 5.670 · 65+ J. 377; 52,25 % männlich
+- Aufwendungen 2024: 275,1 Mio. € – Wohnen 73,3 · Mobile Unterstützungsleistungen 69,6 · Arbeit-Tagesstruktur 68,3 · Zuschüsse 22,9 · Pädagogische Förderung 16,4 · Tagesstruktur-Wohnen K&J 9,9 · Therapien 8,6 · Persönliches Budget 4,9 · Kommunikation und Orientierung 1,2
+
+Nutzerinnen je Leistung 2019 → 2024:
+- § 6: Persönliche Assistenz 462 → 557 · Familienunterstützung K&J 310 → 423 · Mobile Begleitung 957 → 1.039 · Sozialpsych. Einzelbegleitung/Case-Management 2.765 → 3.371
+- § 7: Unterstützte Kommunikation 73 → 165 · Begleitung Sehbehinderungen/Blindheit 30 → 59 · Dolmetschleistungen 110 → 116
+- § 9: Einzelförderung ASS 82 → 96 · Gruppenförderung ASS 60 → 40 · Förderung im häuslichen Umfeld 50 → 59 · Mobile Frühförderung 638 → 883 · Mobile Förderung ab 6 957 → 1.003 · Hausunterricht 36 → 37 · Eltern-Kind-Gruppe 24 → 20
+- § 10: Tagesbetreuung K&J 228 → 211 · Internat 105 → 55 · Vollzeitbegl. Wohnen K&J inkl. TS – SP 24 → 24
+- § 11: Berufsvorbereitung 252 → 243 · Tagesstruktur 1.456 → 1.295 · Intensivbegleitung 78 → 87 · Tagesstruktur – SP 1.180 → 1.208 · Berufsvorbereitung – SP 7 → 4 · TS in Wohnhäusern 188 → 258 · Inklusive Arbeit 56 → 158 · PA am Arbeitsplatz 24 → 103
+- § 12: Wohnen exkl. BV 80 → 55 · Begl. Wohnen in WG 20 → 13 · Wohnen exkl. TS 778 → 721 · Begl. Wohnen exkl. TS – SP 112 → 120 · Begl. Wohnen inkl. TS – SP 84 → 90
+- § 15: Arbeitsplatzzuschüsse 461 → 481 · Ersatz von Fahrtkosten 597 → 579 · Sonstige Zuschüsse 1.364 → 1.355 · Schulassistenz und Integrationsgruppen: abweichender Zeitraum, Werte im Original
+
+### Wichtigste Empfehlungen aus Sicht der Abteilung (S. 198)
+- Bedarfsmeldestelle: primäre Anlaufstelle bleiben die Bezirksverwaltungsbehörden; Prüfung, ob eingemeldete Daten übergeordnet für regionale Planung gesammelt werden können
+- Flexibilität und Kombination von Leistungen: Übersicht der bereits kombinierbaren Leistungen; Lücken in der Arbeitsgruppe Leistungsbeschreibungen unter Einbindung von Nutzerinnen diskutieren
+- Beratung: Prüfung der Einbeziehung von Peers ergänzend zur Beratung durch die Bezirksverwaltungsbehörden (§ 21 TTHG)
+- Persönliche Assistenz: Kernstück der Deinstitutionalisierung; Bundesprojekt „Harmonisierung von Persönlicher Assistenz“; Pilotprojekte für psychische Erkrankungen und Lernschwierigkeiten (laut BEP ab Herbst 2025)
+- Persönliches Budget: interne Evaluierung läuft
+- Psychische Krisen: primär Sozialversicherung und Krankenanstalten; Behindertenhilfe erst bei dauerhafter, wesentlicher Beeinträchtigung (nicht bei erstmaliger Krise bzw. im ersten Jahr der Erkrankung); Arbeitsgruppe wird eingerichtet
+- Deinstitutionalisierung: Ausbau mobiler Angebote, Persönlicher Assistenz, Persönlichem Budget und alternativer Wohnformen fortführen
+- Informationsmanagement (bestehende Möglichkeiten des TTHG bekannter machen) · Bewusstseinsbildung (§ 22 TTHG; Gespräche mit Abteilung Öffentlichkeitsarbeit über Kampagne)
+
+### Hinweise zu Bezeichnungen und Fehlern im BEP
+- Abweichende Bezeichnungen (nicht übernehmen, TTHG verbindlich): „Einzel-/Gruppenförderung für Menschen mit Autismus“ (TTHG: … mit Autismus-Spektrum-Störungen) · „Begleitung von Menschen mit Sehbehinderung oder Blindheit“ (TTHG: Sehbehinderungen) · „Fahrtkostenerstattung“ (TTHG § 17: Ersatz von Fahrtkosten)
+- Kapitelüberschrift „Persönliches Budget (§ 15 Abs. 2)“ im Empfehlungsteil: ungenau – § 15 Abs. 2 ist die Ermächtigung für die Persönliches Budget-Richtlinie; Grundlage des persönlichen Budgets ist § 5 Abs. 2 TTHG (Zuschussart § 15 Abs. 1 lit. f)
+
+
+---
+
+## Finanzierung: Kostenbeiträge und Abrechnung (`references/finanzierung.md`)
+
+Stand: 20.11.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019.
+
+### Kostenbeitrag an das Land Tirol (§ 23 TTHG)
+
+**Kostenbeitrag = (Einkommen oder Unterhalt) + Pflegegeld**
+
+- Einkommen des Menschen mit Behinderungen; bei keinem oder geringem Einkommen (bis Geringfügigkeitsgrenze) Unterhalt der Unterhaltspflichtigen (i. d. R. Eltern)
+- monatlich, nur für tatsächlich in Anspruch genommene Leistungen; kaufmännisch auf ganze Euro gerundet
+- 13. und 14. Gehalt bleiben unberücksichtigt
+- Unterhaltspflichtigen bleibt das Existenzminimum
+- Vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3
+
+| Leistung (§ 23 Abs. 1) | Einkommen | Unterhalt | Pflegegeld |
+|---|---|---|---|
+| a) Tagesbetreuung für Kinder und Jugendliche | 30 %, max. 60 € | 1/3, max. 60 € | 25 % |
+| b) Internat | 80 %, max. 170 € | 2/3, max. 170 € | 70 % |
+| c) Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie | 80 %, max. 170 € | 2/3, max. 170 € | 70 % |
+| d) Berufsvorbereitung | 30 % | 1/3 | 25 % |
+| e) Tagesstruktur | 30 % | 1/3 | 25 % |
+| f) Wohnen exklusive Berufsvorbereitung | 80 % | 2/3 | 80 % |
+| g) Begleitetes Wohnen in einer Wohngemeinschaft | 40 % | 1/3 | 30 % |
+| h) Wohnen exklusive Tagesstruktur | 80 % | 2/3 | 80 % |
+| i) Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | 40 % | 1/3 | 30 % |
+| j) Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | 40 % | 1/3 | 30 % |
+
+Nicht kostenbeitragspflichtig nach § 23 u. a.: Tagesstruktur – Sozialpsychiatrie, Berufsvorbereitung – Sozialpsychiatrie, Tagesstruktur in Wohnhäusern, Intensivbegleitung, Inklusive Arbeit.
+
+#### Sonderregeln
+- **Halbtägige Leistungen** (a, d, e): Werte halbiert
+- **Tagesstruktur + Mobile Begleitung:** Kostenbeitrag TS aus Einkommen 40 %, berechnet vom Einkommen über dem Existenzminimum; kein Kostenbeitrag für die Mobile Begleitung
+- **Tagesbetreuung/BV/TS + Internat oder Wohnen (b, f, g, h):** nur Kostenbeitrag für Wohn- bzw. Internatsleistung
+- **Einkommen über Existenzminimum** als Bemessungsgrundlage auch bei g, i, j
+- Taschen- oder Ausbildungsgelder in TS/BV ohne Sozialversicherung zählen nicht als Einkommen
+
+### Kostenbeitrag an die Dienstleisterin (§ 24 TTHG)
+
+Grundlage: Kostenbeitrags-Richtlinie, Fassung 23.10.2019, in Kraft seit 01.11.2019 (ersetzt Fassung 10.07.2018).
+
+- bei Mobilen Unterstützungsleistungen nach § 6 Abs. 2 lit. a–d TTHG: Persönliche Assistenz (PA), Familienunterstützung für Kinder und Jugendliche, Mobile Begleitung (MOBE), Sozialpsychiatrische Einzelbegleitung/Case-Management (PN)
+- von der Dienstleisterin direkt eingehoben, vom Tarif abgezogen
+- **entfällt**, wenn daneben eine kostenbeitragspflichtige Leistung nach § 23 in Anspruch genommen wird
+
+#### Gemeinsame Bestimmungen (§ 1 Richtlinie)
+- Kostenbeitrag **pro Stunde**, auf Basis des genehmigten Stundenausmaßes
+- nur für tatsächlich in Anspruch genommene Leistungen
+- 13. und 14. Gehalt bleiben unberücksichtigt
+- aus Einkommen: max. 10 % des Einkommens für die pro Monat genehmigten Stunden
+- nach Abzug verbleibt jedenfalls Existenzminimum (§ 291a EO) + 100 €
+- aus Pflegegeld: Bemessungsgrundlage = tatsächlicher Auszahlungsbetrag; regelmäßige, dauerhafte Kosten für rechtmäßig aus Pflegegeld bezahlte Dienstleistungen Befugter abziehbar (Rechnungsbelege + Zahlungsnachweise)
+- kaufmännisch auf zwei Dezimalstellen gerundet
+- unter 0,50 € keine Vorschreibung
+
+#### Leistungsspezifische Festlegungen (§ 2 Richtlinie)
+
+| Leistung (§ 6 Abs. 2 TTHG) | max. aus Einkommen | max. aus Pflegegeld | Stundenobergrenze für Berechnung |
+|---|---|---|---|
+| lit. a–c: PA, Familienunterstützung für Kinder und Jugendliche, MOBE | 10 % | 60 % | 250 h/Monat |
+| lit. d: Sozialpsychiatrische Einzelbegleitung/Case-Management (PN) | 10 % | 40 % | 32 h/Monat |
+
+Berechnung pro Stunde nach Formeln in § 2 der Kostenbeitrags-Richtlinie (abhängig vom genehmigten Stundenausmaß) → bei Detailfragen Originaldokument.
+
+### Auslegungshinweise aus den Erläuternden Bemerkungen (EB)
+
+EB zur Stammfassung 2018: Auslegungshilfe, der Wortlaut der geltenden Fassung geht vor.
+
+- Kostenbeitrag gleichzeitig mit der Gewährung vorschreiben; bei Änderung des Leistungsausmaßes anpassen.
+- Für mobile Leistungen im Kinder- und Jugendbereich wird bewusst kein Kostenbeitrag vorgeschrieben.
+- Tagesstruktur – Sozialpsychiatrie: kein Kostenbeitrag (unregelmäßige Inanspruchnahme, Verwaltungsaufwand); stattdessen Kostenbeitrag für Sozialpsychiatrische Einzelbegleitung/Case-Management (heute an die Dienstleisterin nach § 24).
+- Geringes Einkommen aus Erwerbstätigkeit wird entlastet (Anreiz zur Erwerbstätigkeit); aus anderen Einkunftsarten (z. B. Unterhaltszahlungen) ist ein Kostenbeitrag zu leisten. Kostenbeitrag aus Unterhalt (von der im gemeinsamen Haushalt lebenden Unterhaltspflichtigen, die Naturalunterhalt leistet) nur, wenn der Mensch mit Behinderungen kein Einkommen oder nur Einkommen bis zur Geringfügigkeitsgrenze aus anderen Einkunftsarten als Erwerbstätigkeit hat.
+- Härtefälle (§ 23 TTHG, in den EB Abs. 7): Ermessen, den Kostenbeitrag nach eingehender Prüfung zu reduzieren oder von der Vorschreibung abzusehen, z. B. Alleinerziehende bei unbekanntem Aufenthalt, Tod oder Unkenntnis des anderen Elternteils, ausständige Unterhaltszahlungen, Exekutionen, mehrere Menschen mit Behinderungen im gleichen Haushalt. Hohe finanzielle Belastung allein ist kein Härtefall.
+- Persönliches Budget: Bestimmungen über Beitragsverpflichtungen sinngemäß anwenden.
+- Rückstände (§ 25): umfassen auch nicht oder zu gering vorgeschriebene Kostenbeiträge; Anrechnung auf Zuschüsse statt Exekution möglich; Übergang auf den Nachlass.
+- Fahrtkosten (§ 17): nur objektiv (zur Inanspruchnahme nötig) und subjektiv (individuell auf Transport angewiesen) notwendige Kosten; keine gesetzliche Mindestentfernung; Mindestgrenze 10 € monatlich (§ 17 Abs. 3 lit. c) wegen Zumutbarkeit und Verwaltungsaufwand.
+
+### Erprobung (Schnuppern) und Kurzzeitunterbringung
+- **Kurzzeitunterbringung** (Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung): Förderung im Rahmen der Privatwirtschaftsverwaltung zur Entlastung pflegender und betreuender Angehöriger (§ 1); nachrangig zu Zuschüssen des Bundes über das Sozialministeriumservice an pflegende Angehörige (Bundespflegegeld ab Stufe 3, bei Demenz und bei Minderjährigen ab Stufe 1; Präambel).
+- **Kurzzeitunterbringung – Voraussetzungen (§ 2):** Betreuung und Pflege zu Hause durch Angehörige seit mind. sechs Monaten vor Antragstellung, ganztags oder „teilzeit“ (neben Kindergarten, Schule, Tagesstruktur u. Ä.); Pflegegeldbezug; Hauptbetreuungsperson verhindert (Urlaub, Krankenhausaufenthalt, Kur, Schulung oder andere wichtige Gründe); Erbringung in einer ambulanten oder stationären Einrichtung für Menschen mit Behinderungen.
+- **Kurzzeitunterbringung – Umfang (§ 3):** stationär höchstens 28 Tage, ambulant höchstens 20 Tage je Kalenderjahr, innerhalb dieses Rahmens kombinierbar; Abrechnung als Tagsatz direkt mit der Dienstleisterin im Nachhinein.
+- **Kurzzeitunterbringung – Höhe und Kostenbeitrag (§ 4):** Förderhöhe entspricht der Tarifgenehmigung des Landes Tirol. Kostenbeitrag für die tatsächlich in Anspruch genommenen Tage in sinngemäßer Anwendung des § 23 TTHG, berechnet nach der Kostenbeitrags-Verordnung; bereits zu zahlende Kostenbeiträge für laufende Leistungen werden berücksichtigt.
+- **Kurzzeitunterbringung – Verfahren (§ 5):** schriftlicher Antrag bei der nach dem Hauptwohnsitz zuständigen Bezirksverwaltungsbehörde, im Voraus (bei tagesstrukturierender Leistung für deren Genehmigungszeitraum, sonst für ein Kalenderjahr) oder spätestens sechs Monate nach der Inanspruchnahme. Unterlagen, soweit nicht bereits vorgelegt: Geburtsurkunde, Staatsbürgerschaftsnachweis, rechtskräftiger Pflegegeldbescheid bzw. -urteil, aktueller Einkommensnachweis (auch der Unterhaltspflichtigen). Verpflichtungen: Rückzahlung bei verschwiegenen Umständen oder unwahren Angaben; Änderungen binnen zwei Wochen anzeigen; Überprüfung der widmungsgemäßen Verwendung ermöglichen. Ermittlungsverfahren wie bei anderen Leistungen; kein Rechtsanspruch (§ 2 Abs. 3 TTHG sinngemäß); schriftliche Entscheidung der Bezirksverwaltungsbehörde, örtliche Zuständigkeit nach § 26 Abs. 5 TTHG sinngemäß.
+- **Erprobung:** kein Kostenbeitrag. Genehmigungspraxis je Jahr: Tagesstruktur (BATH/BATI) 20 Tage, Wohnen exklusive Tagesstruktur (BWH/BWHI) bis 28 Tage (jeweils 4 Wochen); bei anderen Leistungen vermutlich ähnlich; für die Leistungen der Sozialpsychiatrie offen (Wissensstand LHT (sts), 20.11.2026)
+- Keine Platzhaltegebühr bei Erprobung oder Kurzzeitunterbringung (§ 3 Tarif- und Abrechnungs-Verordnung); Schnuppern in anderen Einrichtungen zählt bei TS, BV und TS in Wohnhäusern als Abwesenheit für die Platzhaltegebühr (§ 5 Abs. 1)
+### Abrechnung (Tarif- und Abrechnungs-Verordnung)
+
+#### Tagsatzfinanziert
+- Ganztages-, Halbtages- (= ½), Kurzzeitunterbringungs- (+10 %), Intensivtarif (ab Pflegegeld Stufe 5)
+- **Platzhaltegebühr** 80 %, solange Platz nicht vergeben; nicht bei Kurzzeitunterbringung oder Schnuppern
+- **Anwesenheitstag:** ganz ab 5 h durchgehend, halb ab 2,5 h
+- **TS, BV, TS in Wohnhäusern:** Platzhaltegebühr max. 35 Werktage (70 halbe) je Genehmigungsjahr; Fahrtkostenpauschale bei notwendiger Beförderung (TS, BV)
+- **Tagesstruktur – Sozialpsychiatrie:** nur Halbtageseinheiten; kürzere Anwesenheiten zusammenrechenbar
+- **Wohnen, Tagesstruktur–Wohnen für K&J:** Wohntarif nur bei Nacht in der Einrichtung; Platzhaltegebühr max. 100 Tage in 12 Monaten
+
+#### Stundensatzfinanziert
+- Tarif = 60 Betreuungsminuten; mind. 30 Min., danach 15-Minuten-Takt
+- Mobile Leistungen ohne Gruppentarif: bei Gruppen aliquot
+- UK, Begleitung Sehbehinderung/Blindheit, ASS-Förderungen, Förderung im häuslichen Umfeld, Mobile Frühförderung, Mobile Förderung ab 6, Inklusive Arbeit: Vernetzungsgespräche (mind. 30 Min.) und bei K&J bis zu 2 h Elterngespräche je 12 Monate auch in Abwesenheit verrechenbar
+ 
+### Tarife (Anlage zur Tarif- und Abrechnungs-Verordnung)
+
+Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“, VBl. Tirol Nr. 92/2024 (kundgemacht 26.09.2024). Gültig ab 01.01.2024; erhöhter Tarif Tagesstruktur ab 01.07.2024. Ob spätere Tarifanpassungen existieren, ist nicht geprüft → bei Fragen zu aktuellen Beträgen darauf hinweisen und auf das RIS verweisen.
+
+- S = Stundensatz, TS = Tagsatz
+- Tarif gestaffelt nach Qualifizierungsgrad (Q-Grad); angegeben sind nur die in der Anlage vorgesehenen Stufen
+- Mobile Frühförderung: Sondertarif (in Klammern), bedingt durch dienstleisterinnenspezifische Gründe
+- Tagesstruktur und Tagesstruktur intensiv: erhöhter Tarif (in Klammern) beinhaltet eine tägliche Fahrtkostenpauschale von 25,40 €
+- PWGI: Sondertarif, bedingt durch dienstleisterinnenspezifische Gründe
+- Kein Tarif in der Anlage: Ergotherapie, Logopädie, Physiotherapie, Psychologische Behandlung, Hausunterricht, Tagesbetreuung für Kinder und Jugendliche, Internat
+
+| Leistung | Code | Art | Tarif in € nach Q-Grad |
+|---|---|---|---|
+| Persönliche Assistenz | BB | S | 0 %: 50,50 |
+| Familienunterstützung für Kinder und Jugendliche | BFE | S | 30 %: 67,90 |
+| Mobile Begleitung | BMB | S | 75 %: 77,80 · 80 %: 78,40 · 85 %: 79,10 · 90 %: 80,00 · 95 %: 80,40 · 100 %: 81,50 |
+| Sozialpsychiatrische Einzelbegleitung/Case-Management | PN | S | 90 %: 90,60 · 95 %: 91,40 · 100 %: 92,20 |
+| Unterstützte Kommunikation | BSG | S | 100 %: 102,90 |
+| Begleitung von Menschen mit Sehbehinderungen oder Blindheit | BBG | S | 80 %: 161,10 · 85 %: 161,60 · 90 %: 162,20 · 95 %: 162,80 · 100 %: 163,60 |
+| Dolmetschleistungen | BGD | S | 100 %: 70,00 |
+| Einzelförderung für Menschen mit Autismus-Spektrum-Störungen | BEF | S | 100 %: 118,60 |
+| Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen | BGF | S | 100 %: 79,00 |
+| Förderung im häuslichen Umfeld | BHF | S | 100 %: 113,20 |
+| Mobile Frühförderung | BKFF | S | 85 %: 111,20 (128,20) · 90 %: 111,80 (128,90) · 95 %: 112,50 (129,90) · 100 %: 113,20 (130,50) |
+| Mobile Förderung für Kinder und Jugendliche ab dem 6. Lebensjahr ¹ | BKJF | S | 100 %: 113,20 |
+| Eltern-Kind-Gruppe | BKEK/BKEL | S | 100 %: 65,60 |
+| Intensivbegleitung | BIB | S | 100 %: 36,80 |
+| Inklusive Arbeit | BIA/PIA | S | 80 %: 95,20 · 85 %: 95,80 · 90 %: 96,60 · 95 %: 97,60 · 100 %: 98,50 |
+| Persönliche Assistenz am Arbeitsplatz | BBA | S | 30 %: 67,90 |
+| Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie | PWGJ | TS | 100 %: 339,20 |
+| Berufsvorbereitung | BABV | TS | 75 %: 147,80 · 80 %: 149,40 · 85 %: 150,80 · 90 %: 152,60 · 95 %: 154,50 · 100 %: 156,20 |
+| Tagesstruktur | BATH | TS | 70 %: 121,00 (146,40) · 75 %: 122,10 (147,50) · 80 %: 123,30 (148,70) · 85 %: 124,30 (149,70) · 90 %: 125,20 (150,60) · 95 %: 126,30 (151,70) · 100 %: 127,30 (152,70) |
+| Tagesstruktur intensiv | BATI | TS | 70 %: 157,30 (182,70) · 75 %: 158,70 (184,10) · 80 %: 160,30 (185,70) · 85 %: 161,60 (187,00) · 90 %: 162,80 (188,20) · 95 %: 164,20 (189,60) · 100 %: 165,50 (190,90) |
+| Tagesstruktur – Sozialpsychiatrie (allgemein) ² | PABI | TS | 70 %: 58,00 · 75 %: 58,50 · 80 %: 59,10 · 85 %: 59,70 · 90 %: 60,10 · 95 %: 60,70 · 100 %: 61,10 |
+| Tagesstruktur – Sozialpsychiatrie (ASS) ² | PATH | TS | 90 %: 357,50 · 95 %: 360,60 · 100 %: 364,00 |
+| Berufsvorbereitung – Sozialpsychiatrie | PABV | TS | 100 %: 57,38 |
+| Tagesstruktur in Wohnhäusern | BTW | TS | 70 %: 114,80 · 75 %: 115,90 · 80 %: 116,60 · 85 %: 117,80 · 90 %: 118,70 · 95 %: 119,60 · 100 %: 120,60 |
+| Tagesstruktur in Wohnhäusern intensiv | BTWI | TS | 70 %: 149,20 · 75 %: 150,70 · 80 %: 151,60 · 85 %: 153,10 · 90 %: 154,30 · 95 %: 155,50 · 100 %: 156,80 |
+| Wohnen exklusive Berufsvorbereitung | BVW | TS | 75 %: 152,50 · 80 %: 154,40 · 85 %: 155,80 · 90 %: 157,60 · 95 %: 159,40 · 100 %: 160,90 |
+| Begleitetes Wohnen in einer Wohngemeinschaft | BWG | TS | 75 %: 140,60 · 80 %: 141,70 · 85 %: 143,10 · 90 %: 144,30 · 95 %: 145,60 · 100 %: 146,50 |
+| Wohnen exklusive Tagesstruktur | BWH | TS | 70 %: 232,90 · 75 %: 235,00 · 80 %: 236,70 · 85 %: 238,80 · 90 %: 240,60 · 95 %: 242,90 · 100 %: 244,70 |
+| Wohnen exklusive Tagesstruktur intensiv | BWHI | TS | 70 %: 302,80 · 75 %: 305,50 · 80 %: 307,70 · 85 %: 310,40 · 90 %: 312,80 · 95 %: 315,80 · 100 %: 318,10 |
+| Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | PWG | TS | 100 %: 87,00 |
+| Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | PWGG | TS | 100 %: 173,80 |
+| Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie intensiv | PWGI | TS | 100 %: 225,90 (Sondertarif) |
+
+¹ In der Anlage als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“ bezeichnet; verbindlich ist die Bezeichnung nach TTHG.
+² Eine Leistungsbeschreibung (Anlage 11 zur VO) mit zwei Varianten: PABI = Sozialpsychiatrie allgemein (Begleitschlüssel 1 : 6 im Jahresschnitt, Mindest-QG 70 %), PATH = Menschen mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %). Der Code PATH ist in Anlage 11 genannt; PABI ergibt sich aus der Q-Grad-Staffel der Tarif-Anlage (ab 70 % bzw. ab 90 %).
+
+
+---
+
+## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
+
+Stand: 20.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+
+### Grundbegriffe (TTHG)
+
+- Mensch mit Behinderungen (§ 3 lit. a): langfristige körperliche, psychische, intellektuelle Beeinträchtigungen oder Sinnesbeeinträchtigungen, die in Wechselwirkung mit Barrieren an voller, wirksamer, gleichberechtigter Teilhabe hindern können. Immer Plural „Behinderungen“. „Langfristig“ = Dauer über sechs Monate (EB).
+- Teilhabe am gesellschaftlichen Leben (§ 3 lit. b): Leistungen unterstützen beim Überwinden von Barrieren, können Teilhabe aber nicht herstellen; Abgrenzung zu Leistungen der Versorgung, z. B. Pflege nach dem Tiroler Mindestsicherungsgesetz (EB zu §§ 1, 2)
+- Peer-Beraterin (§ 3 lit. c): eigene Betroffenheit und spezifische Ausbildung (EB)
+- Mobile Leistung (§ 3 lit. d): im häuslichen Umfeld, aufsuchend; häusliches Umfeld = grundsätzlich gewöhnlicher Wohnort (EB)
+- Ambulante Leistung (§ 3 lit. e): in einer Einrichtung ohne Wohn- bzw. Übernachtungsmöglichkeit
+- Stationäre Leistung (§ 3 lit. f): in einer Einrichtung mit Wohn- bzw. Übernachtungsmöglichkeit
+- Dienstleisterin (§ 3 lit. g): erbringt Leistungen auf Grundlage einer Rahmenvereinbarung
+- Einrichtung (§ 3 lit. h): örtlich gebundene Anlage für ambulante oder stationäre Leistungen
+- Einkommen (§ 3 lit. i)
+- Leistung (§ 5) ≠ Zuschuss (§ 15)
+- Persönliches Budget (§ 5 Abs. 2): Leistung in Form eines Zuschusses
+- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB)
+- Rechtsanspruch (§ 2 Abs. 3): auf Leistung, nicht auf Ausmaß, bestimmte Dienstleisterin oder Ort
+- Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
+- Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
+- Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
+- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41)
+- Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
+- Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
+- Bedarfs- und Entwicklungsplan (§ 44), Teilhabebeirat (§ 47), Nutzerinnenvertretung, Angehörigenvertretung (§ 48), Schlichtungsstelle (§ 36)
+
+### Begriffe aus Leistungsbeschreibungen
+
+- Nutzerin, Vertretungsbefugte, Kostenträgerin
+- Leistungsvereinbarung (Dienstleisterin – Nutzerin) ≠ Rahmenvereinbarung
+- Begleitschlüssel: Verhältnis Mitarbeiterin : Nutzerin in der konkreten Begleitung; größerer Wert = Mindeststandard, kleinerer = Kalkulationsgröße
+- Personalschlüssel: VZÄ inkl. indirekter Zeiten im Verhältnis zu Nutzerinnen
+- Qualifizierungsgrad (QG), Mindestqualifizierungsgrad, Vollzeitäquivalent (VZÄ)
+- facheinschlägig, Matrix (facheinschlägige Ausbildungen)
+- Sozialpsychiatrische Zusatzqualifikation (100 h)
+- Rahmenbegleitzeiten, Rahmenöffnungszeiten, Einzel-/Gruppensetting
+- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026)
+- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026)
+- Dislozierte Arbeitsplätze: dauerhafte Außenstandorte ambulanter Leistungen (z. B. in Unternehmen)
+- Zusatzleistung: nur gemeinsam mit Hauptleistung (Intensivbegleitung)
+- Co-Trainerschaft der Erziehungsberechtigten (ASS-Förderung)
+- Recovery, Entstigmatisierung, Ziel-Ergebnis-Zyklen (Sozialpsychiatrie)
+- Nachsorge (Berufsvorbereitung – Sozialpsychiatrie)
+- Struktur-, Prozess-, Ergebnisstandards, Mitarbeiterinnengespräch (MAG), Reflexion professioneller Praxis, Abschlussbericht
+- Gewaltschutzkonzept, Interventionsplan, Prävention/Intervention (Anlage 21 zur VO)
+
+### Begriffe aus Verordnungen (Finanzierung)
+
+- Leistungscode, tagsatzfinanziert ≠ stundensatzfinanziert
+- Ganztages-, Halbtages-, Kurzzeitunterbringungs-, Intensivtarif; Sondertarif (dienstleisterinnenspezifisch), erhöhter Tarif (Tagesstruktur, inkl. Fahrtkostenpauschale); Tarifstufen nach Q-Grad (= Qualifizierungsgrad, Anlage Tarife)
+- Platzhaltegebühr, Anwesenheitstag, Wohntarif, Fahrtkostenpauschale, Genehmigungszeitraum
+- Kostenbeitrag aus Einkommen / aus Unterhalt / aus Pflegegeld
+- Kindesunterhalt (Prozentwertmethode), Ehegattinnenunterhalt, Regelbedarf, Existenzminimum
+
+### Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
+
+- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
+- Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+### Abkürzungen
+
+- TTHG · UN-BRK · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+
+### Organisation
+
+- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung)
+- Bezirksverwaltungsbehörden (§ 26 TTHG)
+- Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
+
+
+---
+
+## Eckdaten der Leistungsbeschreibungen (`references/lb-eckdaten.md`)
+
+Stand: 20.11.2026.
+
+VO = TTHG-Leistungs-Verordnung (LGBl. Nr. 32/2026) · RL = TTHG-Leistungs-Richtlinie Anlagennummern gibt es in VO und RL doppelt → immer mit Rechtsgrundlage zitieren. BS = Begleitschlüssel · QG = (Mindest-)Qualifizierungsgrad · SP-ZQ = sozialpsychiatrische Zusatzqualifikation 100 h (Unterstützerinnen und Leitung)
+
+| Anl. | Leistung (Code) | Art | Zielgruppe | Setting | Rahmenbegleitzeit | BS | QG | Besonderheiten |
+|---|---|---|---|---|---|---|---|---|
+| RL 3 | Mobile Begleitung (BMB) | mobil | Erw. und Jugendl. ab 16 | Einzel | max. 75 h/Monat | 1:1 | 75 % | Überschreitung im Einzelfall |
+| RL 4 | Sozialpsych. Einzelbegleitung/Case-Management (PN) | mobil und ambulant | Erw. und Jugendl. ab 16, psych. Erkrankung | Einzel | stundenweise, i. d. R. wöchentlich | 1:1 | 90 % | SP-ZQ; Recovery |
+| VO 1 | Einzelförderung ASS (BEF) | ambulant | K&J mit ASS bis 18 | Einzel | max. 50 h/Jahr | 1:1 | 100 % | Co-Trainerschaft der Erziehungsberechtigten; Fußnote „aurea next“ |
+| VO 2 | Gruppenförderung ASS (BGF) | ambulant | K&J mit ASS bis 18 | Gruppe | max. 50 h/Jahr | 1:2–1:3 | 100 % | nur zusätzlich zu BEF |
+| VO 3 | Förderung im häuslichen Umfeld (BHF) | mobil | K&J mit ASS bis 18 | Einzel | max. 250 h/Jahr | 1:1 | 100 % | Transfer Einzel-/Gruppenförderung |
+| VO 4 | Mobile Frühförderung (BKFF) | mobil | Geburt bis Schuleintritt (max. Ende Okt. 1. Schuljahr) | Einzel | max. 104 h/Jahr | 1:1 | 85 % | QG-Berechnung: 75 % für VZÄ in Ausbildung; Vorschule ≠ Schuleintritt |
+| VO 5 | Mobile Förderung ab 6 (BKJF) | mobil | ab Schuleintritt bis 18, ggf. bis Ausbildungsende | Einzel | max. 208 h/Jahr | 1:1 | 100 % |  |
+| VO 7 | Vollzeitbegl. Wohnen K&J inkl. TS – SP (PWGJ) | stationär | 14–21 (Ausnahme ab 12), bei Aufnahme minderjährig | Gruppe | 7 Tage, 24 h; wacher Nachtdienst | 8–22: 1:2–1:5; 22–8: 1:8–1:10 | 100 % | SP-ZQ; Dauer- max. 5, Übergangsgruppe max. 7 Plätze |
+| VO 8 | Berufsvorbereitung (BABV) | ambulant | i. d. R. 14–25, Schulpflicht beendet | Einzel und Gruppe | 25–35 h/Woche | 1:1–1:6 | 75 % | Schnuppern; Fehlverweis § 58 Abs. 9 |
+| VO 9 | Tagesstruktur (BATH/BATI) | ambulant | Erwachsene (Schnuppern ab 16) | Einzel/Gruppe | 25–35 h/Woche, 8–17 Uhr | 1:3–1:6 | 70 % | max. 15 Plätze |
+| VO 10 | Intensivbegleitung (BIB) | Zusatzleistung, ambulant oder stationär | höchster Begleitbedarf, ≥ 2 Kriterien, Facharztbefund | Einzel | mind. 10 h/Woche; max. 24 (TS/BV), 36 (Wohnen), 60 (kombiniert) | 1:1 | 100 % | mind. 6 Monate; zu Internat, BV, TS, TS in Wohnhäusern, Wohnen exkl. TS; in der Praxis vereinzelt auch zu BVW (BIB-Erhebung argeSODiT, Datenstand 2024); Standards der Hauptleistung |
+| VO 11 | Tagesstruktur – SP (PABI/PATH) | ambulant | Erw. psych. Erkrankung; Autismus ab 15 | Gruppe | 25–35 h/Woche | SP 1:6 (Jahresschnitt); ASS 1:2 | SP 70 %; ASS 90 % | SP-ZQ; max. 30 Plätze (mind. 5 disloziert) |
+| VO 12 | Berufsvorbereitung – SP (PABV) | ambulant, mobil (Nachsorge) | Erw. psych. Erkrankung | Gruppe | i. d. R. 12 (max. 18) Monate, max. 33 h/Woche | – | – | Finanzierung AMS/PVA; keine Landesstandards; Nachsorge bis 5 Jahre |
+| VO 13 | Tagesstruktur in Wohnhäusern (BTW/BTWI) | ambulant und stationär | Erwachsene (Schnuppern ab 16) | Einzel und Gruppe | 35 h/Woche, 8–17 Uhr | 1:3–1:6 | 70 % | nur mit Wohnen exkl. TS |
+| VO 14 | Inklusive Arbeit (BIA/PIA) | mobil | BIA: ab 13, hoher Bedarf; PIA: Autismus ab 13 | Einzel | max. 15 h/Monat | 1:1 | 80 % | erster Arbeitsmarkt |
+| VO 15 | Persönliche Assistenz am Arbeitsplatz (BBA) | mobil | ab 13, nur mit Inklusiver Arbeit | Einzel | gedeckelt durch Beschäftigungsausmaß | 1:1 | 30 % | Tätigkeiten i. d. R. ohne Ausbildung |
+| VO 16 | Wohnen exkl. Berufsvorbereitung (BVW) | stationär | Jugendl./junge Erw. in BV (+3 Monate) | Gruppe | 60–65 h/Woche; wacher Nachtdienst | 7–22: 1:6–1:8; 22–7: 1:12–1:15 | 75 % | max. 15 Plätze; Schnuppern |
+| VO 17 | Begleitetes Wohnen in einer WG (BWG) | stationär | Erwachsene, keine Vollzeitbegleitung nötig | Gruppe | 20–30 h/Woche | 1:3–1:5 | 75 % | max. 5 Plätze; Schnuppern |
+| VO 18 | Wohnen exkl. Tagesstruktur (BWH/BWHI) | stationär | Erwachsene; Jugendl. in BV | Einzel/Gruppe | 133–143 h/Woche; Nachtdienst | 6–22: 1:2–1:6; 22–6: 1:12 | 70 % | max. 12 Plätze, Wohngruppe max. 6; Schnuppern, Kurzzeit; Fehlverweis § 53 Abs. 9 |
+| VO 19 | Begl. Wohnen exkl. TS – SP (PWG) | stationär | Erw. psych., Teilzeitbegleitung | Gruppe | bis 25 h/Woche | max. 1:5 | 100 % | max. 5 Plätze |
+| VO 20 | Begl. Wohnen inkl. TS – SP (PWGG) | stationär | Erw. psych., massive Einschränkungen | Gruppe | max. 70 h/Woche, 8–21 Uhr | max. 1:5 | 100 % | Dauer- max. 5, Übergang max. 7; max. 2 Gruppen |
+
+VO 21 = Qualitätsstandard Gewaltschutz (LGBl. Nr. 35/2026), gilt für alle VO-Leistungen. RL 11 = Handlungsleitlinie Umgang mit Gewalt für RL-Leistungen.
+
+Stammtext der VO (§§ 1–3, zuletzt geändert durch LGBl. Nr. 35/2026): § 1 legt in den Anlagen 1–20 Beschreibungen (§ 14 Abs. 1 lit. a bis g TTHG) und Qualitätsstandards (§ 14 Abs. 1 lit. h TTHG) fest, in Anlage 21 den Qualitätsstandard Gewaltschutz. § 2 Abs. 1: Die Dienstleisterin erbringt die Leistungen unter den Rahmenbedingungen der jeweiligen Leistungsbeschreibung. § 2 Abs. 2: Sie setzt die allgemeinen und leistungsspezifischen Qualitätsstandards der Anlagen 1–21 um; für Standard 1 „Infrastruktur“ gilt bei nach § 41 TTHG betriebsbewilligten Einrichtungen eine Übergangsfrist bis 31.12.2030, in begründeten Ausnahmefällen kann die Landesregierung die Frist verlängern. § 2 Abs. 3: Die Einhaltung der Qualitätsstandards ist auf Aufforderung der Landesregierung zu bestätigen. § 3: Inkrafttreten mit Ablauf des Tages der Kundmachung.
+
+Noch nicht vorliegend: VO 6 sowie alle übrigen RL-Anlagen.
+
+
+---
+
+## Mustertext Leistungsbeschreibung (`references/lb-mustertext.md`)
+
+Grundlage: Anlagen zur TTHG-Leistungs-VO (LGBl. Nr. 32/2026) und TTHG-Leistungs-RL (Stand 02.11.2026). Text ohne Markierung = in den LB (weitgehend) identisch. [LEISTUNGSSPEZIFISCH: …] = Text weicht ab → lb-eckdaten.md. [VARIANTE …] = Textblock nur in bestimmten LB.
+
+### 1. Leistungsbeschreibung (Gerüst)
+
+Kopf: Anlage [Nr.] – [Leistung] · [Leistung] – [Leistungscode] (§ … TTHG)
+
+1.1 Definition – Standardeinstieg: „Im Rahmen der Leistung „[Leistung]“ werden für [Zielgruppe] … angeboten.“ 1.2 Zielgruppe – oft mit Ausschlüssen (psychiatrische Hauptdiagnose außer ASS, akute Suchtproblematik) und Schnuppern ab 16 1.3 Ziele 1.4 Prinzipien und Grundsätze A) Allgemein gültig (Kernbestand): Individuelle Bedarfsorientierung · Hilfe zur Selbsthilfe · Ressourcenorientierung und Empowerment · Begegnung auf Augenhöhe · Selbstbestimmung; je nach LB zusätzlich Partizipation oder Wahlfreiheit B) Leistungsspezifisch [VARIANTE Sozialpsychiatrie] normalisierender Umgang mit der Erkrankung (Entstigmatisierung) · Recovery Orientierung¹ · niederschwelliger Zugang/Beziehungsaufbau; Begleitung über phasenhaften Verlauf · ggf. Sichere Erlebensräume schaffen · Multiprofessionalität und Interdisziplinarität [VARIANTE Wohnen] Wahrung der Privatsphäre und Intimsphäre 1.5 Methodik der fachlichen Arbeit – „Die methodische Arbeit richtet sich nach dem Stand der in Betracht kommenden Wissenschaften.“ 1.6 Art der Leistungserbringung – mobil / ambulant / stationär; ggf. „Probeweise Inanspruchnahme der Leistung (Schnuppern) [und Kurzzeitunterbringung] möglich“ 1.7 Inhalt und Tätigkeit – „Die [Begleitung/Leistung] erfolgt bedarfsorientiert, basierend auf dem aktuellen, fachlichen Konzept der jeweiligen Dienstleisterin.“ · [VARIANTE SP: „Abhängig von den aktuellen psychosozialen Fähigkeiten wird die Leistung in Ziel-Ergebnis-Zyklen entsprechend angepasst.“] · „Die Leistung beinhaltet folgende Kerntätigkeiten:“ · Setting · Ort („… bzw. außerhalb im Rahmen von Außenaktivitäten“) 1.8 Rahmenbegleitzeiten [und Rahmenöffnungszeiten] 1.9 Kombinationsmöglichkeiten mit anderen Leistungen der Behindertenhilfe – gegliedert nach Leistungsgruppen; Standardeinschränkung: „nur für eine Übergangsphase beim Eintritt in die (stationäre) Einrichtung [bzw. beim Austritt] im Ausmaß von einem Monat (in besonders komplexen Fällen verlängerbar)“
+
+¹ Recovery wird als Fachbegriff in der Selbsthilfebewegung Psychiatrieerfahrener verwendet. Er beschreibt die Wiedergesundung als höchst individuellen langjährigen Prozess, in dem das Ziel nicht völlige Symptomfreiheit ist, sondern ein bestmögliches Gleichgewicht und eine gelungene Lebensgestaltung. Diese Entwicklung ist für jeden möglich und erfordert Selbstbestimmung (auch dem Behandlungssystem gegenüber), fördernde zwischenmenschliche Beziehungen, soziale Integration und Problemlösungskompetenz.
+
+### 2. Qualitätsstandards
+
+Im Folgenden werden nur die für diese Leistung relevanten Qualitätsstandards beschrieben.
+
+[VARIANTE Intensivbegleitung] Zusatzleistung → es gelten die Qualitätsstandards der Hauptleistungen; leistungsspezifisch nur Begleitschlüssel 1 : 1 und QG 100 %. [VARIANTE Berufsvorbereitung – Sozialpsychiatrie] Keine Landesstandards; Festlegung und Überprüfung durch AMS und PVA.
+
+#### 2.1 Strukturstandards
+
+##### Standard 1: Infrastruktur
+
+**Beschreibung:**
+
+[VARIANTE ambulant/stationär]
+
+Die Infrastruktur der Einrichtung ist auf die Zielgruppe und das Angebotsspektrum abgestimmt. Die Einrichtung ist mit öffentlichen Verkehrsmitteln gut erreichbar. Die Dienstleisterin schafft und erhält eine Infrastruktur, die eine Unterstützung der Nutzerinnen im Rahmen des jeweiligen Angebotes möglich macht.
+
+[VARIANTE mobil]
+
+Für mobile Leistungen schafft die Dienstleisterin die räumlichen Voraussetzungen für administrative Tätigkeiten der Mitarbeiterinnen und die Beratung von Nutzerinnen und Angehörigen bzw. Vertretungsbefugten. Sie werden so gestaltet, dass sich die Nutzerinnen darin orientieren können.
+
+[VARIANTE ambulant/stationär]
+
+Für ambulante und stationäre Leistungen werden die Räumlichkeiten entsprechend ihres Zwecks mit betriebsnotwendigen Mitteln, zeit- und bedarfsgerecht ausgestattet und instandgehalten. Sie werden so gestaltet, dass sich die Nutzerinnen darin orientieren können. Für Mitarbeiterinnen werden die für die jeweiligen Tätigkeiten notwendigen Räumlichkeiten vorgesehen.
+
+[VARIANTE ambulant, teils stationär]
+
+Bei ambulanten Leistungen können für Außenaktivitäten von einzelnen oder mehreren Personen Standorte (z.B. Unternehmen) außerhalb der Einrichtung genutzt werden. Wenn die Aktivitäten auf Dauer (mehr als drei Monate) angelegt sind und regelmäßig an fixen Standorten stattfinden ([z.B. disloziertes Arbeitsteam in einem Unternehmen / dislozierte Arbeitsplätze]), so ist das in der Betriebsbewilligung festzuhalten bzw. bei laufender Bewilligung dem Land zu melden. Bei der Wahl dieser externen Standorte ist auf deren Zweckmäßigkeit sowie auf den Bedarf der jeweils begleiteten Nutzerinnen zu achten.
+
+**Ziele:**
+
+- Bewegungssicherheit für Nutzerinnen und Mitarbeiterinnen
+- Gestaltung der Räume zur Umsetzung des Konzeptes
+- Entsprechende Ausstattung für die jeweilige Zielgruppe
+- Erhöhung bzw. Beibehaltung der Selbstständigkeit der Nutzerinnen
+- Sicherung von Privatsphäre und Schutz vor Gewalt
+
+**Kriterien für die Erfüllung:**
+
+- Alle Standorte einer Dienstleisterin sind entsprechend dem Bedarf der Zielgruppe geplant und ausgeführt. Sie entsprechen im Hinblick auf ihren Verwendungszweck den notwendigen bautechnischen Erfordernissen, insbesondere des Brandschutzes, der Hygiene, der Gesundheit, der Nutzungssicherheit und der Barrierefreiheit; dabei ist insbesondere auf die ÖNORM B 1600 Barrierefreies Bauen - Planungsgrundlagen, in der jeweils gültigen Fassung, Bedacht zu nehmen.
+- [VARIANTE stationär Wohnen] Ist die Einrichtung in einer Wohnanlage situiert, so hat diese barrierefrei zu sein. Wurde die Wohnanlage entsprechend den Kriterien des anpassbaren Wohnraumes (im Sinne der Verordnung über die technischen Bauvorschriften) errichtet, so ist der Qualitätsstandard diesbezüglich als erfüllt anzusehen. Sofern der Bedarf an Barrierefreiheit eintritt, ist diese umgehend sicherzustellen und darf die bis dato fehlende Barrierefreiheit kein Ablehnungsgrund für die weitere Unterstützung bzw. eine Aufnahme sein.
+- Die Standorte sollen mit öffentlichen Verkehrsmitteln einfach und barrierefrei erreichbar sein.
+- Die Räumlichkeiten von [Standorten / Einrichtungen] sind bedarfsgerecht für Nutzerinnen und Mitarbeiterinnen ausgestattet[:]
+- [LEISTUNGSSPEZIFISCH: Raumstandards, z. B. Höchstplätze, m² pro Platz, Einzelzimmer, Badezimmer, Wohnküche/Gemeinschaftsraum, Inklusionsverhältnis 40 : 60, eigene Zimmer- und Haustürschlüssel, Mitarbeiterinnenzimmer getrennt; jeweils für neue und bestehende Einrichtungen]
+
+##### Standard 2: Leitbild & Konzept
+
+**Beschreibung:**
+
+Jede Dienstleisterin verfügt über ein Leitbild und ein Konzept zu den angebotenen Leistungen. Hierbei werden folgende Punkte schriftlich festgehalten:
+
+Leitbild:
+
+Grundwerte
+
+Konzept:
+
+Ziele
+
+Zielgruppe(n)
+
+Angebot
+
+Methoden
+
+[VARIANTE ambulant/stationär, nicht BEF/BGF: Mitbestimmungsstrukturen für Nutzerinnen]
+
+Die Dienstleisterin stellt sicher, dass das Leitbild und das Konzept in allen Leistungsbereichen entsprechend umgesetzt werden. Falls notwendig, wird das Konzept bereichs- oder leistungsspezifisch adaptiert.
+
+Das Konzept wird regelmäßig nach dem Stand der in Betracht kommenden Wissenschaften aktualisiert und überarbeitet.
+
+Das Leitbild und das Konzept liegen in barrierefreier Form auch für die Nutzerinnen vor und dienen Nutzerinnen und Mitarbeiterinnen als Orientierung über die Grundwerte und die Angebote der Dienstleisterin.
+
+Das Leitbild und das Konzept sind öffentlich zugänglich.
+
+Die Inhalte des Leitbildes und des Konzeptes entsprechen den Zielen der UN-Behindertenrechtskonvention.
+
+**Ziele:**
+
+- Klarstellen der Grundwerte und des Angebotes nach außen und innen
+- Sicherstellen der Transparenz
+- Sicherstellen der Umsetzung der konzeptionellen Grundlagen nach dem aktuellen Stand des Wissens
+- Erleichterung der Reflexion über die Tätigkeit
+- Basis für externe und interne Evaluation
+
+**Kriterien für die Erfüllung:**
+
+- Jede Dienstleisterin verfügt über ein Leitbild und ein Konzept.
+- Das Leitbild und das Konzept stimmen mit den Zielen der UN-Behindertenrechtskonvention überein.
+- Das Leitbild und das Konzept sind den Mitarbeiterinnen bekannt und den Nutzerinnen barrierefrei zugänglich.
+- Die Dienstleisterin setzt Instrumente ein, mit denen sie regelmäßig die konzeptionierte Arbeit evaluiert und weiterentwickelt.
+
+##### Standard 3: Organigramm, Stellen- & Funktionsbeschreibungen
+
+**Beschreibung:**
+
+Jede Dienstleisterin verfügt über ein Organigramm, das auch eine etwaige Eigentümerin in die Darstellung einbezieht. Das Organigramm stellt die hierarchischen Beziehungen innerhalb der Organisation dar (Unter- und Überordnungsverhältnisse, Stabsstellen etc.).
+
+Die Stellen- und Funktionsbeschreibungen definieren personenneutral jene Stellen bzw. Funktionen, die im Organigramm benannt sind.
+
+Die Stellen- und Funktionsbeschreibungen geben Auskunft über
+
+Bezeichnung der Stellen bzw. Funktionen
+
+Ziele
+
+Aufgaben
+
+Einbindung in das Organigramm (vorgesetzte Stelle bzw. nachgeordnete Stelle)
+
+Vertretungsregelung (für Leitung)
+
+Kompetenzen (Befugnisse, Verantwortung)
+
+Folgende Ergänzungen sind unter anderem möglich:
+
+Anforderungsprofil (Ausbildung, praktische Erfahrung, persönliche und soziale Kompetenzen)
+
+Interne Kommunikationsstruktur, Informationsflüsse
+
+Ressourcen, die von der Dienstleisterin zur Verfügung gestellt werden
+
+Einstufung bei der Einstellung
+
+Die Mitarbeiterinnen erhalten bei Dienstbeginn die Stellen- bzw. Funktionsbeschreibungen in Schriftform.
+
+Es ist festgelegt, welche Stelle für die Erarbeitung, Einführung und Aktualisierung von Stellen- und Funktionsbeschreibungen verantwortlich ist.
+
+Das Organigramm und die Stellen- und Funktionsbeschreibungen werden im Abstand von drei Jahren evaluiert.
+
+**Ziele:**
+
+- Schaffen einer Informationsgrundlage
+- für die Bildung von Stellen
+- für Koordination von Funktionen
+- als Basis für die Personalentwicklung
+- Klarheit über alle wesentlichen Aufgaben, Kompetenzen und Verantwortungen, die einer Stelle oder Funktion zugeordnet sind
+- Klarheit über die Erwartung des Unternehmens an die Mitarbeiterinnen, insbesondere durch die Formulierung entsprechender Stellenziele
+- Sicherstellen des Verständnisses über den Beitrag der Stelle bzw. Funktion in der Organisation
+- Schutz vor willkürlicher Aufgaben- und Kompetenzzuteilung
+- Beschreibung eines abgegrenzten Verantwortungsbereichs
+- Beitrag zur Sicherstellung der vereinbarten Unterstützung durch kompetentes und qualifiziertes Personal
+
+**Kriterien für die Erfüllung:**
+
+- Die Dienstleisterin verfügt über ein aktuelles Organigramm und über Stellen- bzw. Funktionsbeschreibungen in schriftlicher Form.
+- Mitarbeiterinnen kennen die für sie gültige Stellen- und Funktionsbeschreibungen und sind über das Organigramm informiert.
+
+##### Standard 4: Mitbestimmungsstruktur für Nutzerinnen
+
+[VARIANTE mobil sowie BEF, BGF] Dieser Standard ist für diese Leistung nicht relevant.
+
+[VARIANTE ambulant/stationär]
+
+**Beschreibung:**
+
+Nutzerinnen werden auf allen Ebenen ermutigt und unterstützt, sich als Vertreterinnen zu organisieren und einzubringen. Je Leistung werden die notwendigen Mitbestimmungsstrukturen überlegt.
+
+Nutzerinnen werden für diese Vertretungsaufgaben gewählt.
+
+Mögliche Vertretungsgremien können je nach Leistungsspektrum sein: Heimbeiräte, Werkstättenbeiräte, WG-Sprecherinnen, etc.
+
+**Ziele:**
+
+- Etablierung von Mitbestimmungsstrukturen für Nutzerinnen von ambulanten und stationären Leistungen
+- Strukturierte Einbindung von Nutzerinnen in die Entwicklung der Leistungen, die von einer Dienstleisterin angeboten werden
+- Sicherstellen des barrierefreien Zugangs zu Informationen und aktiver Informationsaustausch
+- Stärkung der Transparenz für Nutzerinnen
+
+**Kriterien für die Erfüllung:**
+
+- Die Dienstleisterin informiert Nutzerinnen regelmäßig, aktiv und barrierefrei über Mitbestimmungsstrukturen.
+- Die Dienstleisterin sieht in ihren Konzepten Mitbestimmungsstrukturen (z.B. Informations- und Mitwirkungsrechte, Nominierungsverfahren) vor und ermutigt zur Etablierung solcher Strukturen.
+- Die Dienstleisterin unterstützt Nutzerinnen bei der Wahrnehmung von Mitbestimmung und dem Austausch untereinander (ohne Anwesenheit von Mitarbeiterinnen) innerhalb und außerhalb von eigenen Standorten (z.B. Räumlichkeiten, Kommunikation, Coachings, externe Fort- und Weiterbildung).
+
+##### Standard 5: Mitarbeiterinnenstruktur
+
+**Beschreibung:**
+
+1. Qualifikation Unterstützerinnen Grundsätzlich werden für die Unterstützung von Nutzerinnen Personen mit sozialen und persönlichen Kompetenzen und einer anerkannten sozialpädagogischen, pflegerischen, behindertenpädagogischen bzw. psychosozialen Ausbildung aufgenommen. Je Leistung wird festgelegt, welche Qualifikation als facheinschlägig gilt (vergleiche Prozess „Vorgehensweise für die Anerkennung von Ausbildungen“). Alle für die Leistungen der Behindertenhilfe Tirols facheinschlägigen Ausbildungen sind in der Matrix² abgebildet.
+
+[VARIANTE Persönliche Assistenz am Arbeitsplatz] Tätigkeiten können grundsätzlich ohne besondere Ausbildung durchgeführt werden; in einzelnen Fällen ist eine Ausbildung notwendig (Mischkalkulation des Tarifes). [VARIANTE Sozialpsychiatrie (PN, PWGJ, TS – SP)] Die Unterstützerinnen müssen eine sozialpsychiatrische Zusatzqualifikation im Ausmaß von 100 Stunden nachweisen.
+
+2. Qualifikation Leitung Leitungen (Führungskräfte) sind Personen mit Führungsverantwortung für das Unterstützungspersonal. Es besteht die fachliche Verantwortung für ein/en oder mehrere Teams/Organisationseinheiten/Leistungsbereiche.
+
+Typische Leitungsaufgaben sind unter anderem: Personalauswahl, Leitung von Teamsitzungen, Führung von Mitarbeiterinnengesprächen, Entwicklung von Konzepten, fachliche Anleitung von Mitarbeiterinnen, Budgetmitverantwortung, Organisation von Supervision usw.
+
+Leistungsspezifisch wird festgelegt, welche der facheinschlägig Qualifizierten welche leitende bzw. koordinierende Funktion ausüben können. Sie müssen über zumindest Diplomniveau und über mind. zwei Jahre Berufserfahrung verfügen. Alle für die Leistungen der Behindertenhilfe Tirols facheinschlägigen Ausbildungen sind in der Matrix abgebildet.
+
+Leitungen haben einen Führungskräftelehrgang abzuschließen. Es muss ein Lehrgang (keine einzelnen Fortbildungen) mit mindestens 70 Unterrichtseinheiten (à ca. 50 Minuten) sein, der gängige Themen von Führungskräftelehrgängen beinhaltet. Der Lehrgang ist innerhalb von 2 Jahren nach Antritt der Führungsposition zu belegen. Für bestehende Führungskräfte werden absolvierte, einschlägige Fortbildungen (auch Einzelveranstaltungen) anerkannt. Das Ausmaß von ungefähr 70 Einheiten sollte erreicht sein.
+
+[VARIANTE Sozialpsychiatrie (PN, PWGJ, TS – SP)] Leitungen müssen zudem eine sozialpsychiatrische Zusatzqualifikation im Ausmaß von 100 Stunden nachweisen.
+
+### 3. Begleitschlüssel
+
+[VARIANTE mobil, Kurzform] Da es sich um eine mobile Leistung handelt, findet die Begleitung im Einzelsetting statt.
+
+[VARIANTE Gruppenangebote ambulant/stationär]
+
+Für ambulante und stationäre Angebote, die in Gruppen stattfinden, ist ein zahlenmäßiges Verhältnis je Einrichtung und je Leistung zwischen Mitarbeiterin und Nutzerin festzulegen. Der Begleitschlüssel gibt das Verhältnis wieder, wie es sich in der konkreten Begleitung darstellt. Im Unterschied dazu wird bei einer Gegenüberstellung von Mitarbeiterinnen (Vollzeitäquivalent, inkl. indirekten Zeiten) und Nutzerinnen von einem Personalschlüssel gesprochen.
+
+Es handelt sich dabei um einen Standard, der eine gewisse Flexibilität zulassen soll. Zum Beispiel könnte bei einer Leistung ein Begleitschlüssel von 1 : 4 bis 1 : 6 festgelegt werden.
+
+Der ‚größere‘ Begleitschlüssel (im Beispiel 1 : 6) gilt als Mindeststandard. In der Dienstplanung der Einrichtung (nicht Gruppe) ist sicherzustellen, dass dieser Mindeststandard während der Begleitzeiten durchgehend eingehalten wird. Der Schlüssel gilt unabhängig vom Aufenthaltsort der Nutzerinnen bzw. Mitarbeiterinnen, insbesondere unabhängig von der Anwesenheit in der Einrichtung. Bei ungeplanten Abwesenheiten von Mitarbeiterinnen (z.B. Krankenstand) ist eine kurzzeitige Unterschreitung des Mindeststandards zulässig.
+
+Zur Ermöglichung einer individuelleren Begleitung auch außerhalb der Einrichtung ist es möglich, dass in der Einrichtung in Bezug auf aktuell anwesende Mitarbeiterinnen und Nutzerinnen der Mindeststandard kurzzeitig unterschritten wird.
+
+Der „kleinere“ Begleitschlüssel (im Beispiel 1 : 4) dient als Bezugsgröße für die Kalkulation. Um eine individuelle und bedarfsorientierte Begleitung zu ermöglichen, wird dieser Begleitschlüssel auch unterschritten.
+
+Begleitschlüssel: [LEISTUNGSSPEZIFISCH → lb-eckdaten.md]
+
+### 4. Qualifizierungsgrad (QG)
+
+[VARIANTE QG 100 %, Kurzform] Der Qualifizierungsgrad beträgt 100 %.
+
+[VARIANTE Langform]
+
+Die Zusammensetzung der in der Unterstützung tätigen Mitarbeiterinnen orientiert sich an der jeweiligen Zielgruppe und den durchzuführenden Tätigkeiten.
+
+Der Qualifizierungsgrad beschreibt das Verhältnis zwischen facheinschlägigen und nicht facheinschlägigen Vollzeitäquivalenten (VZÄ) in Prozenten. Dieser wird leistungsbezogen definiert und ist auch einrichtungsbezogen einzuhalten.
+
+Der Qualifizierungsgrad wird folgendermaßen festgelegt:
+
+100 % je VZÄ mit leistungsbezogener facheinschlägiger Qualifizierung
+
+50 % für VZÄ für weitere leistungsbezogene facheinschlägige Qualifizierungen (Richtwert mind. 600 h Theorie)
+
+25 % [Mobile Frühförderung: 75 %] für VZÄ für leistungsbezogene facheinschlägige Qualifizierung in Ausbildung
+
+0 % für VZÄ mit anderen, aber nicht leistungsbezogenen facheinschlägigen Qualifizierungen
+
+Der Qualifizierungsgrad für die Leistung ist aus der Summe der Qualifizierungsgrade aller VZÄ geteilt durch die Anzahl der VZÄ nach der Formel QG = (100*x+50*y+0*z+25*w)/(x+y+z+w) zu berechnen. Der Berechnung des Qualifizierungsgrades sind zugrunde zu legen als: a. x: VZÄ des Begleitpersonals mit dem Qualifizierungsgrad 100 %; b. y: VZÄ des Begleitpersonals mit dem Qualifizierungsgrad 50 %; c. z: VZÄ des Begleitpersonals mit dem Qualifizierungsgrad 0 %; d. w: VZÄ des Begleitpersonals mit dem Qualifizierungsgrad 25 %.
+
+Bei der Berechnung des Qualifizierungsgrads werden zum Stichtag nur aktiv Beschäftigte herangezogen. Freigestellte Personen, Personen in Karenz, etc. werden bei der Berechnung nicht berücksichtigt.
+
+Beim Einsatz von nicht facheinschlägigen Mitarbeiterinnen haben sich die Dienstleisterinnen im Einzelfall von den Kompetenzen der Mitarbeiterin zu überzeugen und die Mitarbeiterin entsprechend den Kompetenzen einzusetzen.
+
+Der [Mindest-]Qualifizierungsgrad beträgt [LEISTUNGSSPEZIFISCH → lb-eckdaten.md].
+
+5. Mitarbeiterinnen mit Behinderungen Die Dienstleisterin bemüht sich nachvollziehbar um die Anstellung von Menschen mit Behinderungen. Gleiches gilt für Aufstiegschancen und Weiterbildungsmöglichkeiten.
+
+6. Anstellungsverhältnisse Personen sind nach den Regelungen des österreichischen Arbeits- und Sozialrechtes anzustellen.
+
+**Ziele:**
+
+- Gewährleistung einer fachgerechten Unterstützung für Nutzerinnen
+- Gewährleistung einer qualitativ hochwertigen Unterstützung durch ausgebildete Mitarbeiterinnen
+- Einhaltung der Vorgaben des Behinderteneinstellungsgesetzes
+
+**Kriterien für die Erfüllung:**
+
+- Einhaltung des festgelegten [Mindest-]Qualifizierungsgrades
+- Begleitschlüssel wird eingehalten
+
+##### Standard 6: Kommunikationsstruktur
+
+Standard 6.1 Interne Kommunikationsstruktur
+
+Teambesprechungen
+
+**Beschreibung:**
+
+Teambesprechungen sichern den systematischen Informationsaustausch und die fachliche Reflexion von Mitarbeiterinnen, die in der Unterstützung tätig sind.
+
+Teambesprechungen sichern die Qualität in der fachlichen Arbeit sowie die Weiterentwicklung von Mitarbeiterinnenkompetenzen und tragen dadurch zur Erreichung der Ziele der Dienstleisterin bei.
+
+Thematisch wird zwischen nutzerinnenbezogenen, teambezogenen und organisationsbezogenen Teambesprechungen unterschieden.
+
+Regelmäßige, konzeptbezogene Klausuren dienen der Weiterentwicklung der Qualität.
+
+**Ziele:**
+
+- Sicherstellung des Informationsflusses
+- Reflexion des Auftrages, der Handlungsmöglichkeiten und des Unterstützungszieles, gegebenenfalls in Anwesenheit von Nutzerinnen
+- Förderung individueller und organisationsbezogener Problemlösungskompetenz
+- Entlastung für Mitarbeiterinnen
+- Impulse für die Weiterentwicklung von Konzepten
+
+**Kriterien für die Erfüllung:**
+
+- Es finden regelmäßige Teambesprechungen statt. Die Teilnahme ist für Mitarbeiterinnen verpflichtend.
+- Die Teambesprechungen werden systematisch dokumentiert.
+- Der Zugang für Mitarbeiterinnen zu den Teambesprechungsprotokollen ist sichergestellt.
+
+- Mitarbeiterinnengespräch (MAG)
+
+**Beschreibung:**
+
+Das MAG ist ein geplantes und strukturiertes Gespräch zwischen Mitarbeiterin und Vorgesetzter.
+
+Die Funktion des MAG liegt in der Rückmeldung und Reflexion der eigenen Arbeit und der Arbeitsbedingungen sowie im Ausblick auf die zukünftigen Arbeitsaufgaben.
+
+Das MAG findet in der Regel einmal jährlich in einem störungsfreien Rahmen statt.
+
+Zur Vorbereitung des MAG dient ein strukturierter Leitfaden, der den Mitarbeiterinnen zeitgerecht zur Vorbereitung zur Verfügung gestellt wird.
+
+Kritische Rückmeldungen sind erwünscht und es darf daraus kein Nachteil für Mitarbeiterinnen entstehen.
+
+**Ziele:**
+
+- Arbeitszufriedenheit und Motivation der Mitarbeiterinnen fördern
+- Rückblick und Ausblick auf die eigene Arbeit und die Zusammenarbeit
+- Reflexion gegenseitiger Erwartungen und Vereinbarung konkreter Aufgaben und Zielsetzungen
+- Planung und Abstimmung der weiteren beruflichen Entwicklung und Qualifizierung
+
+**Kriterien für die Erfüllung:**
+
+- Das MAG wird unter den vereinbarten zeitlichen und inhaltlichen Rahmenbedingungen durchgeführt.
+- Die zeitlichen und inhaltlichen Rahmenbedingungen sind schriftlich festgelegt und für Mitarbeiterinnen zugänglich.
+- Im MAG getroffene Vereinbarungen werden dokumentiert, von den Teilnehmerinnen unterfertigt und den Mitarbeiterinnen in Kopie ausgehändigt.
+
+- Zugang zu internen Standards, Prozessen und Dokumentationen
+
+**Beschreibung:**
+
+Entsprechende Strukturen und Regelungen ermöglichen den Mitarbeiterinnen einen adäquaten Zugang zu den für die Aufgabenerfüllung relevanten internen Standards, Prozessbeschreibungen und Dokumentationen.
+
+Diese Strukturen und Regelungen sind definiert und für alle Mitarbeiterinnen transparent.
+
+Die Dienstleisterin sorgt proaktiv für einen raschen und kontinuierlichen Zugang ihrer Mitarbeiterinnen zu diesen Informationen. Dies kann in Form von Handbüchern, Intranet, etc. erfolgen.
+
+**Ziele:**
+
+- Klarheit für Mitarbeiterinnen über organisationsinterne Standards und Abläufe
+- Sicherstellung eines einheitlichen, verbindlichen Qualitätsanspruches
+
+**Kriterien für die Erfüllung:**
+
+- Mitarbeiterinnen haben Zugang zu allen relevanten Informationen, die wesentlich für die Erfüllung ihres Arbeitsauftrages sind.
+- Die Informationen liegen in schriftlicher Form vor und sind leicht zugänglich (analog oder digital).
+- Standard 6.2 Externe Kommunikationsstruktur
+
+- Öffentliche und barrierefreie Bekanntmachung des Angebotes
+
+**Beschreibung:**
+
+Die öffentliche und barrierefreie Bekanntmachung des Angebotes erfolgt zielgruppenorientiert (Nutzerinnen, Angehörige, zuweisende Stellen). Dadurch wird die Inanspruchnahme erleichtert.
+
+Die Angebote werden wahrheitsgetreu hinsichtlich der Funktionen, Aufgaben und Möglichkeiten der Dienstleisterin dargestellt.
+
+Die Informationen sind für die jeweilige Zielgruppe barrierefrei aufbereitet und zugänglich.
+
+**Ziele:**
+
+- Öffentlich zugängliche Information über das Angebot der Dienstleisterin
+- Barrierefreie und nutzerinnengerechte Informationsvermittlung
+- Ermutigen zur Inanspruchnahme von Angeboten
+
+**Kriterien für die Erfüllung:**
+
+- Im digitalen Bereich ist der Standard WCAG Stufe A oder AA zu erfüllen.
+- Informationen sind zielgruppengerecht und barrierefrei gestaltet und werden von Nutzerinnen geprüft.
+- Es werden bei Änderungen nutzerinnengeprüfte Aktualisierungen des Informationsmaterials vorgenommen.
+- Informationen zum Angebot sind für die jeweilige Zielgruppe zugänglich.
+
+##### Standard 7: Qualitätssicherung und Qualitätsentwicklung
+
+**Beschreibung:**
+
+Qualitätssicherung und -entwicklung bedeutet definierte Qualität in einem festgelegten Prozess zu gewährleisten, zu überprüfen und weiterzuentwickeln. Sie umfasst alle innerbetrieblichen Prozesse der Qualitätsfestlegung, Qualitätsüberprüfung, Qualitätsentwicklung sowie das Beschwerdemanagement.
+
+Qualitätssicherung und -entwicklung ist Aufgabe der obersten Leitung der Dienstleisterin.
+
+Die Dienstleisterin beschreibt diese Prozesse entsprechend den Anforderungen anerkannter Qualitätsmanagementsysteme und entwickelt sie regelmäßig partizipativ weiter. Die Mitarbeiterinnen und Nutzerinnen werden in für sie relevante Prozesse aktiv eingebunden.
+
+Vernetzung und regelmäßiger Austausch mit anderen Dienstleisterinnen, Systempartnerinnen und Kostenträgern ist Bestandteil der Qualitätssicherung und -entwicklung.
+
+Qualität und Qualitätssteigerung ist ein Anspruch, zu dem sich alle Beteiligten der Behindertenhilfe des Landes Tirol bekennen.
+
+**Ziele:**
+
+- Einhaltung von definierten Standards
+- Laufende Weiterentwicklung der Organisations- und Dienstleistungsqualität
+- Steigerung der Effektivität und Effizienz
+- Orientierung am aktuellen Stand des Wissens
+
+**Kriterien für die Erfüllung:**
+
+- Alle Prozesse der allgemeinen Qualitätsstandards des Landes Tirol sind entsprechend den Anforderungen anerkannter Qualitätsmanagementsysteme organisationsangepasst beschrieben.
+- Die Aufgaben einer Qualitätsmanagementbeauftragten müssen einer Person zugeordnet sein. Die Dienstleisterin stellt die entsprechenden Ressourcen zur Verfügung.
+- Die Dienstleisterin verfügt über partizipative und mindestens alle zwei Jahre stattfindende Prozesse der Generierung von qualitätsverbessernden Maßnahmen.
+- Mitarbeiterinnen und Nutzerinnen sind über jeweils relevante Prozesse informiert und werden aktiv eingebunden.
+- Die Dienstleisterin beteiligt sich an Vernetzungstreffen mit anderen Dienstleisterinnen, Systempartnerinnen und Kostenträgerinnen.
+
+##### Standard 8: Handlungsleitlinie - Umgang mit Gewalt
+
+Für diesen Standard gilt Anlage [21 (TTHG-Leistungs-VO: Qualitätsstandard Gewaltschutz) / 11 (TTHG-Leistungs-RL)].
+
+#### 2.2 Prozessstandards
+
+##### Standard 9: Auswahl- und Aufnahmeprozess
+
+**Beschreibung:**
+
+Nutzerinnen (und deren Vertretungsbefugte) informieren sich über das Angebot. Sie machen sich im Auswahlprozess ein Bild von der Dienstleistung und den Rahmenbedingungen und entscheiden sich für oder gegen das Angebot.
+
+Die Dienstleisterin informiert Interessierte und deren Vertretungsbefugte über das Angebot und motiviert gegebenenfalls zur Inanspruchnahme. Sie stellt sicher, dass der Aufnahmeprozess für die Beteiligten nachvollziehbar ist. Sie dokumentiert den Prozess entsprechend dem Standard für Dokumentation (siehe Standard 12 – Dokumentation).
+
+Nutzerinnen informieren die Dienstleisterin über ihren Unterstützungsbedarf (wobei, wann und wie). Ausgehend vom Interesse von Nutzerinnen an einer Dienstleistung wird geprüft, ob die Leistung der Dienstleisterin geeignet ist, den Bedarf adäquat zu decken. Vorbereitungen für den Beginn der Leistung werden getroffen.
+
+Nutzerinnen (sowie deren Vertretungsbefugte) und Dienstleisterin vereinbaren in dem vorgegebenen Rahmen der Dienstleistung die konkreten Leistungen einschließlich der Rahmenbedingungen der Leistungserbringung bei Leistungsbeginn.
+
+Der Prozess der Aufnahme endet mit dem Beginn der Dienstleistung oder durch eine negative Entscheidung der Nutzerin, der Dienstleisterin oder der Kostenträgerin.
+
+**Ziele:**
+
+- Der Aufnahmeprozess und getroffene Entscheidungen sind für die Nutzerinnen transparent, verständlich und nachvollziehbar.
+- Nutzerinnen verstehen das Angebot und treffen für sich eine adäquate Entscheidung.
+- Nutzerinnen erhalten ein Angebot, das ihrem Bedarf entspricht.
+
+**Kriterien für die Erfüllung:**
+
+- Es gibt barrierefreie und öffentlich zugängliche Informationen über das Angebot (siehe Standard 2 - Leitprinzipien und Konzept).
+- Nutzerinnen sind im Prozess aktive Beteiligte; sie nehmen bei den Gesprächen teil und eine Kontaktaufnahme mit weiteren Bezugspersonen bedarf der Zustimmung der Nutzerinnen.
+- Der Wille der Nutzerinnen (geäußerte Wünsche, Ziele, Interessen, Unterstützungsbedarf) ist dokumentiert.
+- [VARIANTE Schnuppern] Das Ergebnis einer etwaigen probeweisen Inanspruchnahme der Leistung (Schnuppern) ist dokumentiert.
+- Bei Leistungsbeginn liegt eine Leistungsvereinbarung vor (siehe Standard 10 – Leistungsvereinbarung).
+- Abgewiesene Nutzerinnen erhalten eine mündliche oder schriftliche Begründung. Auf Verlangen der Nutzerinnen ist jedenfalls eine schriftliche Begründung auszustellen.
+
+##### Standard 10: Leistungsvereinbarung
+
+**Beschreibung:**
+
+Die Dienstleisterin schließt mit den Nutzerinnen eine Leistungsvereinbarung mit jedenfalls folgenden Inhalten ab:
+
+Vertragspartnerinnen
+
+Art der Leistung (entsprechend dem TTHG, ev. interne Bezeichnung der Dienstleisterin)
+
+Vertragsbeginn und –dauer
+
+Reflexionsrahmen (siehe Standard 16 – Reflexion professioneller Praxis)
+
+Möglichkeiten der Anpassung betreffend Art und Umfang der Unterstützung sowie der Beendigung für die Vertragspartnerinnen
+
+Verlängerung der Leistung
+
+Kosten und Verrechnungsmodalitäten (z.B. Tagessätze, Kostenbeitrag, Verpflegung, Transportkosten etc.)
+
+Rechte und Pflichten der Vertragspartnerinnen (z.B. Öffnungs- und Assistenzzeiten, Absage von Terminen, An- und Abwesenheiten etc.)
+
+Datenschutz und Weitergabe von Daten (z.B. an die jeweiligen Kostenträger, Bewohnerinnenvertretungen, Einschaurechte von Behörden und Kontrollorganen, interne Datenweitergabe an andere Einrichtungen etc.)
+
+Gründe für die Beendigung der Dienstleistung
+
+Information bei Auslaufen der Leistung und Unterstützung bei Beantragung der Verlängerung
+
+Die Aufnahme von zusätzlichen Inhalten ist zulässig.
+
+**Ziele:**
+
+- Information für Nutzerinnen über die Unterstützungsleistung, ihre Ansprüche und Verpflichtungen
+- Barrierefrei zugängliche Vereinbarung eines klaren und transparenten Rahmens für die Erbringung der Unterstützungsleistung
+- Gewährleistung von Rechtssicherheit für alle Vertragspartnerinnen
+- Erhöhung der Transparenz zwischen Kostenträgerin, Nutzerin und Dienstleisterin
+
+**Kriterien für die Erfüllung:**
+
+- Die Vereinbarung liegt in barrierefreier und schriftlicher Form vor.
+- Die Vereinbarung wird vor Beginn der Dienstleistung mit Nutzerinnen in einer für sie adäquaten und verständlichen Form besprochen.
+- Die Vereinbarung wird bei Vorliegen der behördlichen Genehmigung von der Nutzerin (und der Vertretungsbefugten) und von der Dienstleisterin unterschrieben. Ebenso werden Änderungen bzw. Verlängerungen dieser Vereinbarung unterschrieben.
+- Alle Unterzeichnerinnen erhalten ein Exemplar der Vereinbarung mit den Unterschriften im Original.
+- Eine Mustervereinbarung liegt an jedem Standort auf.
+- Der Mustervertrag und relevante Vertragsinhalte der konkreten Vereinbarungen mit Nutzerinnen sind den Mitarbeiterinnen, die für die jeweiligen Nutzerinnen zuständig sind, bekannt.
+
+##### Standard 11: Einbeziehung der Nutzerinnen in die Gestaltung der individuellen Unterstützung
+
+**Beschreibung:**
+
+Ausgehend von Wünschen, Zielen, Interessen und Bedürfnissen der Nutzerinnen wird ein Unterstützungsbedarf erhoben. Die Dienstleisterin bringt ihre fachlichen Ziele in die Begleitung und Unterstützung ein.
+
+Die konkrete Unterstützungsleistung wird vereinbart und bei Bedarf bzw. jedenfalls in zyklischen Abständen gemeinsam evaluiert und neu ausgerichtet.
+
+Das soziale Umfeld von Nutzerinnen wird bei der Planung und Umsetzung von Unterstützungen berücksichtigt und nach Möglichkeit mit einbezogen.
+
+**Ziele:**
+
+- Nutzerinnen vereinbaren die Unterstützung mit der Dienstleisterin und wissen, welche Ziele in der Unterstützung verfolgt werden. Sie übernehmen Verantwortung für Ihre eigene Angelegenheit.
+- Nutzerinnen äußern ihre Wünsche, Ziele, Interessen und Bedürfnisse. Diese werden gehört und respektiert.
+- Konkrete Unterstützungsmaßnahmen sind von Mitarbeiterinnen und Nutzerinnen vereinbart.
+- Die Unterstützungsleistung wird systematisch und laufend evaluiert und angepasst.
+
+**Kriterien für die Erfüllung:**
+
+- Nutzerinnen und Dienstleisterin vereinbaren schriftlich Ziele und konkrete Unterstützungsmaßnahmen. Es gibt barrierefreie Unterlagen dazu (z.B. Zielvereinbarungen). In der Dokumentation wird unterschieden zwischen Zielen, die von Nutzerinnen ausgehen sowie fachlichen Zielen der Dienstleisterin.
+- Die Dienstleisterin verfügt über einen beschriebenen Prozess zur anlassbezogenen bzw. jährlichen Evaluierung der Unterstützung, in dem Nutzerinnen eingebunden sind. Die Ergebnisse werden dokumentiert. Der Evaluierungszyklus wird anlassbezogen, aber spätestens nach einem halben Jahr nach Leistungsbeginn gestartet.
+
+##### Standard 12: Dokumentation
+
+**Beschreibung:**
+
+Die Dokumentation umfasst alle schriftlichen Aufzeichnungen des Unterstützungsverlaufes von der Aufnahme bis zur Beendigung der Dienstleistung.
+
+Die Dokumentation darf nicht handschriftlich erfolgen, sondern es sollte ein standardisiertes, digitales Dokumentationssystem verwendet werden.
+
+Die Dokumentation umfasst:
+
+Verlaufs- bzw. Tagesdokumentation
+
+Vereinbarungen und Zielsetzungen (siehe Standard 11 – Einbeziehung der Nutzerinnen in die Gestaltung der individuellen Unterstützung)
+
+Anamnesen bzw. Standortbestimmungen
+
+Berichte an Kostenträger (z.B. Verlaufsberichte)
+
+alle gesetzlich vorgeschriebenen Aufzeichnungen
+
+**Ziele:**
+
+- Nachvollziehbare Dokumentation für alle Beteiligten – insbesondere Nutzerinnen
+- Kontextbezogene Standortbestimmungen bzw. Anamnesen
+- Einhaltung gesetzlicher Bestimmungen
+- Dienstleistungsspezifische Systematik in der Dokumentation
+- Im Alltag praktikable und auf das Wesentliche konzentrierte Dokumentation
+- Informierte Mitarbeiterinnen
+
+**Kriterien für die Erfüllung:**
+
+- Die Dienstleisterin verfügt über nachvollziehbare, dienstleistungsbezogene, systematische und schriftliche Aufzeichnungen über die individuelle Unterstützung der Nutzerinnen von der Aufnahme bis zur Beendigung der Dienstleistung.
+- Diese schriftlichen Aufzeichnungen umfassen:
+- Verlaufs- bzw. Tagesdokumentation
+- Vereinbarungen und Zielsetzungen (siehe Standard 11 – Einbeziehung der Nutzerinnen in die Gestaltung der individuellen Unterstützung)
+- Anamnesen bzw. Standortbestimmungen
+- Berichte an Kostenträger (z.B. Verlaufsberichte)
+- Berichte, die an die Kostenträgerin zu übermitteln sind, sind den Nutzerinnen und den befugten Vertreterinnen zur Kenntnis zu bringen. Die Kenntnisnahme ist mit Unterschrift zu bestätigen bzw. kann ein Widerspruch festgehalten werden.
+- Gesetzlich geforderte schriftliche Aufzeichnungen und Berichte liegen vor (Medikamentenabgabe, freiheitsbeschränkende Maßnahmen, Sicherheitsunterweisungen für Nutzerinnen etc.).
+- Nutzerinnen werden in die Dokumentation aktiv eingebunden. Sie haben das Recht auf Einsicht und Aushändigung einer Ausgabe der Dokumentation, ausgenommen interne fachliche Reflexionen.
+- Die Dokumentation wird bei aufrechter Leistung aufbewahrt. Unbenommen davon sind die gesetzlich geregelten Rechte der Nutzerinnen auf Löschen von Daten. Gemäß § 53 Abs. 11 TTHG sind die Daten längstens 7 Jahre nach Beendigung der Leistungserbringung zu löschen, sofern gesetzlich keine längeren Aufbewahrungspflichten vorgesehen sind. [Fehlverweise in Quellen: Anlage 18 zur VO § 53 Abs. 9; Anlage 8 zur VO § 58 Abs. 9]
+
+##### Standard 13: Beendigung der Dienstleistung
+
+**Beschreibung:**
+
+Die Beendigung der Dienstleistung kann erfolgen:
+
+auf Wunsch der Nutzerinnen oder der vertretungsbefugten Person
+
+durch Zielerreichung
+
+durch Vertragsende
+
+aufgrund vertraglich festgelegter Gründe der Dienstleisterin
+
+Wegfall von Voraussetzungen
+
+Die Transparenz des Beendigungsprozesses für alle Beteiligten ist von zentraler Bedeutung (z.B. Nachvollziehbarkeit und Begründung).
+
+Eine entsprechende Information für Nutzerinnen über weiterführende Beratung ist dabei unerlässlich.
+
+Alle Beteiligten – insbesondere die Nutzerinnen – sollen zu jeder Zeit die Möglichkeit haben, einen Wunsch auf Beendigung zu äußern.
+
+**Ziele:**
+
+- Strukturierter und nachvollziehbarer Prozess zur Beendigung der Dienstleistung
+
+**Kriterien für die Erfüllung:**
+
+- Die Dienstleisterin verfügt über einen definierten Prozess zur Beendigung der Dienstleistung.
+- Jedenfalls ist ein Abschlussgespräch mit Nutzerinnen zu führen und zu dokumentieren. Die Gründe für die Beendigung der Dienstleistung sind hier dokumentiert. Falls die Nutzerinnen kein Gespräch führen möchten oder können, ist dies im Abschlussbericht zu dokumentieren.
+- Abschlussberichte sind den Nutzerinnen und den befugten Vertreterinnen zur Kenntnis zu bringen. Die Kenntnisnahme ist mit Unterschrift zu bestätigen bzw. kann ein Widerspruch festgehalten werden. Der Abschlussbericht ist an die zuständige Bezirksverwaltungsbehörde zu übermitteln.
+- Die Nutzerin wird von der Dienstleisterin über externe Beratungsmöglichkeiten informiert.
+- Alle relevanten Stellen werden über die Beendigung der Dienstleistung ehestmöglich informiert.
+
+##### Standard 14: Einschulung neuer Mitarbeiterinnen
+
+**Beschreibung:**
+
+Im Rahmen der Einschulung neuer Mitarbeiterinnen werden geplante, systematische und formalisierte Maßnahmen gesetzt, um neuen Mitarbeiterinnen eine umfassende Orientierung in der Organisation der Dienstleisterin zu ermöglichen.
+
+Die Einschulung neuer Mitarbeiterinnen ist Teil der Personalentwicklung. Die Einschulung ist entscheidend für die Qualität der Unterstützung der Nutzerinnen.
+
+Für die Einschulung geben definierte Funktionsträgerinnen der Dienstleisterin zeitliche, inhaltliche und formale Richtlinien vor.
+
+Die neuen Mitarbeiterinnen sind verpflichtet, an der Einschulung teilzunehmen. Eine Ausbildung kann die Einschulung nicht ersetzen.
+
+Durch die Einschulung erhalten die neuen Mitarbeiterinnen folgende Kenntnisse:
+
+UN-Behindertenrechtskonvention, die Grundsätze des TTHG und die entsprechende Leistungsbeschreibung mit den Qualitätsstandards
+
+Kenntnis der Leitprinzipien und des Konzeptes (siehe Standard 2: Leitprinzipien und Konzept)
+
+Kenntnis der Organisationsstrukturen und Abläufe (siehe Standard 3: Organigramm, Stellen- und Funktionsbeschreibungen)
+
+Überblick über die Angebote der Dienstleisterin und von Kooperationspartnerinnen
+
+Kenntnis der Datenschutzbestimmungen
+
+Kenntnis des Arbeitnehmerinnenschutzes
+
+Darüber hinaus erhalten alle neuen Mitarbeiterinnen eine Einschulung in die für sie relevanten Arbeitsbereiche, insbesondere konkrete Informationen über die
+
+Nutzerinnen
+
+Aufgabenverteilung und Arbeitsinhalte im Team
+
+Prozesse und Abläufe am Standort (siehe u.a. Standard 6 – Kommunikationsstrukturen, Standard 12 – Dokumentation)
+
+**Ziele:**
+
+- Die Mitarbeiterinnen kennen nach Abschluss ihrer Einschulung die Leitprinzipien und das Konzept der Dienstleisterin sowie die Prinzipien der Behindertenhilfe des Landes Tirol.
+- Sie sind über die Angebote der Dienstleisterin informiert und kennen ihren Verantwortungsbereich.
+- Sie sind im bestehenden Team integriert.
+- Sie sind in der Lage die ihnen zugewiesenen Aufgaben durchzuführen.
+- Sie kennen die relevanten Vorgaben und Richtlinien für ihren Aufgabenbereich und sind in der Lage aufgabenbezogene Standards einzuhalten.
+
+**Kriterien für die Erfüllung:**
+
+- Formale Richtlinien zur Einschulung neuer Mitarbeiterinnen sind bei der Dienstleisterin vorhanden. Die Unterlagen zur Einschulung liegen schriftlich vor.
+- Die Einschulung wird in einem definierten und angemessenen Zeitraum nach Tätigkeitsbeginn absolviert.
+- Die erfolgte Einschulung aller Mitarbeiterinnen ist dokumentiert.
+- Mitarbeiterinnen kennen die UN-Behindertenrechtskonvention, die Grundsätze des TTHG und die entsprechende Leistungsbeschreibung und die dazugehörenden Standards.
+
+##### Standard 15: Mitarbeiterinnenfortbildung
+
+**Beschreibung:**
+
+Unter Fortbildung wird gezielter Aufbau, Sicherung, Verbesserung und Vertiefung von Qualifikationen von Mitarbeiterinnen durch den Besuch von facheinschlägigen Fortbildungsveranstaltungen (intern wie extern) verstanden.
+
+Fortbildung ist ein wesentliches Instrument der Personalentwicklung einer Dienstleisterin und dient der Erweiterung der Kompetenzen der Mitarbeiterinnen, der Verbesserung der Qualität der beruflichen Tätigkeit und der Steigerung der Arbeitszufriedenheit.
+
+Konkrete Fortbildungsmaßnahmen werden unter Berücksichtigung der Notwendigkeiten der Dienstleisterin und des Bedarfs der Mitarbeiterinnen bzw. des Teams festgelegt.
+
+Eventuelle zeitliche oder finanzielle Unterstützungen sind in den Rahmenbedingungen der Dienstleisterin festgelegt.
+
+Fortbildungen können von der Dienstleisterin selbst organisiert oder bei anderen Organisationen absolviert werden.
+
+Die Dienstleisterin informiert Mitarbeiterinnen über mögliche Fortbildungsmöglichkeiten.
+
+**Ziele:**
+
+- Aufbau, Sicherung und Verbesserung der Qualität der Unterstützung von Nutzerinnen nach dem aktuellen Stand des Wissens
+- Bedarfsorientierte Verbesserung und Vertiefung der Qualifikation von Mitarbeiterinnen
+- Weitergabe von Fortbildungsinhalten innerhalb von Teams
+- Erhöhung der Mitarbeiterinnenmotivation und der Arbeitszufriedenheit
+
+**Kriterien für die Erfüllung:**
+
+- Die Dienstleisterin verfügt über schriftlich vorliegende Richtlinien bzw. Rahmenbedingungen zum Thema Fortbildung, mindestens:
+- Fortbildungsplan
+- Prozessbeschreibung
+- finanzielle Regelungen
+- Alle Mitarbeiterinnen nehmen in regelmäßigen Abständen an fachspezifischen Fortbildungsveranstaltungen teil, die dem Stand der in Betracht kommenden Wissenschaften entsprechen.
+- Das Thema Fortbildung ist verpflichtender Bestandteil der Mitarbeiterinnengespräche.
+- Die erfolgte Fortbildung der Mitarbeiterinnen ist dokumentiert (z.B. durch Teilnahmebestätigung, Fortbildungsberichte).
+
+##### Standard 16: Reflexion professioneller Praxis
+
+**Beschreibung:**
+
+Mit der Reflexion professioneller Praxis sind systematisch gesetzte Maßnahmen der Dienstleisterin gemeint, um das berufliche Handeln der Mitarbeiterinnen methodisch zu reflektieren und damit die Qualität der Unterstützung weiterzuentwickeln.
+
+Die Dienstleisterin kann sowohl interne wie externe Möglichkeiten der Reflexion organisieren. Dazu zählen beispielsweise Supervision, Fallberatung, Intervision, Teambesprechung etc.
+
+Reflexion professioneller Praxis kann bei Bedarf bzw. auf Wunsch auch gemeinsam mit den Nutzerinnen durchgeführt werden (siehe Standard 11 – Einbeziehung der Nutzerinnen in die Gestaltung der individuellen Unterstützung).
+
+**Ziele:**
+
+- Erhaltung und Weiterentwicklung der beruflichen Handlungsfähigkeit und Kompetenzen von Mitarbeiterinnen, Entlastung von Mitarbeiterinnen
+- Entwicklung von Handlungsalternativen bei herausfordernden Unterstützungssituationen
+- Klärung von Krisen- und Konfliktsituationen mit Nutzerinnen, Angehörigen, Kolleginnen, Vorgesetzten u.a.
+- Förderung der Problemlösungskompetenz
+
+**Kriterien für die Erfüllung:**
+
+- Ein verpflichtender Austausch bzw. Reflexion ist von der Dienstleisterin vorgesehen und beschrieben, je nach Situation können unterschiedliche Methoden eingesetzt werden.
+- Jedenfalls ist eine externe Form der Reflexion (z.B. Supervision) in regelmäßigen Abständen – mindestens vier Mal pro Jahr je zwei Einheiten à 45 min – verpflichtend durchzuführen.
+- Die Dienstleisterin muss über schriftliche Richtlinien verfügen, wann und wie die externe Reflexion in Anspruch genommen wird. Diese sind Nutzerinnen und Mitarbeiterinnen bekannt.
+- Externe Reflexionen werden von fachlich ausgebildeten externen Expertinnen bzw. Supervisorinnen durchgeführt.
+- Stattgefundene Reflexionstermine sind dokumentiert.
+- Reflexionen finden in der Dienstzeit statt und Mitarbeiterinnen (mit einem Erwerbseinkommen über der Höhe eines Einkommens aus einer geringfügigen Beschäftigung nach § 5 Abs. 2 ASVG), die Nutzerinnen unterstützen, haben verpflichtend daran teilzunehmen.
+- 2.3 Ergebnisstandard
+
+##### Standard 17: Erhebung und Weiterentwicklung der Dienstleistungsqualität
+
+**Beschreibung:**
+
+Evaluation bedeutet in diesem Zusammenhang die Bewertung von Ergebnissen auf Grundlage empirisch gewonnener Informationen. Die Bewertung erfolgt methodisch fundiert.
+
+Die regelmäßige Evaluation stellt sicher, dass sich das Angebot bedürfnisgerecht entwickelt und die Ressourcen effizient eingesetzt werden bzw. Lücken sichtbar werden.
+
+Die eingesetzten Methoden bzw. Vorgehensweisen werden im Vorfeld festgelegt. Eine Evaluation kann intern wie extern durchgeführt werden. Die Personen, die eine Evaluation durchführen, sind entsprechend geschult und verfügen über Methodenwissen.
+
+**Ziele:**
+
+- Erheben von Verbesserungspotentialen und Weiterentwicklung der Dienstleistungsqualität
+- Erfassung des Beitrages der Dienstleistung hinsichtlich der Erhaltung bzw. Verbesserung der Lebensqualität der Nutzerinnen
+- Selbst- und Mitbestimmung der Nutzerinnen messen, sichern und fördern im Sinne der UN-Behindertenrechtskonventionsgrundsätze „respect“, „protect“, „fulfill“
+
+**Kriterien für die Erfüllung:**
+
+- Es liegt je Leistung ein Evaluationskonzept vor, das die zum Einsatz kommenden anerkannten Methoden und Instrumente (Fokusgruppen, Fragebögen, Interviews, Kennzahlen etc.) beschreibt.
+- Nutzerinnen arbeiten bei der Erstellung des Konzeptes mit und eine aktive Beteiligung von Nutzerinnen bei der Evaluierung ist sichergestellt.
+- Es wird regelmäßig – mindestens alle zwei Jahre – eine Evaluation durchgeführt und dokumentiert. Abgeleitete Maßnahmen werden konsequent weiterverfolgt. Wenn die Evaluation extern erfolgt, soll diese soweit möglich von Peer-Beraterinnen vorgenommen werden.
+- Evaluationsergebnisse werden den Teilnehmerinnen in einer verständlichen Form bekannt gemacht und es wird über geplante Verbesserungsmaßnahmen informiert.
+
+- ² Die Matrix ist in der jeweils geltenden Fassung auf der Homepage des Landes Tirol (Behindertenhilfe | Land Tirol) veröffentlicht.
+
+
+---
+
+## Leistungskatalog Behindertenhilfe Tirol (`references/leistungskatalog.md`)
+
+Stand: 20.11.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
+
+Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5; K/L vermutlich kleine/große Gruppe) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
+
+| Gr. | Leistung | § TTHG | Leistungscode | Kurzbez. | Ebene | Art | Tarifart |
+|---|---|---|---|---|---|---|---|
+| 1 | Persönliche Assistenz | 6 Abs. 2 lit. a | BB | PA | RL | mobil | S |
+| 1 | Familienunterstützung für Kinder und Jugendliche | 6 Abs. 2 lit. b | BFE | – | RL | mobil | S |
+| 1 | Mobile Begleitung | 6 Abs. 2 lit. c | BMB | MOBE | RL | mobil | S |
+| 1 | Sozialpsychiatrische Einzelbegleitung/Case-Management | 6 Abs. 2 lit. d | PN | – | RL | mobil und ambulant | S |
+| 2 | Ergotherapie | 8 Abs. 2 lit. a | BHE | Ergo | RL | ambulant | – |
+| 2 | Logopädie | 8 Abs. 2 lit. b | BHL | Logo | RL | ambulant | – |
+| 2 | Physiotherapie | 8 Abs. 2 lit. c | BHP | Physio | RL | ambulant | – |
+| 2 | Psychologische Behandlung | – ¹ | BHI | – | – | ambulant | – |
+| 3 | Unterstützte Kommunikation | 7 Abs. 2 lit. a | BSG | UK | RL | ambulant | S |
+| 3 | Begleitung von Menschen mit Sehbehinderungen oder Blindheit | 7 Abs. 2 lit. b | BBG | – | RL | mobil | S |
+| 3 | Dolmetschleistungen | 7 Abs. 2 lit. c | BGD | Dolmetsch | RL | mobil | S |
+| 4 | Einzelförderung für Menschen mit Autismus-Spektrum-Störungen | 9 Abs. 2 lit. a | BEF | Einzelförderung ASS | VO | ambulant | S |
+| 4 | Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen | 9 Abs. 2 lit. b | BGF | Gruppenförderung ASS | VO | ambulant | S |
+| 4 | Förderung im häuslichen Umfeld | 9 Abs. 2 lit. c | BHF | – | VO | mobil | S |
+| 4 | Mobile Frühförderung | 9 Abs. 2 lit. d | BKFF | FF | VO | mobil | S |
+| 4 | Mobile Förderung für Kinder und Jugendliche ab dem 6. Lebensjahr | 9 Abs. 2 lit. e | BKJF | – | VO | mobil | S |
+| 4 | Hausunterricht für schulpflichtige Kinder und Jugendliche | 9 Abs. 2 lit. f | BSHU | – | VO | mobil | – |
+| 4 | Eltern-Kind-Gruppe | 9 Abs. 2 lit. g | BKEK/BKEL | – | VO | ambulant | S |
+| 5 | Tagesbetreuung für Kinder und Jugendliche | 10 Abs. 1 lit. a | BSE/BLE/BSEI | – | VO | ambulant | – |
+| 5 | Internat | 10 Abs. 1 lit. b | BSI/BLI/BSII | – | VO | stationär | – |
+| 5 | Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie | 10 Abs. 1 lit. c | PWGJ | – | VO | stationär | TS |
+| 6 | Berufsvorbereitung | 11 Abs. 2 lit. a | BABV | BV | VO | ambulant | TS |
+| 6 | Tagesstruktur | 11 Abs. 2 lit. b | BATH/BATI | Arbeit/TS | VO | ambulant | TS |
+| 6 | Intensivbegleitung | 11 Abs. 2 lit. c | BIB | IB | VO | Zusatzleistung, ambulant oder stationär ² | S |
+| 6 | Tagesstruktur – Sozialpsychiatrie | 11 Abs. 2 lit. d | PABI/PATH ⁵ | – | VO | ambulant | TS |
+| 6 | Berufsvorbereitung – Sozialpsychiatrie | 11 Abs. 2 lit. e | PABV | – | VO | ambulant, mobil (Nachsorge) ³ | TS |
+| 6 | Tagesstruktur in Wohnhäusern | 11 Abs. 2 lit. f | BTW/BTWI | TS Wohnen | VO | ambulant und stationär | TS |
+| 6 | Inklusive Arbeit | 11 Abs. 2 lit. g | BIA/PIA | Inkl. Arbeit | VO | mobil | S |
+| 6 | Persönliche Assistenz am Arbeitsplatz | 11 Abs. 2 lit. h | BBA | PAA | VO | mobil | S |
+| 7 | Wohnen exklusive Berufsvorbereitung | 12 Abs. 2 lit. a | BVW | Wohnen exkl. BV | VO | stationär | TS |
+| 7 | Begleitetes Wohnen in einer Wohngemeinschaft | 12 Abs. 2 lit. b | BWG | – | VO | stationär | TS |
+| 7 | Wohnen exklusive Tagesstruktur | 12 Abs. 2 lit. c | BWH/BWHI | Wohnen exkl. TS | VO | stationär | TS |
+| 7 | Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | 12 Abs. 2 lit. d | PWG | – | VO | stationär | TS |
+| 7 | Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | 12 Abs. 2 lit. e | PWGG/PWGI ⁴ | – | VO | stationär | TS |
+
+¹ Nicht im TTHG. Gemeinsames Angebot der Abteilung Inklusion und Kinder- und Jugendhilfe mit der Abteilung Gesundheit. Bis zur Novelle LGBl. Nr. 17/2022 in § 8 Abs. 2 lit. d TTHG geregelt (Präambel Sozialpädiatrische Versorgungs-Richtlinie); umfasst keine Psychotherapie (EB zu § 8). ² Zusatzleistung zu Internat, Berufsvorbereitung, Tagesstruktur, Tagesstruktur in Wohnhäusern und Wohnen exklusive Tagesstruktur; nur traditionelle Behindertenhilfe. In der Praxis vereinzelt auch zu Wohnen exklusive Berufsvorbereitung (BVW): Datenstand 2024 eine Person (BIB-Erhebung der argeSODiT im Rahmen der Leistungsbeschreibungsgruppe, Frühjahr 2025). ³ Finanzierung grundsätzlich über AMS und PVA; Land übernimmt PVA-Anteil bei Ablehnung durch die PVA. ⁴ PWGI = Sondertarif „intensiv“, bedingt durch dienstleisterinnenspezifische Gründe (Anlage Tarife). Die Anlage bezeichnet BKJF als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“; verbindlich ist die TTHG-Bezeichnung. ⁵ Eine Leistungsbeschreibung (Anlage 11 zur VO) mit zwei Varianten: PABI = Sozialpsychiatrie allgemein (Begleitschlüssel 1 : 6, Mindest-QG 70 %), PATH = Menschen mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %); Kombination mit Einzelförderung ASS nur bei PATH.
+
+Hinweise aus den Erläuternden Bemerkungen (EB, Stand Stammfassung 2018): Tagesbetreuung für Kinder und Jugendliche und Internat (§ 10 Abs. 1 lit. a, b) umfassen nur das bereits bestehende Angebot (2018: Landessonderschule Kramsach, Zentrum für Hör- und Sprachpädagogik Mils, St. Raphael für die Landesblinden- und -sehbehindertenschule, Elisabethinum des SLW). Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (§ 10 Abs. 1 lit. c) = Einrichtung „Space“ von pro mente Tirol. Hausunterricht für schulpflichtige Kinder und Jugendliche (§ 9 Abs. 2 lit. f) setzt die Befreiung vom Schulbesuch nach § 15 Schulpflichtgesetz 1985 voraus; kein „häuslicher Unterricht“ im Sinn des § 11 Schulpflichtgesetz 1985. Kinder und Jugendliche, die nicht in der Familie wohnen können, grundsätzlich in Einrichtungen der Kinder- und Jugendhilfe, ergänzt um behinderungsspezifische Leistungen.
+
+Gruppen 1–7 entsprechen §§ 6–12 TTHG; Gruppe 2 = Therapien (§ 8), Gruppe 3 = Kommunikation und Orientierung (§ 7).
+
+Leistungen nach § 5 Abs. 1 lit. a bis g TTHG können auch als persönliches Budget und damit als Zuschuss gewährt werden (§ 5 Abs. 2 TTHG); Details regelt die Persönliches Budget-Richtlinie.
+
+
+---
+
+## Quellen (`references/quellen.md`)
+
+Stand: 27.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+
+### Gesetz
+- Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
+
+### Verordnungen
+- Tarif- und Abrechnungs-Verordnung, zuletzt geändert durch VBl. Tirol Nr. 62/2025 (§ 5, in Kraft seit 06.06.2025), samt Anlage Tarife (zuletzt geändert durch VBl. Tirol Nr. 92/2024, gültig ab 01.01.2024; laut RIS keine spätere Tarifanpassung, Stand 20.11.2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarif-vo.md) – [Quelltext Tarife](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarife.md) – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000728
+- Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/kostenbeitrags-vo.md) – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000730
+- TTHG-Leistungs-Verordnung (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026): Stammtext (§§ 1–3) sowie Anlagen 1–5 und 7–21 – [Quelltext Stammtext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000963
+  - Quelltexte der Anlagen: [1](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-01-einzelfoerderung-ass.md) · [2](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-02-gruppenfoerderung-ass.md) · [3](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-03-foerderung-im-haeuslichen-umfeld.md) · [4](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-04-mobile-fruehfoerderung.md) · [5](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-05-mobile-foerderung-ab-6.md) · [6](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-06-eltern-kind-gruppe.md) · [7](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-07-vollzeitbegleitetes-wohnen-kj-sozialpsychiatrie.md) · [8](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-08-berufsvorbereitung.md) · [9](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-09-tagesstruktur.md) · [10](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-10-intensivbegleitung.md) · [11](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-11-tagesstruktur-sozialpsychiatrie.md) · [12](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-12-berufsvorbereitung-sozialpsychiatrie.md) · [13](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-13-tagesstruktur-in-wohnhaeusern.md) · [14](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-14-inklusive-arbeit.md) · [15](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-15-persoenliche-assistenz-am-arbeitsplatz.md) · [16](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-16-wohnen-exklusive-berufsvorbereitung.md) · [17](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-17-begleitetes-wohnen-wohngemeinschaft.md) · [18](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-18-wohnen-exklusive-tagesstruktur.md) · [19](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-19-begleitetes-wohnen-exkl-tagesstruktur-sozialpsychiatrie.md) · [20](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-20-begleitetes-wohnen-inkl-tagesstruktur-sozialpsychiatrie.md) · [21](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/leistungs-vo-anlage-21-gewaltschutz.md)
+
+### Richtlinien
+- TTHG-Leistungs-Richtlinie, Fassung 24.03.2026: Anlagen 3, 4 und 11 (Anlage 11 ist identisch mit Anlage 21 zur TTHG-Leistungs-Verordnung, Gewaltschutz) – Quelltexte: [3](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-03-mobile-begleitung.md) · [4](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-04-sozialpsychiatrische-einzelbegleitung.md)
+- Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019, in Kraft seit 01.11.2019 (Formeln nur verwiesen) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-kostenbeitrag.md)
+- Richtlinie des Landes Tirol betreffend die Förderung der Kurzzeitpflege und Kurzzeitbetreuung für Menschen mit Behinderung, Fassung 15.01.2019, in Kraft seit 01.02.2019 (ersetzt Fassung 19.05.2015) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-kurzzeit.md)
+
+### Gesetzesmaterialien (keine Rechtsnormen)
+- Erläuternde Bemerkungen (EB) zum Entwurf des TTHG (Stammfassung LGBl. Nr. 32/2018, in Kraft seit 01.07.2018): Auslegungshilfe, keine Ebene im Stufenbau; der Wortlaut der geltenden Fassung geht vor. Die EB beziehen sich auf die Stammfassung, spätere Novellen sind nicht abgedeckt (z. B. LGBl. Nr. 17/2022: Therapien in die Privatwirtschaftsverwaltung überführt, psychologische Behandlung aus dem TTHG gestrichen) → Paragraphenverweise an der geltenden Fassung prüfen. – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg-erlaeuternde-bemerkungen.md)
+
+### Planungsdokumente (keine Rechtsnormen)
+- Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (§ 44 TTHG), veröffentlicht November 2026 → bep.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/plaene/bep-behindertenhilfe-2027-2031.md)
+- Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, beschlossen von der Landesregierung am 18.02.2025 (keine Grundlage im TTHG) → bep-psychosozial.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/plaene/bep-psychosozial-2025-2035.md)
+
+### Trägerspezifische Bezeichnungen (keine Rechtsnormen)
+- Lebenshilfe Tirol: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 → traegerbezeichnungen.md
+
+### Erhebungen (keine Rechtsquellen)
+- BIB-Erhebung der argeSODiT (Excel), erhoben im Frühjahr 2025 im Rahmen der Leistungsbeschreibungsgruppe (LB-Gruppe), Datenstand 2024; nicht Teil des Skills, nur einzelne Angaben übernommen (Intensivbegleitung zu Wohnen exklusive Berufsvorbereitung) → leistungskatalog.md, lb-eckdaten.md
+
+### Wissensstand von Fachpersonen (keine Rechtsquellen)
+Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
+- Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
+
+### Nicht im Skill berücksichtigt
+Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.
+- Anlage 6 zur TTHG-Leistungs-Verordnung (Eltern-Kind-Gruppe) – Quelltext oben bei den Anlagen
+- Stammtext TTHG-Leistungs-Richtlinie; Anlagen 1, 2 und 5–10 zur TTHG-Leistungs-Richtlinie – Quelltexte: [1](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-01-persoenliche-assistenz.md) · [2](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-02-familienunterstuetzung.md) · [5](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-05-unterstuetzte-kommunikation.md) · [6](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-06-sehbehinderung-blindheit.md) · [7](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-07-dolmetschleistungen.md) · [8](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-08-ergotherapie.md) · [9](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-09-logopaedie.md) · [10](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/leistungs-rl-anlage-10-physiotherapie.md)
+- Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung; Erläuterungen zu späteren TTHG-Novellen
+- Arbeitsplatzzuschuss-Verordnung LGBl. Nr. 82/2018 – https://www.ris.bka.gv.at/eli/lgbl/TI/2018/82/20180717
+- Aufwertungszahl-Verordnung 2026 – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20001050
+- Schlichtungsstelle-Verordnung LGBl. Nr. 86/2018
+- Sozialpädiatrische Versorgungs-Richtlinie (Fassung 30.05.2023) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-sozialpaediatrische-versorgung.md)
+- Persönliches Budget-Richtlinie (Fassung 30.11.2021) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-persoenliches-budget.md); Begleitmaterial (Flyer, Infoheft, Leicht Lesen) nicht vorliegend
+- Förder-Richtlinie, sonstige Zuschüsse nach § 20 TTHG (Fassung 10.07.2018) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-foerderung.md)
+- Sucht-Richtlinie (Fassung 07.07.2020) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-sucht.md)
+- Schulassistenz-Richtlinie
+- Therapien-Richtlinie (offen, ob noch eigenständig; Ergotherapie, Logopädie und Physiotherapie sind Anlagen 8–10 zur TTHG-Leistungs-Richtlinie)
+
+Übersicht aller Dokumente: Land Tirol → Inklusion und Kinder- und Jugendhilfe → Behindertenhilfe → Gesetze, Verordnungen und Richtlinien.
+
+### Bekannte Fehler und Ungenauigkeiten in Quellen
+- Fehlverweise Löschfrist (Standard 12): Anlage 18 zur VO → § 53 Abs. 9; Anlage 8 zur VO → § 58 Abs. 9; richtig § 53 Abs. 11 TTHG
+- BEP Behindertenhilfe 2027–2031, Empfehlungsteil: Überschrift „Persönliches Budget (§ 15 Abs. 2)“ ungenau – § 15 Abs. 2 ist die Ermächtigung für die Persönliches Budget-Richtlinie; Grundlage des persönlichen Budgets ist § 5 Abs. 2 TTHG (Zuschussart § 15 Abs. 1 lit. f) → in eigenen Texten § 5 Abs. 2 TTHG zitieren
+- BEP psychosoziale Versorgung 2025–2035: TTHG in der Fassung LGBl. Nr. 102/2023 zitiert (veraltet); Zielgruppe Tagesstruktur – Sozialpsychiatrie (S. 63) verkürzt dargestellt, maßgeblich ist Anlage 11 zur TTHG-Leistungs-Verordnung
+- Kurzzeit-Richtlinie (Fassung 15.01.2019): verwendet die veraltete Abkürzung „THG“ (= TTHG), im Titel „Menschen mit Behinderung“ (Singular) und „Privatrechtsverwaltung“ (Präambel) neben „Privatwirtschaftsverwaltung“ (§ 5) → in eigenen Texten TTHG, „Menschen mit Behinderungen“, „Privatwirtschaftsverwaltung“; Titel der Richtlinie im Original zitieren
+
+
+---
+
+## Trägerspezifische Bezeichnungen Behindertenhilfe Tirol (`references/traegerbezeichnungen.md`)
+
+Stand: 20.11.2026. Verbindlich sind die Bezeichnungen nach TTHG (→ leistungskatalog.md). Trägerspezifische Bezeichnungen dienen nur dazu, Begriffe aus der Praxis einzelner Dienstleisterinnen zu erkennen und der TTHG-Leistung zuzuordnen. In formellen und trägerübergreifenden Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
+
+Aufbau: Spalte 1 = Leistungscode (Tarif laut Anlage Tarife zur Tarif- und Abrechnungs-VO). Je Dienstleisterin eigene Zeilen mit Kürzel in der Spalte „Dienstleisterin“ (Legende unten).
+
+| Leistungscode | TTHG-Leistung | Dienstleisterin | Code intern | Bezeichnung intern | Hinweis |
+|---|---|---|---|---|---|
+| BB | Persönliche Assistenz | LHT | PA | Persönliche Assistenz | – |
+| BFE | Familienunterstützung für Kinder und Jugendliche | LHT | FAFE | Freizeitassistenz und Familienentlastung | – |
+| BFE | Familienunterstützung für Kinder und Jugendliche | LHT | FeB | Ferienbegleitung | – |
+| BMB | Mobile Begleitung | LHT | MOBE | Mobile Begleitung | – |
+| BMB | Mobile Begleitung | LHT | MOBE A | MOBE Aufstockung | – |
+| BMB | Mobile Begleitung | LHT | MOBE F A | MOBE Freizeit Aufstockung | – |
+| BKFF | Mobile Frühförderung | LHT | FFFB | Frühförderung und Familienbegleitung | – |
+| BABV | Berufsvorbereitung | LHT | BV | Berufsvorbereitung | nur mit BV-Tarif |
+| BATH/BATI | Tagesstruktur | LHT | UA | Unterstütztes Arbeiten | ¹ |
+| BATH/BATI | Tagesstruktur | LHT | ERPROB UA | Erprobung Unterstütztes Arbeiten | ⁴ |
+| BATH/BATI | Tagesstruktur | LHT | KZA UA | Kurzzeitaufenthalt Unterstütztes Arbeiten | ⁴ |
+| BATH/BATI | Tagesstruktur | LHT | KZA UA Zusatz | Kurzzeitaufenthalt UA Zusatz | zusätzlicher Kurzzeitaufenthalt zu bestehendem UA; ⁴ |
+| BIB | Intensivbegleitung | LHT | IB Arbeit | Intensivbegleitung Arbeit | – |
+| BIB | Intensivbegleitung | LHT | IB Wohnen | Intensivbegleitung Wohnen | – |
+| BIB | Intensivbegleitung | LHT | IB Wohnen TBG | Intensivbegleitung Wohnen Tagesbegleitung | findet im Wohnhaus statt |
+| BTW/BTWI | Tagesstruktur in Wohnhäusern | LHT | TBG VBW | Tagesbegleitung VBW | – |
+| BTW/BTWI | Tagesstruktur in Wohnhäusern | LHT | TBG KZA VBW | Tagesbegleitung KZA VBW | Tagesbegleitung Kurzzeitaufenthalt VBW; ⁴ |
+| BIA | Inklusive Arbeit | LHT | Inkl Arbeit | Inklusive Arbeit | – |
+| BBA | Persönliche Assistenz am Arbeitsplatz | LHT | Inkl Arbeit PA | Inkl Arbeit Persönliche Assistenz | – |
+| BWH/BWHI | Wohnen exklusive Tagesstruktur | LHT | VBW | Vollzeitbegleitetes Wohnen | ² |
+| BWH/BWHI | Wohnen exklusive Tagesstruktur | LHT | ERPROB VBW | Erprobung Vollzeitbegleitetes Wohnen | ⁴ |
+| BWH/BWHI | Wohnen exklusive Tagesstruktur | LHT | KZA VBW | Kurzzeitaufenthalt Vollzeitbegleitetes Wohnen | ⁴ |
+| BWH/BWHI | Wohnen exklusive Tagesstruktur | LHT | ERPROB TBG | Erprobung Tagesbegleitung VBW | ³; ⁴ |
+
+¹ Verwechslungsgefahr: „Unterstütztes Arbeiten“ (LHT) ist die Tagesstruktur, nicht die Inklusive Arbeit. ² Verwechslungsgefahr: „Vollzeitbegleitetes Wohnen“ (LHT) ist Wohnen exklusive Tagesstruktur (BWH/BWHI), nicht die TTHG-Leistung „Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie“ (PWGJ). ³ Zuordnung wie in der Quelle übernommen; die übrigen Tagesbegleitungs-Codes (TBG) sind dort Tagesstruktur in Wohnhäusern zugeordnet. ⁴ Erprobung und Kurzzeitaufenthalt sind in der Quelle der jeweiligen Regelleistung zugeordnet; das Verhältnis zur Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung ist nicht geprüft.
+
+Abkürzungen LHT: ERPROB = Erprobung · IB = Intensivbegleitung · KZA = Kurzzeitaufenthalt · MOBE = Mobile Begleitung · PA = Persönliche Assistenz · TBG = Tagesbegleitung · UA = Unterstütztes Arbeiten · VBW = Vollzeitbegleitetes Wohnen
+
+Dienstleisterinnen (Legende):
+
+LHT = Lebenshilfe Tirol · Quelle: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 · Angebote ohne TTHG-Zuordnung in der Quelle sind nicht aufgenommen.
