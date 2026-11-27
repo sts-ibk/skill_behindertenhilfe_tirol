@@ -39,6 +39,6 @@ Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selb
 
 ## Rückmeldungen
 
-Fehler, Lücken oder Praxiswissen (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde) sind willkommen. Die KI hilft, Rückmeldungen während der Arbeit zu sammeln; gesammelt bitte an Stefan, Lebenshilfe Tirol: s.salzgeber@lebenshilfe.tirol
+Fehler, Lücken oder Praxiswissen (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde) sind willkommen. Die KI hilft, Rückmeldungen während der Arbeit zu sammeln; gesammelt bitte an: tthg.skill@gmail.com
 
 Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol
