@@ -1,17 +1,20 @@
 #!/bin/sh
 # Erzeugt die Weitergabedateien in zum_weitergeben/ (aus dem Repo-Hauptordner aufrufen).
 # 1) ZIP mit SKILL.md, references/ und quellen/ im Ordner fachsprache-behindertenhilfe-tirol/
+# Feste Dateinamen ohne Datum, damit verschickte Links gültig bleiben.
 # 2) eine Markdown-Datei mit SKILL.md und allen references/*.md (Quelltexte nur verlinkt)
+# 3) LIESMICH.md aus pflege/readme_vorlage.md (Stand = heutiges Datum)
 set -e
 STAND=$(date +%Y-%m-%d)
 NAME=skill_behindertenhilfe_tirol
 OUT=zum_weitergeben
 TMP=$(mktemp -d)
+mkdir -p "$OUT"
 rm -f "$OUT"/*.zip "$OUT"/*.md
 mkdir -p "$TMP/fachsprache-behindertenhilfe-tirol"
 cp -r SKILL.md references quellen "$TMP/fachsprache-behindertenhilfe-tirol/"
-(cd "$TMP" && zip -qr -X "$OLDPWD/$OUT/${NAME}_${STAND}.zip" fachsprache-behindertenhilfe-tirol)
-MD="$OUT/${NAME}_${STAND}.md"
+(cd "$TMP" && zip -qr -X "$OLDPWD/$OUT/${NAME}.zip" fachsprache-behindertenhilfe-tirol)
+MD="$OUT/${NAME}.md"
 {
   cat SKILL.md
   printf '\n\n---\n\n> **Hinweis zu dieser Gesamtdatei:** Alle Referenzdateien folgen unten als eigene Abschnitte. Verweise wie `references/glossar.md` meinen den Abschnitt mit diesem Dateinamen. Die Quelltexte (Gesetz, Verordnungen, Richtlinien, Pläne) sind in `references/quellen.md` verlinkt.\n'
@@ -21,4 +24,5 @@ MD="$OUT/${NAME}_${STAND}.md"
   done
 } > "$MD"
 rm -rf "$TMP"
+sed "s/{{STAND}}/$(date +%d.%m.%Y)/" pflege/readme_vorlage.md > "$OUT/LIESMICH.md"
 ls -la "$OUT"
