@@ -57,6 +57,9 @@ Stand: 27.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Ausbildungs-/Qualifikationsmatrix, Entwurf 27.11.2026 (Version 0.1, für AG Qualität, nicht beschlossen) (Quelltext: qualifikationen/qualifikationsmatrix.md; qualifikationen.md, glossar.md). Erzeugt aus der normalisierten Excel-Fassung (Blätter Matrix_Zuordnung, Ausbildungen, Vorgaengerausb., abgelehnte Ausb., Fussnoten, Gruppen, Leistungen) mit `pflege/matrix2md.py`; einleitende Anmerkungen und Tabelle „Nicht mehr anerkannte Ausbildungen“ aus der Word-Fassung (nicht in Excel). Nicht übernommen: Versionen, Matrix (Kreuztabelle, Kontrolle: 381 Zellen = 381 Einträge), Matrix_Historie, KI-Protokoll, Prüfungen, Hilf_Fussnoten, Bearbeiternamen. Excel und Word nicht im Repo.
 - Künftig: Word-Fassung von der Seite der Abteilung; bei neuer Fassung Word-Strukturprüfung (W1–W7 laut Kapitel „Datenpflege und -integrität“ der Word-Datei), Quelltext neu erzeugen, Abweichungen zur Vorversion melden. Pflege der Excel weiterhin in Excel (KI-Protokoll, Office.js), nicht hier.
 
+### Dienstleisterinnen und Leistungsangebot
+- ✔ Liste sts (Lebenshilfe Tirol, argeSODiT) 2026, Excel mit Blättern „Dienstleister“ und „Leistungen_Dienstleister“ (nicht im Repo; dienstleisterinnen.md, leistungsangebot.md). Erzeugt mit `pflege/dienstleisterinnen2md.py` (Aufruf: Excel-Pfad, Stand). Doppelte Rechtsträgerinnen zusammengeführt (gleiche Kurzbezeichnung und Mail-Domain: AufBauWerk, pro mente, PSP); Codes der Quelle auf Leistungscodes laut leistungskatalog.md abgebildet, Abweichungen in Klammer; Dolmetschleistungen ohne Code → BGD. Lücken der Quelle (u. a. BWH/BWHI, PWG, PWGG, BKEK/BKEL ohne Dienstleisterin) nicht ergänzt.
+
 ### Trägerspezifische Bezeichnungen
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
 

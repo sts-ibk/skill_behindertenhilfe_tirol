@@ -5,7 +5,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Stand: 27.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Stand: 27.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -115,6 +115,8 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/traegerbezeichnungen.md` – trägerspezifische Leistungsbezeichnungen einzelner Dienstleisterinnen (derzeit Lebenshilfe Tirol), Spalte 1 = Leistungscode
 - `references/lb-eckdaten.md` – Eckdaten je Leistungsbeschreibung
 - `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards
+- `references/dienstleisterinnen.md` – Dienstleisterinnen (Anbieterinnen) mit Kurzbezeichnung und Website
+- `references/leistungsangebot.md` – welche Dienstleisterin welche Leistung anbietet (je Leistung und je Dienstleisterin)
 - `references/glossar.md` – Kernbegriffe
 - `references/qualifikationen.md` – Ausbildungs-/Qualifikationsmatrix (Entwurf): Lesehilfe, Status, Link auf den Quelltext
 - `references/finanzierung.md` – Kostenbeiträge und Abrechnung
@@ -265,6 +267,52 @@ Nutzerinnen je Leistung 2019 → 2024:
 ### Hinweise zu Bezeichnungen und Fehlern im BEP
 - Abweichende Bezeichnungen (nicht übernehmen, TTHG verbindlich): „Einzel-/Gruppenförderung für Menschen mit Autismus“ (TTHG: … mit Autismus-Spektrum-Störungen) · „Begleitung von Menschen mit Sehbehinderung oder Blindheit“ (TTHG: Sehbehinderungen) · „Fahrtkostenerstattung“ (TTHG § 17: Ersatz von Fahrtkosten)
 - Kapitelüberschrift „Persönliches Budget (§ 15 Abs. 2)“ im Empfehlungsteil: ungenau – § 15 Abs. 2 ist die Ermächtigung für die Persönliches Budget-Richtlinie; Grundlage des persönlichen Budgets ist § 5 Abs. 2 TTHG (Zuschussart § 15 Abs. 1 lit. f)
+
+
+---
+
+## Dienstleisterinnen der Behindertenhilfe Tirol (`references/dienstleisterinnen.md`)
+
+Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
+
+| Kurzbezeichnung | Dienstleisterin | Mail-Domain | Website |
+|---|---|---|---|
+| arbas | arbas Tirol | @arbas.at | https://www.arbas.at |
+| Arche | Arche Tirol | @arche-tirol.at | https://www.arche-tirol.at |
+| AufBauWerk | AufBauWerk; AufBauWerk - Unternehmen für junge Menschen | @aufbauwerk.com | https://www.aufbauwerk.com |
+| aurea | aurea (next) - Reha-Autismus gem. GmbH | @aurea-tirol.at | https://www.aurea-tirol.at |
+| Autistenhilfe | Verein Autistenhilfe und Wahrnehmungsentwicklung in Tirol | @autistenhilfe.tirol | https://www.autistenhilfe.tirol |
+| BSVT | Blinden- und Sehbehinderten- verband Tirol (BSVT) | @bsvt.at | https://www.bsvt.at |
+| Caritas | Caritas | @caritas.tirol | https://www.caritas-tirol.at |
+| De La Tour | Diakonie de la Tour - Sprungbrett Glöcklturm | @diakonie-delatour.at | https://www.diakonie.at/unsere-angebote-und-einrichtungen/sprungbrett-gloecklturm |
+| Diakoniewerk | Diakoniewerk Soziale Dienstleistungen GmbH | @diakoniewerk.at | https://www.diakoniewerk.at |
+| Emmaus | Verein Emmaus Innsbruck | @emmaus-innsbruck.at | https://www.emmaus-innsbruck.at |
+| forKIDS | Diakoniewerk - forKIDS Therapiezentrum | @diakoniewerk.at | https://www.forkids-therapiezentrum.at |
+| Gehörlosenverband | Gehörlosenverband Tirol | @gehoerlos-tirol.at | https://www.gehoerlos-tirol.at |
+| HPF | Heilpädagogische Familien gGmbH | @hpfamilien.at | https://www.hpfamilien.at |
+| IBBA | IBBA gem. GmbH | @ibba.at | https://www.ibba.at |
+| ifs | ifs SIB Tirol - Institut für Sozialdienste gGmbH | @ifs.at | https://www.ifs.at |
+| Impulse Völs | Impulse Völs | @impulsevoels.at | https://www.impulsevoels.at |
+| innovia | innovia gem. GmbH | @innovia.at | https://www.innovia.at |
+| IWO | IWO - Integriertes Wohnen Tirol gem. GmbH | @iwo.tirol | https://iwo.tirol |
+| Johanniter | Johanniter Tirol Gesundheits- und soziale Dienste mildtätige GmbH | @johanniter.at | https://www.johanniter.at |
+| Lebenshilfe | Lebenshilfe Tirol gem. GmbH | @lebenshilfe.tirol | https://lebenshilfe.tirol |
+| lebenswelt | lebenswelttirol - sprachwerkstatt | @lebenswelt-tirol.at | https://www.lebenswelt-tirol.at |
+| MOHI | MoHi Tirol gem. GmbH | @mohi-tirol.at | https://www.mohi-tirol.at |
+| Netzwerk St. Josef | Netzwerk St. Josef - Barmherzige Schwestern Zams GmbH | @semh-zams.at | https://www.soziale-einrichtungen.at/leben/netzwerk-st-josef.html |
+| pro mente | pro mente tirol gem. GmbH | @promente-tirol.at | https://www.promente-tirol.at |
+| PSP | PSP gem. GmbH - Psychosozialer Pflegedienst Tirol; PSP Tirol - Verein Psychosozialer Pflegedienst | @psptirol.org | https://www.psptirol.org |
+| sli | Selbstbestimmt Leben | @selbstbestimmt-leben.at | https://selbstbestimmt-leben.at |
+| slw | slw - Soziale Dienste GmbH | @slw.at | https://www.slw.at |
+| St. Raphael | St. Raphael GmgH Internat u. Tagesheim | @sankt-raphael.at | https://www.sankt-raphael.at |
+| start pro mente | start pro mente gem. GmbH | @startpromente.at | https://www.startpromente.at |
+| TAFIE | TAFIE gem. GmbH | @tafie.at | https://www.tafie.at |
+| UK-Unterwegs | Verein UK-Unterwegs | @uk-unterwegs.at | https://www.uk-unterwegs.at |
+| Via Claudia | Heim Via Claudia - Alten- u.Pflegeheime der Barmherzigen Schwestern Innsbruck GmbH | @bhsi-heime.at | https://www.barmherzige-schwestern-heime.at |
+| Vianova | Vianova | @vianova-austria.at | https://www.vianova-austria.at |
+| W.I.R. | W.I.R. gem. GmbH | @wir-ggmbh.at | https://wir-sozialdienstleistungen.tirol |
+
+Ohne Leistungszuordnung in der Quelle: Autistenhilfe, Emmaus, Johanniter, lebenswelt.
 
 
 ---
@@ -1243,6 +1291,105 @@ Die eingesetzten Methoden bzw. Vorgehensweisen werden im Vorfeld festgelegt. Ein
 
 ---
 
+## Leistungsangebot der Dienstleisterinnen (`references/leistungsangebot.md`)
+
+Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
+
+### Je Leistung
+
+#### Gruppe 1: Mobile Unterstützungsleistungen
+
+- **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
+- **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
+- **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente
+
+#### Gruppe 2: Therapien und psychologische Behandlungen
+
+- **BHE** Ergotherapie: Diakoniewerk, forKIDS, Netzwerk St. Josef, slw
+- **BHL** Logopädie: Diakoniewerk, forKIDS, Netzwerk St. Josef, slw
+- **BHP** Physiotherapie: Caritas, Diakoniewerk, forKIDS, Netzwerk St. Josef, slw
+- **BHI** Psychologische Behandlung: forKIDS
+
+#### Gruppe 3: Leistungen der Kommunikation und Orientierung
+
+- **BSG** Unterstützte Kommunikation: AufBauWerk, UK-Unterwegs
+- **BBG** Begleitung von Menschen mit Sehbehinderungen oder Blindheit: BSVT
+- **BGD** Dolmetschleistungen (Quelle: ohne Code): Gehörlosenverband
+
+#### Gruppe 4: Pädagogische Förderung
+
+- **BEF** Einzelförderung für Menschen mit Autismus-Spektrum-Störungen: aurea
+- **BGF** Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen: aurea
+- **BHF** Förderung im häuslichen Umfeld: aurea, HPF
+- **BKFF** Mobile Frühförderung: BSVT, HPF, Lebenshilfe
+- **BKJF** Mobile Förderung für Kinder und Jugendliche ab dem 6. Lebensjahr: HPF
+- **BSHU** Hausunterricht für schulpflichtige Kinder und Jugendliche: HPF
+- **BKEK/BKEL** Eltern-Kind-Gruppe: – keine Dienstleisterin in der Quelle
+
+#### Gruppe 5: Tagesstruktur-Wohnen für Kinder und Jugendliche
+
+- **BSE/BLE/BSEI** Tagesbetreuung für Kinder und Jugendliche (Quelle: BSE/I & BLE I): slw, St. Raphael
+- **BSI/BLI/BSII** Internat (Quelle: BSI/I & BLI/I): slw, St. Raphael
+- **PWGJ** Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie: pro mente
+
+#### Gruppe 6: Arbeit-Tagesstruktur
+
+- **BABV** Berufsvorbereitung: AufBauWerk, Diakoniewerk, IBBA, Lebenshilfe, slw, TAFIE
+- **BATH/BATI** Tagesstruktur: Arche, Caritas, De La Tour, Diakoniewerk, IBBA, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, Via Claudia, W.I.R.
+- **BIB** Intensivbegleitung: Arche, AufBauWerk, Caritas, De La Tour, Diakoniewerk, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, St. Raphael, TAFIE, W.I.R.
+- **PABI/PATH** Tagesstruktur – Sozialpsychiatrie: aurea, pro mente, PSP, start pro mente
+- **PABV** Berufsvorbereitung – Sozialpsychiatrie: pro mente
+- **BTW/BTWI** Tagesstruktur in Wohnhäusern (Quelle: BTW/I): Arche, Caritas, Diakoniewerk, ifs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, W.I.R.
+- **BIA/PIA** Inklusive Arbeit: arbas, innovia, Lebenshilfe, Vianova, W.I.R.
+- **BBA** Persönliche Assistenz am Arbeitsplatz: arbas, innovia, Lebenshilfe, sli, Vianova, W.I.R.
+
+#### Gruppe 7: Wohnen
+
+- **BVW** Wohnen exklusive Berufsvorbereitung: AufBauWerk
+- **BWG** Begleitetes Wohnen in einer Wohngemeinschaft: slw
+- **BWH/BWHI** Wohnen exklusive Tagesstruktur: – keine Dienstleisterin in der Quelle
+- **PWG** Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
+- **PWGG/PWGI** Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
+
+### Je Dienstleisterin
+
+| Dienstleisterin | Leistungscodes |
+|---|---|
+| arbas | BIA/PIA, BBA |
+| Arche | BATH/BATI, BIB, BTW/BTWI |
+| AufBauWerk | BSG, BABV, BIB, BVW |
+| aurea | BEF, BGF, BHF, PABI/PATH |
+| BSVT | BBG, BKFF |
+| Caritas | BHP, BATH/BATI, BIB, BTW/BTWI |
+| De La Tour | BMB, BATH/BATI, BIB |
+| Diakoniewerk | BMB, BHE, BHL, BHP, BABV, BATH/BATI, BIB, BTW/BTWI |
+| forKIDS | BHE, BHL, BHP, BHI |
+| Gehörlosenverband | BGD |
+| HPF | BHF, BKFF, BKJF, BSHU |
+| IBBA | BABV, BATH/BATI |
+| ifs | BTW/BTWI |
+| Impulse Völs | BATH/BATI, BIB |
+| innovia | BIA/PIA, BBA |
+| IWO | PN |
+| Lebenshilfe | BB, BFE, BMB, BKFF, BABV, BATH/BATI, BIB, BTW/BTWI, BIA/PIA, BBA |
+| MOHI | BFE, BMB, PN |
+| Netzwerk St. Josef | BMB, BHE, BHL, BHP, BATH/BATI, BIB, BTW/BTWI |
+| pro mente | PN, PWGJ, PABI/PATH, PABV |
+| PSP | PN, PABI/PATH |
+| sli | BB, BBA |
+| slw | BB, BMB, BHE, BHL, BHP, BSE/BLE/BSEI, BSI/BLI/BSII, BABV, BATH/BATI, BIB, BTW/BTWI, BWG |
+| St. Raphael | BSE/BLE/BSEI, BSI/BLI/BSII, BIB |
+| start pro mente | PN, PABI/PATH |
+| TAFIE | BABV, BATH/BATI, BIB, BTW/BTWI |
+| UK-Unterwegs | BSG |
+| Via Claudia | BMB, BATH/BATI |
+| Vianova | BB, BFE, BMB, BIA/PIA, BBA |
+| W.I.R. | BMB, BATH/BATI, BIB, BTW/BTWI, BIA/PIA, BBA |
+
+
+---
+
 ## Leistungskatalog Behindertenhilfe Tirol (`references/leistungskatalog.md`)
 
 Stand: 20.11.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
@@ -1363,6 +1510,9 @@ Stand: 27.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ### Qualifikationen (keine Rechtsnormen)
 - Ausbildungs-/Qualifikationsmatrix Behindertenhilfe Tirol: **Entwurf vom 27.11.2026 (Version 0.1), wird in die AG Qualität eingebracht, nicht beschlossen** → qualifikationen.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/qualifikationen/qualifikationsmatrix.md). Die geltende Fassung veröffentlicht das Land Tirol.
 
+### Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
+- Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md
+
 ### Trägerspezifische Bezeichnungen (keine Rechtsnormen)
 - Lebenshilfe Tirol: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 → traegerbezeichnungen.md
 
@@ -1401,7 +1551,7 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 
 ## Trägerspezifische Bezeichnungen Behindertenhilfe Tirol (`references/traegerbezeichnungen.md`)
 
-Stand: 20.11.2026. Verbindlich sind die Bezeichnungen nach TTHG (→ leistungskatalog.md). Trägerspezifische Bezeichnungen dienen nur dazu, Begriffe aus der Praxis einzelner Dienstleisterinnen zu erkennen und der TTHG-Leistung zuzuordnen. In formellen und trägerübergreifenden Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
+Stand: 27.11.2026. Verbindlich sind die Bezeichnungen nach TTHG (→ leistungskatalog.md). Trägerspezifische Bezeichnungen dienen nur dazu, Begriffe aus der Praxis einzelner Dienstleisterinnen zu erkennen und der TTHG-Leistung zuzuordnen. In formellen und trägerübergreifenden Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
 
 Aufbau: Spalte 1 = Leistungscode (Tarif laut Anlage Tarife zur Tarif- und Abrechnungs-VO). Je Dienstleisterin eigene Zeilen mit Kürzel in der Spalte „Dienstleisterin“ (Legende unten).
 
@@ -1435,6 +1585,6 @@ Aufbau: Spalte 1 = Leistungscode (Tarif laut Anlage Tarife zur Tarif- und Abrech
 
 Abkürzungen LHT: ERPROB = Erprobung · IB = Intensivbegleitung · KZA = Kurzzeitaufenthalt · MOBE = Mobile Begleitung · PA = Persönliche Assistenz · TBG = Tagesbegleitung · UA = Unterstütztes Arbeiten · VBW = Vollzeitbegleitetes Wohnen
 
-Dienstleisterinnen (Legende):
+Dienstleisterinnen (Legende; vollständige Liste aller Dienstleisterinnen → dienstleisterinnen.md):
 
 LHT = Lebenshilfe Tirol · Quelle: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 · Angebote ohne TTHG-Zuordnung in der Quelle sind nicht aufgenommen.

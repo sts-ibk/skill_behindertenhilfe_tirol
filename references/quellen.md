@@ -26,6 +26,9 @@ Stand: 27.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ## Qualifikationen (keine Rechtsnormen)
 - Ausbildungs-/Qualifikationsmatrix Behindertenhilfe Tirol: **Entwurf vom 27.11.2026 (Version 0.1), wird in die AG Qualität eingebracht, nicht beschlossen** → qualifikationen.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/qualifikationen/qualifikationsmatrix.md). Die geltende Fassung veröffentlicht das Land Tirol.
 
+## Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
+- Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md
+
 ## Trägerspezifische Bezeichnungen (keine Rechtsnormen)
 - Lebenshilfe Tirol: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 → traegerbezeichnungen.md
 

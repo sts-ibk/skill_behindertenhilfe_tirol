@@ -1,6 +1,6 @@
 # Trägerspezifische Bezeichnungen Behindertenhilfe Tirol
 
-Stand: 20.11.2026. Verbindlich sind die Bezeichnungen nach TTHG (→ leistungskatalog.md). Trägerspezifische Bezeichnungen dienen nur dazu, Begriffe aus der Praxis einzelner Dienstleisterinnen zu erkennen und der TTHG-Leistung zuzuordnen. In formellen und trägerübergreifenden Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
+Stand: 27.11.2026. Verbindlich sind die Bezeichnungen nach TTHG (→ leistungskatalog.md). Trägerspezifische Bezeichnungen dienen nur dazu, Begriffe aus der Praxis einzelner Dienstleisterinnen zu erkennen und der TTHG-Leistung zuzuordnen. In formellen und trägerübergreifenden Texten die TTHG-Bezeichnung verwenden, die trägerspezifische Bezeichnung bei Bedarf in Klammer.
 
 Aufbau: Spalte 1 = Leistungscode (Tarif laut Anlage Tarife zur Tarif- und Abrechnungs-VO). Je Dienstleisterin eigene Zeilen mit Kürzel in der Spalte „Dienstleisterin“ (Legende unten).
 
@@ -34,6 +34,6 @@ Aufbau: Spalte 1 = Leistungscode (Tarif laut Anlage Tarife zur Tarif- und Abrech
 
 Abkürzungen LHT: ERPROB = Erprobung · IB = Intensivbegleitung · KZA = Kurzzeitaufenthalt · MOBE = Mobile Begleitung · PA = Persönliche Assistenz · TBG = Tagesbegleitung · UA = Unterstütztes Arbeiten · VBW = Vollzeitbegleitetes Wohnen
 
-Dienstleisterinnen (Legende):
+Dienstleisterinnen (Legende; vollständige Liste aller Dienstleisterinnen → dienstleisterinnen.md):
 
 LHT = Lebenshilfe Tirol · Quelle: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 · Angebote ohne TTHG-Zuordnung in der Quelle sind nicht aufgenommen.
