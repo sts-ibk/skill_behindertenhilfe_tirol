@@ -13,9 +13,11 @@ Inhalt: Sprach- und Antwortregeln, Leistungskatalog mit Leistungscodes, Glossar,
 
 ## Beta-Version
 
-Die Beta-Version ist für alle frei zugänglich. Einige Personen lade ich direkt zum Testen ein und bitte sie um Rückmeldung (siehe unten). Gerne darf die Version an alle weitergegeben werden, die damit arbeiten möchten und bereit sind, Rückmeldung zu geben. Bitte nicht breit streuen, sondern gezielt an Personen weitergeben, bei denen ihr damit rechnet, dass sie damit auch arbeiten.
+Die Beta-Version ist für alle frei zugänglich. Einige Personen lade ich direkt zum Testen ein und bitte sie um Rückmeldung (siehe unten). Gerne darf die Version an Personen weitergegeben werden, die damit arbeiten möchten und bereit sind, Rückmeldung zu geben. Bitte nicht breit streuen, sondern gezielt an Personen weitergeben, bei denen ihr damit rechnet, dass sie damit auch arbeiten.
 
 Breit informieren werde ich dann, wenn sich nach den ersten Rückmeldungen eine einigermaßen stabile Version abzeichnet.
+
+## Zwei Varianten
 
 **Markdown-Datei – alles in einer Datei, Quelltexte verlinkt**
 
