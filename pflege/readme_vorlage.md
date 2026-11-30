@@ -1,6 +1,6 @@
 # Skill „Fachsprache Behindertenhilfe Tirol“ – Kurzinfo
 
-Stand: {{STAND}}
+Version: Beta · Stand: {{STAND}}
 
 ## Worum es geht
 
