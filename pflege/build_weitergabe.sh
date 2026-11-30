@@ -10,7 +10,7 @@ NAME=skill_behindertenhilfe_tirol
 OUT=zum_weitergeben
 TMP=$(mktemp -d)
 mkdir -p "$OUT"
-rm -f "$OUT"/*.zip "$OUT"/*.md
+rm -f "$OUT"/*.zip "$OUT"/*.md "$OUT"/stand.txt
 mkdir -p "$TMP/fachsprache-behindertenhilfe-tirol"
 cp -r SKILL.md references quellen "$TMP/fachsprache-behindertenhilfe-tirol/"
 (cd "$TMP" && zip -qr -X "$OLDPWD/$OUT/${NAME}.zip" fachsprache-behindertenhilfe-tirol)
@@ -25,4 +25,7 @@ MD="$OUT/${NAME}.md"
 } > "$MD"
 rm -rf "$TMP"
 sed "s/{{STAND}}/$(date +%d.%m.%Y)/" pflege/readme_vorlage.md > "$OUT/LIESMICH.md"
+# 4) stand.txt für die Aktualitätsprüfung im Skill: „Version · Stand“ aus SKILL.md
+sed -n 's/^\*\*Version: \(.*\) · Stand: \([0-9.]*\)\.\*\*.*/\1 · \2/p' SKILL.md | head -1 > "$OUT/stand.txt"
+test -s "$OUT/stand.txt" || { echo "Stand-Zeile in SKILL.md nicht gefunden" >&2; exit 1; }
 ls -la "$OUT"

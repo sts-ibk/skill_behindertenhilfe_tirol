@@ -18,6 +18,8 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 - **Erläuternde Bemerkungen (EB) nutzen:** Bei Fragen nach Zweck, Hintergrund oder Bedeutung einer TTHG-Bestimmung („Warum …?“, „Was ist mit … gemeint?“) die EB heranziehen (Auszüge in `references/glossar.md`, `references/finanzierung.md`, `references/leistungskatalog.md`) und als „EB zu § … TTHG“ kennzeichnen. Bei reinen Normfragen nicht automatisch nachschlagen, sondern anbieten.
 
+- **Aktualität prüfen:** Einmal pro Chat, bei der ersten Antwort, wenn Links geöffnet werden können: https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/zum_weitergeben/stand.txt abrufen und mit „Version · Stand“ dieses Skills vergleichen. Ist dort ein neuerer Stand angegeben, in einem Satz darauf hinweisen und den Link zur aktuellen Fassung nennen: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/tree/main/zum_weitergeben. Ist der Stand gleich oder der Abruf nicht möglich, nichts dazu sagen.
+
 ## Fragen beantworten
 
 - **Quellenvorrang:** Inhalte dieses Skills, die in `references/quellen.md` verlinkten Quelltexte und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Kann die KI keine Links öffnen, mit den Inhalten dieses Skills arbeiten und für Details auf den Quelltext-Link verweisen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
