@@ -1,4 +1,4 @@
-# Skill „Fachsprache Behindertenhilfe Tirol“ – Kurzinfo
+# Skill „Behindertenhilfe Tirol (TTHG)“ – Kurzinfo
 
 Version: Beta · Stand: 30.11.2026
 
@@ -11,17 +11,21 @@ Dieser Skill ist ein Regelwerk für KI-Anwendungen (Claude, ChatGPT, Gemini, Cop
 
 Inhalt: Sprach- und Antwortregeln, Leistungskatalog mit Leistungscodes, Glossar, Eckdaten und Mustertext der Leistungsbeschreibungen, Kostenbeiträge und Tarife, Zusammenfassungen der beiden Bedarfs- und Entwicklungspläne sowie die Quelltexte (TTHG, Verordnungen samt Anlagen, Richtlinien, Pläne).
 
+## Beta-Version
+
+Die Beta-Version ist für alle frei zugänglich. Einige Personen lade ich direkt zum Testen ein und bitte sie um Rückmeldung (siehe unten). Gerne darf die Version an alle weitergegeben werden, die damit arbeiten möchten und bereit sind, Rückmeldung zu geben.
+
 ## Zwei Varianten
-
-**ZIP – Skill mit allen Dateien und Quelltexten**
-
-- Für Claude (als Skill hochladen); für andere KIs entpacken und Dateien einzeln hochladen.
-- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.zip
 
 **Markdown-Datei – alles in einer Datei, Quelltexte verlinkt**
 
-- Für jede KI: ChatGPT, Gemini, Copilot, Claude u. a.
+- Die einfache Version für jede KI: ChatGPT, Gemini, Copilot, Claude u. a.
 - Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.md
+
+**ZIP – Skill mit allen Dateien und Quelltexten**
+
+- Die performantere Version (etwas schneller, braucht weniger Token) für Claude (als Skill hochladen); für andere KIs entpacken und Dateien einzeln hochladen.
+- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.zip
 
 Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selbst.
 
@@ -34,11 +38,13 @@ Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selb
 ## Wichtig
 
 - **Keine personenbezogenen Daten** von Nutzerinnen, Angehörigen oder Mitarbeiterinnen in eine KI eingeben, sofern das nicht durch die eigene Organisation ausdrücklich geregelt und erlaubt ist.
-- Antworten der KI sind eine Arbeitshilfe, **keine Rechtsauskunft**. Vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). Die Quelltexte sind umgewandelte Fassungen; maßgeblich sind die Originale.
-- Der Skill gibt den Stand des angegebenen Datums wieder. Spätere Änderungen sind nicht berücksichtigt – daher gelegentlich die aktuelle Fassung über die Links oben holen.
+- Antworten der KI sind eine Arbeitshilfe, **keine Rechtsauskunft**. Vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). Die Quelltexte sind umgewandelte, für KI-Abfragen optimierte Fassungen; maßgeblich sind die Originale.
+- Der Skill gibt den Stand des angegebenen Datums wieder. Spätere Änderungen sind nicht berücksichtigt – daher gelegentlich die aktuelle Fassung über die Links oben holen. Die Rechtsquellen im RIS (TTHG und Verordnungen) werden wöchentlich automatisiert auf Änderungen geprüft.
 
 ## Rückmeldungen
 
-Fehler, Lücken oder Praxiswissen (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde) sind willkommen. Die KI erkennt mögliche Anlässe, fragt nach und bereitet auf Wunsch eine kurze Mail vor; abgeschickt wird sie von dir selbst. Adresse: tthg.skill@gmail.com
+Fehler, Lücken oder Praxiswissen (z. B. alternative Leistungsbezeichnungen) sind willkommen. Die KI erkennt mögliche Anlässe, fragt nach und bereitet auf Wunsch eine kurze Mail vor; abgeschickt wird sie von dir selbst. Adresse: tthg.skill@gmail.com. Es dürfen auch Wünsche geäußert werden.
 
-Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol
+Rückmeldungen, die zur Weiterentwicklung in den Skill eingearbeitet werden, werden als solche kenntlich gemacht. Expertise von Fachpersonen wird als solche benannt und ggf. mit dem Hinweis versehen, von welcher Organisation oder aus welchem Bereich sie kommt. Es werden keine Namen verwendet.
+
+Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol. Ich verwende keinen Firmenaccount, weil Zugänge und Automatisierung dort zu stark eingeschränkt wären.
