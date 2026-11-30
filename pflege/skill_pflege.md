@@ -30,6 +30,7 @@ Stand: 30.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ### Gesetz
 - ✔ TTHG (Quelltext: gesetz/tthg.md; alle Skill-Dateien)
+- ◐ Meldegesetz 1991, nur § 1 (Quelltext: gesetz/meldegesetz.md, aus dem RIS am 30.11.2026; quellen.md, Stand-Zeile SKILL.md). Inhaltliche Auswertung in references/ (z. B. Glossar „Hauptwohnsitz“, Bezug § 4 Abs. 1 lit. c, § 26 Abs. 5 TTHG) offen
 
 ### Verordnungen
 - ✔ Tarif- und Abrechnungs-Verordnung samt Anlage Tarife (Quelltext: verordnungen/tarif-vo.md, verordnungen/tarife.md; finanzierung.md, leistungskatalog.md). VBl. Tirol Nr. 62/2025 ändert nur § 5 (in Kraft 06.06.2025, im Quelltext enthalten); Anlage Tarife zuletzt VBl. Tirol Nr. 92/2024 = Stand verordnungen/tarife.md
@@ -100,6 +101,7 @@ Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-
 | Quelle | Gesetzesnummer | Zuletzt geändert durch | Quelltext | Zuletzt geprüft |
 |---|---|---|---|---|
 | TTHG | 20000709 | LGBl. Nr. 18/2026 | gesetz/tthg.md | 23.11.2026 |
+| Meldegesetz 1991 (Bundesrecht, nur § 1; Angabe „zuletzt geändert“ des § 1 prüfen) | 10005799 | BGBl. I Nr. 173/2022 | gesetz/meldegesetz.md | 30.11.2026 |
 | Tarif- und Abrechnungs-Verordnung (nur Paragraphen; Anlage 1 Tarife nicht im RIS) | 20000728 | VBl. Tirol Nr. 62/2025 | verordnungen/tarif-vo.md | 23.11.2026 |
 | Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 23.11.2026 |
 | TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 23.11.2026 |
@@ -127,7 +129,9 @@ Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen v
 Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode einreihen; Kürzel und Quelle in der Legende von traegerbezeichnungen.md und in references/quellen.md eintragen; Status hier ergänzen; Stand-Datum aktualisieren.
 
 ## Nutzungsregeln im Skill
-- Quellenbezug zuerst (SKILL.md, „Fragen beantworten“, seit 30.11.2026): Fragen nie vorab als allgemeine Rechtsfrage behandeln, immer zuerst im Skill und in den Quelltexten nachschlagen und den Bezug herstellen. Allgemein nur, wenn kein Bezug besteht – mit ausdrücklichem Hinweis darauf (ersetzt die frühere Rückfrage „Allgemeinwissen nur nach Rückfrage“). Anlass: Praxisfrage zum Hauptwohnsitz in einer Wohneinrichtung wurde ohne Skill-Prüfung beantwortet, obwohl §§ 3, 4, 26, 31, 34, 35 TTHG einschlägig waren.
+- Quellenbezug zuerst (SKILL.md, „Fragen beantworten“, seit 30.11.2026): Fragen nie vorab als allgemeine Rechtsfrage behandeln, immer zuerst im Skill und in den Quelltexten nachschlagen und den Bezug herstellen. Allgemein nur, wenn kein Bezug besteht – mit ausdrücklichem Hinweis darauf (ersetzt die frühere Rückfrage „Allgemeinwissen nur nach Rückfrage“). Derselbe Satz steht in den Projektanweisungen und in LIESMICH (pflege/readme_vorlage.md, „So verwenden“), damit er auch bei der Weitergabe mitgeht. Anlass: Praxisfrage zum Hauptwohnsitz in einer Wohneinrichtung wurde ohne Skill-Prüfung beantwortet, obwohl §§ 3, 4, 26, 31, 34, 35 TTHG einschlägig waren.
+
+- Wer fragt – und für wen (SKILL.md, „Fragen beantworten“, seit 30.11.2026): Fragestellerin und Weitergabekette (z. B. Angehörige → Standortleitung → Fachbereich) berücksichtigen; daraus Adressatin, Entscheidungs-/Antragsberechtigte (§ 31 Abs. 1 TTHG), Rolle der Dienstleisterin und Datenschutz ableiten.
 
 ## Rückmeldungen
 - Zweistufiges Verfahren im Skill (SKILL.md, Abschnitt „Rückmeldungen zum Skill“): KI äußert Vermutung und fragt (Ja/Nein/Später), bei Ja Mailvorschlag an tthg.skill@gmail.com, Betreff-Präfix „[Skill TTHG]“; Anwenderin sendet selbst; keine Frage nach Identität (Absender ersichtlich).

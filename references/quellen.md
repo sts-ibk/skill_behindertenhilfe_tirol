@@ -1,9 +1,10 @@
 # Quellen
 
-Stand: 27.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+Stand: 30.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
 
 ## Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
+- Meldegesetz 1991 (MeldeG), Auszug § 1 (Begriffsbestimmungen, u. a. Wohnsitz und Hauptwohnsitz), zuletzt geändert durch BGBl. I Nr. 173/2022 (§ 1 in Kraft seit 31.10.2023). Bezug: Hauptwohnsitz bzw. dauernder Aufenthalt in § 4 Abs. 1 lit. c und § 26 Abs. 5 TTHG – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/meldegesetz.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005799
 
 ## Verordnungen
 - Tarif- und Abrechnungs-Verordnung, zuletzt geändert durch VBl. Tirol Nr. 62/2025 (§ 5, in Kraft seit 06.06.2025), samt Anlage Tarife (zuletzt geändert durch VBl. Tirol Nr. 92/2024, gültig ab 01.01.2024; laut RIS keine spätere Tarifanpassung, Stand 20.11.2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarif-vo.md) – [Quelltext Tarife](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarife.md) – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000728
