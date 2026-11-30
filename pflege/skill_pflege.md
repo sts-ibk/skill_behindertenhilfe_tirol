@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 27.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 30.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -125,6 +125,9 @@ Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen v
 
 ## Neue Dienstleisterin in traegerbezeichnungen.md ergänzen
 Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode einreihen; Kürzel und Quelle in der Legende von traegerbezeichnungen.md und in references/quellen.md eintragen; Status hier ergänzen; Stand-Datum aktualisieren.
+
+## Nutzungsregeln im Skill
+- Quellenbezug zuerst (SKILL.md, „Fragen beantworten“, seit 30.11.2026): Fragen nie vorab als allgemeine Rechtsfrage behandeln, immer zuerst im Skill und in den Quelltexten nachschlagen und den Bezug herstellen. Allgemein nur, wenn kein Bezug besteht – mit ausdrücklichem Hinweis darauf (ersetzt die frühere Rückfrage „Allgemeinwissen nur nach Rückfrage“). Anlass: Praxisfrage zum Hauptwohnsitz in einer Wohneinrichtung wurde ohne Skill-Prüfung beantwortet, obwohl §§ 3, 4, 26, 31, 34, 35 TTHG einschlägig waren.
 
 ## Rückmeldungen
 - Zweistufiges Verfahren im Skill (SKILL.md, Abschnitt „Rückmeldungen zum Skill“): KI äußert Vermutung und fragt (Ja/Nein/Später), bei Ja Mailvorschlag an tthg.skill@gmail.com, Betreff-Präfix „[Skill TTHG]“; Anwenderin sendet selbst; keine Frage nach Identität (Absender ersichtlich).
