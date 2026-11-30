@@ -139,6 +139,6 @@ Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode ein
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
-- Rückmeldungen periodisch bei den Anwenderinnen anfordern, prüfen und einarbeiten
+- Rückmeldungs-Mails (tthg.skill@gmail.com) prüfen und einarbeiten; Empfindlichkeit nach Erfahrung anpassen
 - Nach Beschluss der Qualifikationsmatrix: Status in quellen.md, qualifikationen.md und SKILL.md anpassen, Quelltext aus der beschlossenen Fassung neu erzeugen
 - Weitergabeform testen: ZIP oder Gesamt-Markdown (beide in `zum_weitergeben/`); danach entscheiden; README für Empfängerinnen schreiben
