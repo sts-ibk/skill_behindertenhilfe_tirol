@@ -126,6 +126,11 @@ Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen v
 ## Neue Dienstleisterin in traegerbezeichnungen.md ergänzen
 Zeilen mit eigenem Kürzel in derselben Tabelle beim passenden Leistungscode einreihen; Kürzel und Quelle in der Legende von traegerbezeichnungen.md und in references/quellen.md eintragen; Status hier ergänzen; Stand-Datum aktualisieren.
 
+## Rückmeldungen
+- Zweistufiges Verfahren im Skill (SKILL.md, Abschnitt „Rückmeldungen zum Skill“): KI äußert Vermutung und fragt (Ja/Nein/Später), bei Ja Mailvorschlag an tthg.skill@gmail.com, Betreff-Präfix „[Skill TTHG]“; Anwenderin sendet selbst; keine Frage nach Identität (Absender ersichtlich).
+- Empfindlichkeit derzeit 6 (Skala 1–10, Start 30.11.2026); nach Rückmeldung von Stefan anpassen (Zahl und Beschreibung im Skill).
+- Auswertung: Mails im Postfach tthg.skill@gmail.com (Filter „[Skill TTHG]“); Gmail-Connector für dieses Postfach und wöchentlicher Überblick als geplante Aufgabe in Vorbereitung.
+
 ## Weitergabe
 `zum_weitergeben/` enthält ein ZIP (SKILL.md, references/, quellen/ im Ordner fachsprache-behindertenhilfe-tirol/) und eine Gesamt-Markdown-Datei (SKILL.md und alle references/*.md; Quelltexte nur verlinkt), mit festen Dateinamen ohne Datum (verschickte Links bleiben gültig, Stand steht in den Dateien), dazu LIESMICH.md als Begleitinfo zum Verschicken (Vorlage: `pflege/readme_vorlage.md`). Erzeugen mit `pflege/build_weitergabe.sh` (aus dem Repo-Hauptordner); nach jeder Skill-Änderung neu erzeugen und mitcommitten.
 

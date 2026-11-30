@@ -1,6 +1,6 @@
 # Skill „Fachsprache Behindertenhilfe Tirol“ – Kurzinfo
 
-Stand: 27.11.2026
+Stand: 30.11.2026
 
 ## Worum es geht
 
@@ -39,6 +39,6 @@ Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selb
 
 ## Rückmeldungen
 
-Fehler, Lücken oder Praxiswissen (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde) sind willkommen. Die KI hilft, Rückmeldungen während der Arbeit zu sammeln; gesammelt bitte an: tthg.skill@gmail.com
+Fehler, Lücken oder Praxiswissen (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde) sind willkommen. Die KI erkennt mögliche Anlässe, fragt nach und bereitet auf Wunsch eine kurze Mail vor; abgeschickt wird sie von dir selbst. Adresse: tthg.skill@gmail.com
 
 Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol

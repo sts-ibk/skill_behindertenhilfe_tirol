@@ -5,7 +5,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Stand: 27.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Stand: 30.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -35,23 +35,35 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 ## Rückmeldungen zum Skill
 
-- **Anlass:** Im Chat zeigt sich eine Lücke, ein Fehler, ein Widerspruch oder eine neue Quelle, oder die Anwenderin bringt eigenes Wissen ein (z. B. abweichende Handhabung bei einer Bezirksverwaltungsbehörde, Erfahrungen, Hinweise auf Dokumente).
-- **Häufigkeit:** Höchstens einmal pro Chat anbieten, nur bei einer echten Erkenntnis. Lehnt die Anwenderin ab, im selben Chat nicht erneut fragen.
-- **Bitte formulieren:** Darauf hinweisen, dass die Anwenderin einen kostenlosen Skill nutzt und gebeten wird, ihn durch Rückmeldungen zu verbessern.
-- **Rückmeldeblock:**
+- **Ziel:** Fehler, Lücken und neues Wissen per Mail an das Skill-Team melden (tthg.skill@gmail.com), nur mit Zustimmung der Anwenderin.
+- **Anlässe:**
+  - Fehler: Der Skill widerspricht einer Quelle oder sich selbst.
+  - Irritation: Die Anwenderin korrigiert, widerspricht oder fragt wiederholt nach.
+  - Unbeantwortete Frage: Die Quellen des Skills decken die Frage nicht ab.
+  - Neues Wissen: ein unbekannter Begriff für eine Leistung; ein im Chat häufig verwendeter Begriff, den der Skill nicht kennt (nicht: Bezeichnungen einzelner Träger); abweichende Praxis, z. B. bei einer Bezirksverwaltungsbehörde; ein neues Dokument.
+- **Empfindlichkeit: 6** (Skala 1–10; 10 = schon bei vagem Verdacht, 1 = nur bei eindeutigem, mehrfach bestätigtem Anlass). Bei 6: nur ansprechen, wenn der Anlass im Chat klar erkennbar ist, z. B. ausdrückliche Korrektur, Frage nachweislich nicht abgedeckt, unbekannter Begriff mindestens zweimal verwendet. Bloße Vermutungen nicht. Höchstens zweimal pro Chat; nach „Nein“ im selben Chat nicht mehr fragen.
+- **Stufe 1 – fragen:** kurz und knapp, z. B. „Mir scheint, [Anlass]. Der Skill lebt von Rückmeldungen – darf ich dir einen Mailvorschlag an das Skill-Team machen? Ja / Nein / Später“
+- **Stufe 2 – Mail:** Bei „Ja“ die Mail formulieren und zur Kontrolle zeigen, dann erstellen:
+  1. als Entwurf über einen verbundenen Mail-Zugang, falls vorhanden;
+  2. sonst als Mail-Link (`mailto:` mit URL-codiertem Betreff und Text; bei sehr langem Text zusätzlich 3.);
+  3. sonst als Text zum Kopieren mit Adresse und Betreff.
+  Absenden immer durch die Anwenderin. Nicht nach Namen oder Identität fragen; der Absender ist aus der Mail ersichtlich.
+- **„Später“:** Den Anlass merken; am Ende des Chats bzw. auf „Rückmeldungen zusammenstellen“ eine Sammelmail mit allen offenen Anlässen anbieten.
+- **Mail:**
 ```
-Rückmeldung Skill Behindertenhilfe Tirol (Stand: [Stand dieses Skills])
-Art: Erkenntnis aus dem Chat | Praxiswissen (ungeprüft)
+An: tthg.skill@gmail.com
+Betreff: [Skill TTHG] [Art]: [Kurzthema]
+
+Art: Fehler | Irritation | Unbeantwortete Frage | Neues Wissen
 Inhalt: …
 Quelle/Fundstelle: …
 Vorschlag: …
 Betroffener Bereich: …
+Skill-Stand: [Stand dieses Skills]
+Verwendete KI: [Name der KI, z. B. ChatGPT, Copilot, Claude]
 ```
 - **Praxiswissen** als „ungeprüft“ kennzeichnen; es geht den Rechtsquellen im Chat nicht vor.
-- **Datenschutz:** Keine personenbezogenen Daten von Nutzerinnen oder anderen Personen in Rückmeldungen.
-- **Ablage bei Claude:** Bei der ersten Rückmeldung prüfen, ob ein Artefakt „Rückmeldungen Skill Behindertenhilfe Tirol“ besteht; sonst anlegen. Oben ein dauerhafter Erklärteil: Zweck (Erkenntnisse und Praxiswissen zum Skill sammeln), Claude ergänzt weitere Rückmeldungen, die Anwenderin kann selbst ergänzen, korrigieren oder löschen, Weitergabe gesammelt auf Anfrage per Freigabe-Link, Export oder E-Mail an tthg.skill@gmail.com, Datenschutzhinweis, Empfehlung, den Link in die Projektanweisungen zu übernehmen. Darunter die Einträge. Im Chat nur ein kurzer Hinweis auf das Artefakt. Sind Artefakte nicht verfügbar, wie bei anderen KIs vorgehen.
-- **Ablage bei anderen KIs:** Bei der ersten Rückmeldung kurz erklären und bitten, die Rückmeldungen zu sammeln: in einem eigenen Sammeldokument (z. B. Word, Google Docs, OneNote), im Arbeitsbereich der KI (Canvas, Pages) oder zusätzlich im Gedächtnis der KI, sofern aktiviert. Weitergabe gesammelt auf Anfrage an tthg.skill@gmail.com. Bei späteren Rückmeldungen nur den Block mit dem Hinweis „in deine Sammlung übernehmen“.
-- **Abruf:** Auf die Bitte „Rückmeldungen zusammenstellen“ alle Rückmeldungen aus dem Chat, dem Artefakt bzw. dem Gedächtnis als Blöcke ausgeben.
+- **Datenschutz:** Keine personenbezogenen Daten von Nutzerinnen oder anderen Personen in die Mail.
 
 ## Rechtsrahmen und Normenhierarchie
 
