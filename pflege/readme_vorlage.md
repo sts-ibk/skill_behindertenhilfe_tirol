@@ -16,12 +16,12 @@ Inhalt: Sprach- und Antwortregeln, Leistungskatalog mit Leistungscodes, Glossar,
 **ZIP – Skill mit allen Dateien und Quelltexten**
 
 - Für Claude (als Skill hochladen); für andere KIs entpacken und Dateien einzeln hochladen.
-- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/raw/main/zum_weitergeben/skill_behindertenhilfe_tirol.zip
+- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.zip
 
 **Markdown-Datei – alles in einer Datei, Quelltexte verlinkt**
 
 - Für jede KI: ChatGPT, Gemini, Copilot, Claude u. a.
-- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/raw/main/zum_weitergeben/skill_behindertenhilfe_tirol.md
+- Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.md
 
 Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selbst.
 

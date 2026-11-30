@@ -1,10 +1,10 @@
-# Veröffentlicht automatisch ein GitHub-Release, sobald sich zum_weitergeben/stand.txt ändert
-# (also nach jedem Neuerzeugen der Weitergabedateien mit neuem Stand). Downloads werden je Datei gezählt.
+# Veröffentlicht automatisch ein GitHub-Release, sobald sich Dateien in zum_weitergeben/ ändern.
+# Neuer Stand (stand.txt) = neues Release; gleicher Stand = Dateien im bestehenden Release ersetzt (deren Zähler beginnt neu). Downloads werden je Datei gezählt.
 name: Release
 on:
   push:
     branches: [main]
-    paths: ['zum_weitergeben/stand.txt']
+    paths: ['zum_weitergeben/**']
   workflow_dispatch:
 permissions:
   contents: write
