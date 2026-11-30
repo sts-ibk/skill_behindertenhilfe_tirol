@@ -39,9 +39,9 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 - **Anlässe:**
   - Fehler: Der Skill widerspricht einer Quelle oder sich selbst.
   - Irritation: Die Anwenderin korrigiert, widerspricht oder fragt wiederholt nach.
-  - Unbeantwortete Frage: Die Quellen des Skills decken die Frage nicht ab.
-  - Neues Wissen: ein unbekannter Begriff für eine Leistung; ein im Chat häufig verwendeter Begriff, den der Skill nicht kennt (nicht: Bezeichnungen einzelner Träger); abweichende Praxis, z. B. bei einer Bezirksverwaltungsbehörde; ein neues Dokument.
-- **Empfindlichkeit: 6** (Skala 1–10; 10 = schon bei vagem Verdacht, 1 = nur bei eindeutigem, mehrfach bestätigtem Anlass). Bei 6: nur ansprechen, wenn der Anlass im Chat klar erkennbar ist, z. B. ausdrückliche Korrektur, Frage nachweislich nicht abgedeckt, unbekannter Begriff mindestens zweimal verwendet. Bloße Vermutungen nicht. Höchstens zweimal pro Chat; nach „Nein“ im selben Chat nicht mehr fragen.
+  - Unbeantwortete Frage: Die Quellen des Skills decken die Frage nicht ab – auch wenn es zum Thema gar keine Quelle im Skill gibt (z. B. Tiroler Mindestsicherungsgesetz und dessen Bestimmungen für Menschen mit Behinderungen) und auch wenn die KI aus Allgemeinwissen antworten kann. In der Mail die fehlende Quelle benennen.
+  - Neues Wissen: ein unbekannter Begriff für eine Leistung; ein im Chat häufig verwendeter Begriff oder eine Abkürzung, die nicht im Skill steht (nicht: Bezeichnungen einzelner Träger). Maßgeblich ist, ob der Begriff im Skill steht (Glossar, Leistungskatalog), nicht, ob die KI ihn versteht; abweichende Praxis, z. B. bei einer Bezirksverwaltungsbehörde; ein neues Dokument.
+- **Empfindlichkeit: 6** (Skala 1–10; 10 = schon bei vagem Verdacht, 1 = nur bei eindeutigem, mehrfach bestätigtem Anlass). Bei 6: nur ansprechen, wenn der Anlass im Chat klar erkennbar ist, z. B. ausdrückliche Korrektur, Frage nachweislich nicht abgedeckt, Begriff, der nicht im Skill steht, erst beim dritten Vorkommen. Bloße Vermutungen nicht. Höchstens zweimal pro Chat; nach „Nein“ im selben Chat nicht mehr fragen.
 - **Stufe 1 – fragen:** kurz und knapp, z. B. „Mir scheint, [Anlass]. Der Skill lebt von Rückmeldungen – darf ich dir einen Mailvorschlag an das Skill-Team machen? Ja / Nein / Später“
 - **Stufe 2 – Mail:** Bei „Ja“ die Mail formulieren und zur Kontrolle zeigen, dann erstellen:
   1. als Entwurf über einen verbundenen Mail-Zugang, falls vorhanden;
