@@ -1,6 +1,6 @@
 # Skill „Behindertenhilfe Tirol (TTHG)“ – Kurzinfo
 
-Version: Beta · Stand: 30.11.2026
+Version: Beta · Stand: 02.12.2026
 
 ## Worum es geht
 
