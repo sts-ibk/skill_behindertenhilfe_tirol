@@ -50,4 +50,4 @@ Rückmeldungen, die zur Weiterentwicklung in den Skill eingearbeitet werden, wer
 
 Diese Beta-Version wird recht schnell veraltet sein. Personen, von denen es Rückmeldung gibt, werden über neue Versionen informiert.
 
-Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol. Ich verwende keinen Firmenaccount, weil Zugänge und Automatisierung dort zu stark eingeschränkt wären. Sollte jemand das Wissen (md-Dateien …) für andere Zwecke verwenden, dann gerne. Fair use (Quellenangabe) wäre willkommen.
+Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol. Ich verwende keinen Firmenaccount, weil Zugänge und Automatisierung dort zu stark eingeschränkt wären. Sollte jemand das Wissen (md-Dateien …) für andere Zwecke verwenden, dann gerne. Fair use (u. a. Quellenangabe, Info) wäre willkommen.
