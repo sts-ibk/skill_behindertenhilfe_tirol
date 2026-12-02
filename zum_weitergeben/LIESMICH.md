@@ -13,15 +13,13 @@ Inhalt: Sprach- und Antwortregeln, Leistungskatalog mit Leistungscodes, Glossar,
 
 ## Beta-Version
 
-Die Beta-Version ist für alle frei zugänglich. Einige Personen lade ich direkt zum Testen ein und bitte sie um Rückmeldung (siehe unten). Gerne darf die Version an Personen weitergegeben werden, die damit arbeiten möchten und bereit sind, Rückmeldung zu geben. Bitte nicht breit streuen, sondern gezielt an Personen weitergeben, bei denen ihr damit rechnet, dass sie damit auch arbeiten.
-
-Breit informieren werde ich dann, wenn sich nach den ersten Rückmeldungen eine einigermaßen stabile Version abzeichnet.
+Die Beta-Version ist für alle frei zugänglich. Sie wird von mir (Stefan Salzgeber) gezielt an Personen verteilt, die damit arbeiten möchten und die bereit sind, Rückmeldung (siehe unten) zu geben. Gerne darf die Version an weitere Personen weitergegeben werden. Bitte nicht einfach nur streuen, sondern gezielt Personen geben, bei denen ihr damit rechnet, dass sie damit auch arbeiten. Breit informieren werde ich dann, wenn sich nach den ersten Rückmeldungen eine einigermaßen stabile Version abzeichnet.
 
 ## Zwei Varianten
 
 **Markdown-Datei – alles in einer Datei, Quelltexte verlinkt**
 
-- Die einfache Version für jede KI: ChatGPT, Gemini, Copilot, Claude u. a.
+- Die einfache Version für jede KI (ChatGPT, Gemini, Copilot, Claude u. a.) und für Personen mit wenig KI-Erfahrung
 - Download: https://github.com/sts-ibk/skill_behindertenhilfe_tirol/releases/latest/download/skill_behindertenhilfe_tirol.md
 
 **ZIP – Skill mit allen Dateien und Quelltexten**
@@ -33,16 +31,16 @@ Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selb
 
 ## So verwenden
 
-- **Claude:** ZIP-Datei in Claude als Skill hochladen (in den Einstellungen, Bereich Skills bzw. Fähigkeiten). Der Skill wird dann bei passenden Fragen automatisch verwendet.
-- **Andere KIs:** Die Markdown-Datei zu Beginn eines Chats hochladen – oder dauerhaft hinterlegen, wo das möglich ist (z. B. Projekt, eigener GPT, Gem, Notizbuch). Dazuschreiben: „Arbeite nach diesem Regelwerk. Jede Frage zuerst am Skill prüfen; allgemein nur ohne Quellenbezug und mit Hinweis.“
+- **Einfache Version:** Die Markdown-Datei zu Beginn eines Chats hochladen – oder dauerhaft hinterlegen, wo das möglich ist (z. B. Projekt, eigener GPT, Gem, Notizbuch). Dazuschreiben: „Arbeite nach diesem Regelwerk.“
+- **Claude:** ZIP-Datei in Claude als Skill hochladen (in den Einstellungen, Bereich Skills bzw. Fähigkeiten). Der Skill wird dann bei passenden Fragen automatisch verwendet. Geht auch bei anderen KIs, ist aber leider nicht einheitlich.
 - **Quellen zuerst:** Die KI soll jede Frage zuerst am Skill und an den Quelltexten prüfen – auch Fragen, die wie allgemeine Rechtsfragen wirken. Allgemein antwortet sie nur, wenn kein Bezug zu einer Quelle besteht, und sagt das dann ausdrücklich. Wo eigene Anweisungen hinterlegt werden können (Projekt, eigener GPT, Gem), den Satz „Jede Frage zuerst am Skill prüfen; allgemein nur ohne Quellenbezug und mit Hinweis.“ mit hinterlegen.
-- **Quelltexte:** In der Markdown-Datei sind Gesetz, Verordnungen, Richtlinien und Pläne verlinkt. Manche KIs öffnen Links nicht oder nur eingeschränkt; dann bei Bedarf den Quelltext selbst herunterladen und mit hochladen.
+- **Quelltexte:** In der Markdown-Datei sind Gesetz, Verordnungen, Richtlinien und Pläne verlinkt. Manche KIs öffnen Links nicht oder nur eingeschränkt; dann bei Bedarf die KI auffordern, den Link zur Quelle anzuzeigen.
 
 ## Wichtig
 
-- **Keine personenbezogenen Daten** von Nutzerinnen, Angehörigen oder Mitarbeiterinnen in eine KI eingeben, sofern das nicht durch die eigene Organisation ausdrücklich geregelt und erlaubt ist.
+- **Keine personenbezogenen Daten** von Nutzerinnen, Angehörigen oder Mitarbeiterinnen in eine KI eingeben.
 - Antworten der KI sind eine Arbeitshilfe, **keine Rechtsauskunft**. Vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). Die Quelltexte sind umgewandelte, für KI-Abfragen optimierte Fassungen; maßgeblich sind die Originale.
-- Der Skill gibt den Stand des angegebenen Datums wieder. Spätere Änderungen sind nicht berücksichtigt – daher gelegentlich die aktuelle Fassung über die Links oben holen. Die Rechtsquellen im RIS (TTHG und Verordnungen) werden wöchentlich automatisiert auf Änderungen geprüft.
+- Der Skill gibt den Stand des angegebenen Datums wieder. Die Rechtsquellen im RIS (TTHG und Verordnungen) werden wöchentlich automatisiert auf Änderungen geprüft.
 
 ## Rückmeldungen
 
@@ -50,4 +48,6 @@ Fehler, Lücken oder Praxiswissen (z. B. alternative Leistungsbezeichnungen) sin
 
 Rückmeldungen, die zur Weiterentwicklung in den Skill eingearbeitet werden, werden als solche kenntlich gemacht. Expertise von Fachpersonen wird als solche benannt und ggf. mit dem Hinweis versehen, von welcher Organisation oder aus welchem Bereich sie kommt. Es werden keine Namen verwendet.
 
-Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol. Ich verwende keinen Firmenaccount, weil Zugänge und Automatisierung dort zu stark eingeschränkt wären.
+Diese Beta-Version wird recht schnell veraltet sein. Personen, von denen es Rückmeldung gibt, werden über neue Versionen informiert.
+
+Alle Dateien und der Änderungsverlauf sind öffentlich einsehbar: https://github.com/sts-ibk/skill_behindertenhilfe_tirol. Ich verwende keinen Firmenaccount, weil Zugänge und Automatisierung dort zu stark eingeschränkt wären. Sollte jemand das Wissen (md-Dateien …) für andere Zwecke verwenden, dann gerne. Fair use (Quellenangabe) wäre willkommen.
