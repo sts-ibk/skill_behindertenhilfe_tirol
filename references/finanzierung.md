@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 20.11.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019.
+Stand: 04.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -82,6 +82,13 @@ EB zur Stammfassung 2018: Auslegungshilfe, der Wortlaut der geltenden Fassung ge
 - **Kurzzeitunterbringung – Verfahren (§ 5):** schriftlicher Antrag bei der nach dem Hauptwohnsitz zuständigen Bezirksverwaltungsbehörde, im Voraus (bei tagesstrukturierender Leistung für deren Genehmigungszeitraum, sonst für ein Kalenderjahr) oder spätestens sechs Monate nach der Inanspruchnahme. Unterlagen, soweit nicht bereits vorgelegt: Geburtsurkunde, Staatsbürgerschaftsnachweis, rechtskräftiger Pflegegeldbescheid bzw. -urteil, aktueller Einkommensnachweis (auch der Unterhaltspflichtigen). Verpflichtungen: Rückzahlung bei verschwiegenen Umständen oder unwahren Angaben; Änderungen binnen zwei Wochen anzeigen; Überprüfung der widmungsgemäßen Verwendung ermöglichen. Ermittlungsverfahren wie bei anderen Leistungen; kein Rechtsanspruch (§ 2 Abs. 3 TTHG sinngemäß); schriftliche Entscheidung der Bezirksverwaltungsbehörde, örtliche Zuständigkeit nach § 26 Abs. 5 TTHG sinngemäß.
 - **Erprobung:** kein Kostenbeitrag. Genehmigungspraxis je Jahr: Tagesstruktur (BATH/BATI) 20 Tage, Wohnen exklusive Tagesstruktur (BWH/BWHI) bis 28 Tage (jeweils 4 Wochen); bei anderen Leistungen vermutlich ähnlich; für die Leistungen der Sozialpsychiatrie offen (Wissensstand LHT (sts), 20.11.2026)
 - Keine Platzhaltegebühr bei Erprobung oder Kurzzeitunterbringung (§ 3 Tarif- und Abrechnungs-Verordnung); Schnuppern in anderen Einrichtungen zählt bei TS, BV und TS in Wohnhäusern als Abwesenheit für die Platzhaltegebühr (§ 5 Abs. 1)
+## Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20.03.2026 (Punkt 5; keine Rechtsnorm; Quelltext → `references/quellen.md`). Davon zu unterscheiden: die gesetzliche Anzeigepflicht nach § 34 TTHG trifft die zur Mitwirkung Verpflichteten (§ 31 Abs. 1), nicht die Dienstleisterin.
+- **Aufnahmeanzeige:** sinnvoll, wenn das tatsächliche Aufnahmedatum dazu führt, dass Bescheid bzw. Genehmigung mit einem späteren Beginndatum ausgestellt werden; dann muss auch die Verlängerung später beantragt werden.
+- **Beendigungsanzeige:** jedenfalls bei Beendigung innerhalb eines Genehmigungszeitraums; nicht nötig, wenn die Leistung mit Ende von Bescheid bzw. Genehmigung ausläuft.
+- **Fahrtkostenzuschuss:** Fällt er innerhalb eines Genehmigungszeitraums weg, wird um eine Meldung per Mail an die Bezirksverwaltungsbehörde gebeten.
+- **Offen:** Die Lebenshilfe Tirol wertet ihre Daten aus und informiert die Abteilung; danach wird die weitere Vorgehensweise festgelegt. Eine neue Standardvorgehensweise wäre auch den Bezirksverwaltungsbehörden mitzuteilen. Stand des Protokolls; Ergebnis nicht bekannt.
+
 ## Abrechnung (Tarif- und Abrechnungs-Verordnung)
 
 ### Tagsatzfinanziert

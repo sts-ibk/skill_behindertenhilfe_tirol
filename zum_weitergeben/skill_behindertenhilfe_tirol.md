@@ -5,7 +5,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 30.11.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 04.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -136,7 +136,8 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/leistungsangebot.md` – welche Dienstleisterin welche Leistung anbietet (je Leistung und je Dienstleisterin)
 - `references/glossar.md` – Kernbegriffe
 - `references/qualifikationen.md` – Ausbildungs-/Qualifikationsmatrix (Entwurf): Lesehilfe, Status, Link auf den Quelltext
-- `references/finanzierung.md` – Kostenbeiträge und Abrechnung
+- `references/finanzierung.md` – Kostenbeiträge und Abrechnung; Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+- `references/betriebsbewilligung.md` – Betriebsbewilligung (§ 41 TTHG) aus Sicht der Dienstleisterin: Unterlagen, Zeitpunkte, Änderungsanträge, Lokalaugenschein, Parteiengehör (vereinbarte Praxis Abteilung – argeSODiT)
 - `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
 - `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
 - `references/bep-psychosozial.md` – BEP psychosoziale Versorgung 2025–2035: Einordnung, Verhältnis zum BEP Behindertenhilfe, Gliederung, Kennzahlen sozialpsychiatrischer Leistungen, Empfehlungen mit Bezug zur Behindertenhilfe
@@ -288,6 +289,57 @@ Nutzerinnen je Leistung 2019 → 2024:
 
 ---
 
+## Betriebsbewilligung (§ 41 TTHG) (`references/betriebsbewilligung.md`)
+
+Stand: 04.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Das Original (PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“) ist nicht veröffentlicht und kann bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT angefordert werden.
+
+**Einordnung:** Das Protokoll hält Vereinbarungen zur Verwaltungspraxis fest. Es ist keine Rechtsnorm und keine Ebene im Stufenbau; bei Widerspruch geht § 41 TTHG vor. In Antworten als „laut Protokoll Abteilung – argeSODiT vom 20.03.2026“ kennzeichnen.
+
+### Rechtsgrundlage (§ 41 TTHG, Kurzfassung)
+- Betriebsbewilligung für jede Einrichtung, in der eine Dienstleisterin mit Rahmenvereinbarung (§ 42) ambulante oder stationäre Leistungen erbringt (Abs. 1); Erteilung durch die Landesregierung mit Bescheid (Abs. 7), auch unter Bedingungen, Auflagen und Befristungen (Abs. 8).
+- Antragsunterlagen (Abs. 3): Angaben über Dienstleisterin und Leiterin der Einrichtung; Nachweis über Eigentum oder aufrechten Bestandsvertrag; inhaltliches Konzept; Angaben zum Personal mit Qualifikationsnachweisen; Zahl der Betreuungsplätze und Kapazitäten; Baupläne mit Raum- und Funktionsprogramm; Nachweis der Bau- und Benützungsbewilligung.
+- Wesentliche bauliche, personelle oder inhaltliche Änderungen brauchen ebenfalls eine Betriebsbewilligung (Abs. 9); Widerruf nach Abs. 12. Aufsicht: § 43 TTHG.
+- Wortlaut und Details: § 41 im Quelltext des TTHG (→ `references/quellen.md`).
+
+### Vereinbarte Praxis (Protokoll vom 20.03.2026)
+
+**Vorprüfung**
+- Hochbautechnische oder sozialarbeiterische Vorprüfung der Unterlagen vor der Einreichung ist erwünscht. Anfrage an behindertenhilfe@tirol.gv.at; die Gutachterinnen werden nur auf Anfrage der Abteilung tätig.
+
+**Zeitpunkt der Einreichung**
+- Möglichst ein halbes Jahr vor dem geplanten Start. Unterlagen dürfen nachgereicht werden; im Antrag angeben, welche Unterlagen ungefähr wann folgen (vermeidet Verbesserungsaufträge). Der Start sollte mit hoher Wahrscheinlichkeit absehbar sein.
+
+**Unterlagen und wann sie vorliegen sollen**
+- **Pläne, Raum- und Funktionsprogramm, Adresse:** ein halbes Jahr vor Inbetriebnahme. Schematischer Grundriss reicht (nicht maßstabsgetreu, keine Architektin nötig), mit allen Räumen nach tatsächlicher Nutzung, m² (müssen mit dem Konzept übereinstimmen), Lage im Gebäude, Barrierefreiheit und realen Größenverhältnissen. Unlesbare oder veraltete Altbaupläne neu zeichnen.
+- **Farbcode bei Änderungsverfahren:** Bestand grau oder schwarz (bzw. unmarkiert), Neues rot, Abbruch gelb. Nicht mehr genutzter Bestand muss nicht aufscheinen; die beantragten Änderungen mindestens schriftlich beschreiben.
+- **Raumnutzungskonzept (Raum- und Funktionsprogramm):** welche Räume, wie genutzt, ob für Nutzerinnen oder nur für Mitarbeiterinnen. Grundlage der Flächenberechnung: Es zählen nur Flächen, die den Nutzerinnen zur Verfügung stehen; geprüft wird der Infrastrukturstandard der Qualitätsstandards in der jeweiligen Leistungsbeschreibung (→ `references/lb-mustertext.md`, `references/lb-eckdaten.md`).
+- **Abweichungen in der Ausführung:** angepasste Pläne mit Angabe der Änderung nachreichen; dem Bescheid sollen Pläne des tatsächlichen Zustands zugrunde liegen.
+- **Konzept mit Leistungen und Kapazitäten:** ebenfalls ein halbes Jahr vor Start.
+- **Keine Nutzerinnenlisten** mit dem Antrag.
+- **Mitarbeiterinnenliste:** kurz vor oder spätestens beim Lokalaugenschein, mit Q-Grad je Person und gesamt, samt Qualifikationsnachweisen; Mehrfachübermittlungen vermeiden.
+- **Eigentums- bzw. Bestandsnachweis (z. B. Mietvertrag):** nachreichbar; Lokalaugenschein kann vorher stattfinden; für die Bewilligung unabdingbar.
+- **Begleitschreiben:** nachzureichende Unterlagen auflisten; bei Änderungsanträgen die konkrete räumliche, inhaltliche oder kapazitätsbezogene Änderung zusammenfassen.
+
+**Änderungsanträge**
+- Nur die für die Änderung wesentlichen Unterlagen beilegen. Reine Änderung von Kapazitäten oder Räumen ohne konzeptionelle Änderung: kein Konzept. Wird z. B. ein Gruppenangebot in einer Tagesstruktur geändert oder aufgelöst, ist das eine Konzeptänderung → aktualisiertes Konzept.
+
+**Lokalaugenschein (mündliche Verhandlung vor Ort)**
+- Voraussetzung für einen rechtzeitigen Termin vor Inbetriebnahme sind ausreichende, beurteilbare Unterlagen. Die Einrichtung muss begehbar und begutachtungsfähig sein. Schwierigkeit: Koordination der Amtssachverständigen aus mehreren Abteilungen.
+
+**Parteiengehör und Rechtskraft**
+- In der Regel gesammelt mit allen Stellungnahmen der Amtssachverständigen; einzeln, wenn ein Gefährdungspotenzial besteht (sofortige bauliche Maßnahmen) oder vorgeschlagene Auflagen schon vor dem Bescheid umgesetzt werden können (dann entfällt die Vorschreibung).
+- Gibt die Dienstleisterin nach Zustellung einen Rechtsmittelverzicht ab, ist die Bewilligung rechtskräftig.
+
+**Auflagen aus der sozialarbeiterischen Stellungnahme (offen)**
+- Ob wiederkehrende, fast alle Einrichtungen betreffende Auflagen als Qualitätsstandards der Leistungen festgelegt werden können (dann keine Vorschreibung im Einzelfall): Thema für die AG Qualität, Einbringung durch die argeSODiT möglich.
+- Auflage „unqualifiziertes Personal darf nicht allein im Dienst eingeteilt werden“: wird unterschiedlich ausgelegt; die Abteilung klärt, ob „planmäßig“ in die Formulierung aufgenommen wird. Stand des Protokolls; Ergebnis nicht bekannt.
+
+### Abgrenzung
+Punkt 5 des Protokolls (Aufnahme- und Beendigungsanzeigen, Fahrtkostenzuschuss) betrifft nicht die Betriebsbewilligung, sondern die Einzelgenehmigungen der Nutzerinnen → `references/finanzierung.md`, Abschnitt „Anzeigen der Dienstleisterin zu Einzelgenehmigungen“.
+
+
+---
+
 ## Dienstleisterinnen der Behindertenhilfe Tirol (`references/dienstleisterinnen.md`)
 
 Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
@@ -336,7 +388,7 @@ Ohne Leistungszuordnung in der Quelle: Autistenhilfe, Emmaus, Johanniter, lebens
 
 ## Finanzierung: Kostenbeiträge und Abrechnung (`references/finanzierung.md`)
 
-Stand: 20.11.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019.
+Stand: 04.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ### Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -418,6 +470,13 @@ EB zur Stammfassung 2018: Auslegungshilfe, der Wortlaut der geltenden Fassung ge
 - **Kurzzeitunterbringung – Verfahren (§ 5):** schriftlicher Antrag bei der nach dem Hauptwohnsitz zuständigen Bezirksverwaltungsbehörde, im Voraus (bei tagesstrukturierender Leistung für deren Genehmigungszeitraum, sonst für ein Kalenderjahr) oder spätestens sechs Monate nach der Inanspruchnahme. Unterlagen, soweit nicht bereits vorgelegt: Geburtsurkunde, Staatsbürgerschaftsnachweis, rechtskräftiger Pflegegeldbescheid bzw. -urteil, aktueller Einkommensnachweis (auch der Unterhaltspflichtigen). Verpflichtungen: Rückzahlung bei verschwiegenen Umständen oder unwahren Angaben; Änderungen binnen zwei Wochen anzeigen; Überprüfung der widmungsgemäßen Verwendung ermöglichen. Ermittlungsverfahren wie bei anderen Leistungen; kein Rechtsanspruch (§ 2 Abs. 3 TTHG sinngemäß); schriftliche Entscheidung der Bezirksverwaltungsbehörde, örtliche Zuständigkeit nach § 26 Abs. 5 TTHG sinngemäß.
 - **Erprobung:** kein Kostenbeitrag. Genehmigungspraxis je Jahr: Tagesstruktur (BATH/BATI) 20 Tage, Wohnen exklusive Tagesstruktur (BWH/BWHI) bis 28 Tage (jeweils 4 Wochen); bei anderen Leistungen vermutlich ähnlich; für die Leistungen der Sozialpsychiatrie offen (Wissensstand LHT (sts), 20.11.2026)
 - Keine Platzhaltegebühr bei Erprobung oder Kurzzeitunterbringung (§ 3 Tarif- und Abrechnungs-Verordnung); Schnuppern in anderen Einrichtungen zählt bei TS, BV und TS in Wohnhäusern als Abwesenheit für die Platzhaltegebühr (§ 5 Abs. 1)
+### Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20.03.2026 (Punkt 5; keine Rechtsnorm; Quelltext → `references/quellen.md`). Davon zu unterscheiden: die gesetzliche Anzeigepflicht nach § 34 TTHG trifft die zur Mitwirkung Verpflichteten (§ 31 Abs. 1), nicht die Dienstleisterin.
+- **Aufnahmeanzeige:** sinnvoll, wenn das tatsächliche Aufnahmedatum dazu führt, dass Bescheid bzw. Genehmigung mit einem späteren Beginndatum ausgestellt werden; dann muss auch die Verlängerung später beantragt werden.
+- **Beendigungsanzeige:** jedenfalls bei Beendigung innerhalb eines Genehmigungszeitraums; nicht nötig, wenn die Leistung mit Ende von Bescheid bzw. Genehmigung ausläuft.
+- **Fahrtkostenzuschuss:** Fällt er innerhalb eines Genehmigungszeitraums weg, wird um eine Meldung per Mail an die Bezirksverwaltungsbehörde gebeten.
+- **Offen:** Die Lebenshilfe Tirol wertet ihre Daten aus und informiert die Abteilung; danach wird die weitere Vorgehensweise festgelegt. Eine neue Standardvorgehensweise wäre auch den Bezirksverwaltungsbehörden mitzuteilen. Stand des Protokolls; Ergebnis nicht bekannt.
+
 ### Abrechnung (Tarif- und Abrechnungs-Verordnung)
 
 #### Tagsatzfinanziert
@@ -487,7 +546,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 04.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -507,7 +566,7 @@ Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
 - Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
-- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41)
+- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41; für jede Einrichtung mit ambulanten oder stationären Leistungen, Bescheid der Landesregierung; Verfahren → `references/betriebsbewilligung.md`)
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
 - Bedarfs- und Entwicklungsplan (§ 44), Teilhabebeirat (§ 47), Nutzerinnenvertretung, Angehörigenvertretung (§ 48), Schlichtungsstelle (§ 36)
@@ -544,6 +603,16 @@ Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 
 - Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
 - Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+### Begriffe zum Verfahren der Betriebsbewilligung
+Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) → `references/betriebsbewilligung.md`
+- Vorprüfung: hochbautechnische oder sozialarbeiterische Prüfung der Unterlagen vor der Einreichung, angefragt über die Abteilung
+- Raum- und Funktionsprogramm (§ 41 Abs. 3 lit. g TTHG), in der Praxis auch Raumnutzungskonzept bzw. Raumnutzungsliste: Räume mit Nutzung, Fläche und Zuordnung (Nutzerinnen bzw. nur Mitarbeiterinnen); Grundlage der Flächenberechnung
+- Änderungsantrag: Antrag auf Betriebsbewilligung bei wesentlicher baulicher, personeller oder inhaltlicher Änderung (§ 41 Abs. 9 TTHG)
+- Lokalaugenschein (mündliche Verhandlung vor Ort): Begehung mit den Amtssachverständigen vor Inbetriebnahme
+- Parteiengehör: Übermittlung der Stellungnahmen der Amtssachverständigen an die Dienstleisterin vor dem Bescheid
+- Auflage: Vorschreibung im Bescheid (§ 41 Abs. 8 TTHG)
+- Aufnahme- und Beendigungsanzeige: Meldung der Dienstleisterin zu Einzelgenehmigungen von Nutzerinnen (→ `references/finanzierung.md`), nicht zu verwechseln mit der Anzeigepflicht der Mitwirkungsverpflichteten nach § 34 TTHG
 
 ### Abkürzungen
 
@@ -1501,7 +1570,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 30.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
 
 ### Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -1527,6 +1596,9 @@ Stand: 30.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 
 ### Qualifikationen (keine Rechtsnormen)
 - Ausbildungs-/Qualifikationsmatrix Behindertenhilfe Tirol: **Entwurf vom 27.11.2026 (Version 0.1), wird in die AG Qualität eingebracht, nicht beschlossen** → qualifikationen.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/qualifikationen/qualifikationsmatrix.md). Die geltende Fassung veröffentlicht das Land Tirol.
+
+### Vereinbarungen mit der Abteilung (keine Rechtsnormen)
+- Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 (Vorprüfung, Einreichung und Unterlagen, Änderungsanträge, Lokalaugenschein, Parteiengehör, Anzeigen zu Einzelgenehmigungen, Auflagen) → betriebsbewilligung.md, finanzierung.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Original: PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“, nicht veröffentlicht; anzufordern bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT.
 
 ### Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
 - Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md

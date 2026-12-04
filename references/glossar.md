@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 04.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -20,7 +20,7 @@ Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
 - Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
-- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41)
+- Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41; für jede Einrichtung mit ambulanten oder stationären Leistungen, Bescheid der Landesregierung; Verfahren → `references/betriebsbewilligung.md`)
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
 - Bedarfs- und Entwicklungsplan (§ 44), Teilhabebeirat (§ 47), Nutzerinnenvertretung, Angehörigenvertretung (§ 48), Schlichtungsstelle (§ 36)
@@ -57,6 +57,16 @@ Stand: 27.11.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 
 - Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
 - Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+## Begriffe zum Verfahren der Betriebsbewilligung
+Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) → `references/betriebsbewilligung.md`
+- Vorprüfung: hochbautechnische oder sozialarbeiterische Prüfung der Unterlagen vor der Einreichung, angefragt über die Abteilung
+- Raum- und Funktionsprogramm (§ 41 Abs. 3 lit. g TTHG), in der Praxis auch Raumnutzungskonzept bzw. Raumnutzungsliste: Räume mit Nutzung, Fläche und Zuordnung (Nutzerinnen bzw. nur Mitarbeiterinnen); Grundlage der Flächenberechnung
+- Änderungsantrag: Antrag auf Betriebsbewilligung bei wesentlicher baulicher, personeller oder inhaltlicher Änderung (§ 41 Abs. 9 TTHG)
+- Lokalaugenschein (mündliche Verhandlung vor Ort): Begehung mit den Amtssachverständigen vor Inbetriebnahme
+- Parteiengehör: Übermittlung der Stellungnahmen der Amtssachverständigen an die Dienstleisterin vor dem Bescheid
+- Auflage: Vorschreibung im Bescheid (§ 41 Abs. 8 TTHG)
+- Aufnahme- und Beendigungsanzeige: Meldung der Dienstleisterin zu Einzelgenehmigungen von Nutzerinnen (→ `references/finanzierung.md`), nicht zu verwechseln mit der Anzeigepflicht der Mitwirkungsverpflichteten nach § 34 TTHG
 
 ## Abkürzungen
 

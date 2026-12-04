@@ -1,6 +1,6 @@
 # Quellen
 
-Stand: 30.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
 
 ## Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -26,6 +26,9 @@ Stand: 30.11.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 
 ## Qualifikationen (keine Rechtsnormen)
 - Ausbildungs-/Qualifikationsmatrix Behindertenhilfe Tirol: **Entwurf vom 27.11.2026 (Version 0.1), wird in die AG Qualität eingebracht, nicht beschlossen** → qualifikationen.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/qualifikationen/qualifikationsmatrix.md). Die geltende Fassung veröffentlicht das Land Tirol.
+
+## Vereinbarungen mit der Abteilung (keine Rechtsnormen)
+- Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 (Vorprüfung, Einreichung und Unterlagen, Änderungsanträge, Lokalaugenschein, Parteiengehör, Anzeigen zu Einzelgenehmigungen, Auflagen) → betriebsbewilligung.md, finanzierung.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Original: PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“, nicht veröffentlicht; anzufordern bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT.
 
 ## Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
 - Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md

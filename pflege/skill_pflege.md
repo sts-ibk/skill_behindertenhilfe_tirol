@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 30.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 04.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -18,7 +18,9 @@ Stand: 30.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 3. Status in dieser Datei aktualisieren; references/quellen.md (inkl. Link auf den Quelltext) und Stand-Datum in allen geänderten Skill-Dateien aktualisieren.
 
 ## Quelltexte (`quellen/`)
-- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`, `qualifikationen/`.
+- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`, `qualifikationen/`, `vereinbarungen/` (Protokolle und Vereinbarungen mit der Abteilung).
+- Einmalige Dokumente (z. B. Besprechungsprotokolle) tragen das Datum im Namen (`protokoll-…-JJJJ-MM-TT.md`), weil das Datum das Dokument bezeichnet und keine Fassung.
+- Nicht veröffentlichte Dokumente: nur als Markdown ohne Personennamen, kein PDF im Repo; im Dokumentkopf Originalname und Bezugsquelle angeben.
 - Dateinamen klein, ohne Umlaute und Leerzeichen, ohne Fassungsangabe (z. B. `leistungs-vo-anlage-09-tagesstruktur.md`); Fassung und Abrufdatum stehen im Dokumentkopf. So bleiben die Links stabil.
 - Neue Fassung: Inhalt derselben Datei ersetzen, nie eine neue Datei anlegen. Frühere Fassungen bleiben in der Git-Historie abrufbar; kein Archivordner nötig.
 - Erste Zeile jeder Datei: Hinweis „Quelltext zum Skill … · aus Word umgewandelt am … · Maßgeblich ist die Originalquelle“.
@@ -49,6 +51,9 @@ Stand: 30.11.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 ### Gesetzesmaterialien
 - ✔ Erläuternde Bemerkungen zum TTHG, Stammfassung 2018 (Quelltext: gesetz/tthg-erlaeuternde-bemerkungen.md; skill.md, glossar.md, finanzierung.md, leistungskatalog.md). OCR-Scan: „§“ fehlt oder erscheint als „S“, „1“ teils als „I“ oder „l“ → Zitate am Original prüfen
 - ✖ Erläuterungen zu späteren TTHG-Novellen (nicht vorhanden)
+
+### Vereinbarungen mit der Abteilung
+- ✔ Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT, 20.03.2026 (Quelltext: vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md, aus PDF am 04.12.2026, Namen entfernt; betriebsbewilligung.md, finanzierung.md, glossar.md, SKILL.md). PDF nicht im Repo (nicht veröffentlicht). Offene Punkte laut Protokoll: Formulierung „planmäßig“ bei der Auflage zu unqualifiziertem Personal; Datenauswertung der Lebenshilfe Tirol zu Aufnahme-/Beendigungsanzeigen – bei Ergebnis nachtragen.
 
 ### Planungsdokumente
 - ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md)
