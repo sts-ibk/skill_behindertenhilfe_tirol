@@ -42,6 +42,7 @@ Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ## Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
+- Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 
 ## Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.

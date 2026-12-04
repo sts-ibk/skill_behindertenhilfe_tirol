@@ -77,6 +77,7 @@ Stand: 04.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - Im Skill keine vollen Namen, nur Organisation und Kürzel. Kürzel-Zuordnung nur hier: sts – Lebenshilfe Tirol/argeSODiT.
 - Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
 - ✔ Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)
+- ✔ Wissensstand LHT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
 
 ## Aktualisierung der RIS-Quellen
 

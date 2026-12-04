@@ -10,6 +10,11 @@ Stand: 04.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll d
 - Wesentliche bauliche, personelle oder inhaltliche Änderungen brauchen ebenfalls eine Betriebsbewilligung (Abs. 9); Widerruf nach Abs. 12. Aufsicht: § 43 TTHG.
 - Wortlaut und Details: § 41 im Quelltext des TTHG (→ `references/quellen.md`).
 
+## Zuständigkeit (Wissensstand LHT (sts), 04.12.2026)
+- Fallführend: Rechtliche und wirtschaftliche Angelegenheiten der Behindertenhilfe (Abteilung Inklusion und Kinder- und Jugendhilfe), zuständig auch für die Budgetierung.
+- Gutachterin: Inhaltliche Angelegenheiten der Behindertenhilfe (sozialarbeiterische Stellungnahme); dazu Amtssachverständige weiterer Abteilungen (z. B. Hochbau).
+- Organisation und Links → `references/glossar.md`, Abschnitt „Organisation“.
+
 ## Vereinbarte Praxis (Protokoll vom 20.03.2026)
 
 **Vorprüfung**

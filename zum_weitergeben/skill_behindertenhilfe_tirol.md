@@ -301,6 +301,11 @@ Stand: 04.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll d
 - Wesentliche bauliche, personelle oder inhaltliche Änderungen brauchen ebenfalls eine Betriebsbewilligung (Abs. 9); Widerruf nach Abs. 12. Aufsicht: § 43 TTHG.
 - Wortlaut und Details: § 41 im Quelltext des TTHG (→ `references/quellen.md`).
 
+### Zuständigkeit (Wissensstand LHT (sts), 04.12.2026)
+- Fallführend: Rechtliche und wirtschaftliche Angelegenheiten der Behindertenhilfe (Abteilung Inklusion und Kinder- und Jugendhilfe), zuständig auch für die Budgetierung.
+- Gutachterin: Inhaltliche Angelegenheiten der Behindertenhilfe (sozialarbeiterische Stellungnahme); dazu Amtssachverständige weiterer Abteilungen (z. B. Hochbau).
+- Organisation und Links → `references/glossar.md`, Abschnitt „Organisation“.
+
 ### Vereinbarte Praxis (Protokoll vom 20.03.2026)
 
 **Vorprüfung**
@@ -620,8 +625,16 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 
 ### Organisation
 
-- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung)
-- Bezirksverwaltungsbehörden (§ 26 TTHG)
+- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung): zuständige Fachabteilung für die Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/
+  - Fachbereich Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/ – untergliedert in:
+    - Inhaltliche Angelegenheiten der Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/inhaltliche-angelegenheiten-der-behindertenhilfe/ – im Betriebsbewilligungsverfahren als Gutachterin beigezogen (Wissensstand LHT (sts), 04.12.2026)
+    - Rechtliche und wirtschaftliche Angelegenheiten der Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/rechtliche-und-wirtschaftliche-angelegenheiten-der-behindertenhilfe/ – zuständig u. a. für Betriebsbewilligungen und Budgetierung (Wissensstand LHT (sts), 04.12.2026)
+    - Bedarfsplanung Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/bedarfsplanung-behindertenhilfe/
+- Bezirksverwaltungsbehörden (§ 26 TTHG): Anträge auf Leistungen und Zuschüsse werden hier gestellt. Zwei Rollen (Wissensstand LHT (sts), 04.12.2026):
+  - Sachbearbeiterinnen: fallführend; holen die Stellungnahmen ein, berechnen die Kostenbeiträge; fachlicher Bezug zu den rechtlichen und wirtschaftlichen Angelegenheiten der Abteilung
+  - Sozialarbeiterinnen: Gutachterinnen bei Anträgen von Nutzerinnen (vgl. Sachverständige, § 30 TTHG); fachlicher Bezug zu den inhaltlichen Angelegenheiten der Abteilung
+- Parallele der Rollen: Wie die Sozialarbeiterinnen der Bezirksverwaltungsbehörde bei Anträgen von Nutzerinnen haben die inhaltlichen Angelegenheiten der Abteilung im Betriebsbewilligungsverfahren Gutachterstatus; fallführend sind jeweils die rechtlichen und wirtschaftlichen Angelegenheiten bzw. die Sachbearbeiterinnen (Wissensstand LHT (sts), 04.12.2026)
+- argeSODiT: Interessenvertretung der Dienstleisterinnen – https://www.argesodit.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
 
 
@@ -1612,6 +1625,7 @@ Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
+- Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 
 ### Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.

@@ -74,6 +74,14 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 
 ## Organisation
 
-- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung)
-- Bezirksverwaltungsbehörden (§ 26 TTHG)
+- Abteilung Inklusion und Kinder- und Jugendhilfe (Amt der Tiroler Landesregierung): zuständige Fachabteilung für die Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/
+  - Fachbereich Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/ – untergliedert in:
+    - Inhaltliche Angelegenheiten der Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/inhaltliche-angelegenheiten-der-behindertenhilfe/ – im Betriebsbewilligungsverfahren als Gutachterin beigezogen (Wissensstand LHT (sts), 04.12.2026)
+    - Rechtliche und wirtschaftliche Angelegenheiten der Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/rechtliche-und-wirtschaftliche-angelegenheiten-der-behindertenhilfe/ – zuständig u. a. für Betriebsbewilligungen und Budgetierung (Wissensstand LHT (sts), 04.12.2026)
+    - Bedarfsplanung Behindertenhilfe – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/bedarfsplanung-behindertenhilfe/
+- Bezirksverwaltungsbehörden (§ 26 TTHG): Anträge auf Leistungen und Zuschüsse werden hier gestellt. Zwei Rollen (Wissensstand LHT (sts), 04.12.2026):
+  - Sachbearbeiterinnen: fallführend; holen die Stellungnahmen ein, berechnen die Kostenbeiträge; fachlicher Bezug zu den rechtlichen und wirtschaftlichen Angelegenheiten der Abteilung
+  - Sozialarbeiterinnen: Gutachterinnen bei Anträgen von Nutzerinnen (vgl. Sachverständige, § 30 TTHG); fachlicher Bezug zu den inhaltlichen Angelegenheiten der Abteilung
+- Parallele der Rollen: Wie die Sozialarbeiterinnen der Bezirksverwaltungsbehörde bei Anträgen von Nutzerinnen haben die inhaltlichen Angelegenheiten der Abteilung im Betriebsbewilligungsverfahren Gutachterstatus; fallführend sind jeweils die rechtlichen und wirtschaftlichen Angelegenheiten bzw. die Sachbearbeiterinnen (Wissensstand LHT (sts), 04.12.2026)
+- argeSODiT: Interessenvertretung der Dienstleisterinnen – https://www.argesodit.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
