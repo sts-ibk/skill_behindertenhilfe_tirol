@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 04.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -64,7 +64,8 @@ Stand: 04.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - Künftig: Word-Fassung von der Seite der Abteilung; bei neuer Fassung Word-Strukturprüfung (W1–W7 laut Kapitel „Datenpflege und -integrität“ der Word-Datei), Quelltext neu erzeugen, Abweichungen zur Vorversion melden. Pflege der Excel weiterhin in Excel (KI-Protokoll, Office.js), nicht hier.
 
 ### Dienstleisterinnen und Leistungsangebot
-- ✔ Liste sts (Lebenshilfe Tirol, argeSODiT) 2026, Excel mit Blättern „Dienstleister“ und „Leistungen_Dienstleister“ (nicht im Repo; dienstleisterinnen.md, leistungsangebot.md). Erzeugt mit `pflege/dienstleisterinnen2md.py` (Aufruf: Excel-Pfad, Stand). Doppelte Rechtsträgerinnen zusammengeführt (gleiche Kurzbezeichnung und Mail-Domain: AufBauWerk, pro mente, PSP); Codes der Quelle auf Leistungscodes laut leistungskatalog.md abgebildet, Abweichungen in Klammer; Dolmetschleistungen ohne Code → BGD. Lücken der Quelle (u. a. BWH/BWHI, PWG, PWGG, BKEK/BKEL ohne Dienstleisterin) nicht ergänzt.
+- ✔ Liste sts (Lebenshilfe Tirol, argeSODiT) 2026, Excel mit Blättern „Dienstleister“ und „Leistungen_Dienstleister“ (nicht im Repo; dienstleisterinnen.md, leistungsangebot.md). Erzeugt mit `pflege/dienstleisterinnen2md.py` (Aufruf: Excel-Pfad, Stand). Doppelte Rechtsträgerinnen zusammengeführt (gleiche Kurzbezeichnung und Mail-Domain: AufBauWerk, pro mente, PSP); Codes der Quelle auf Leistungscodes laut leistungskatalog.md abgebildet, Abweichungen in Klammer; Dolmetschleistungen ohne Code → BGD. Lücken der Quelle (u. a. BWH/BWHI, BKEK/BKEL ohne Dienstleisterin) nicht ergänzt.
+- ✔ Manuelle Ergänzungen in leistungsangebot.md (08.12.2026, nicht im Skript): PABI/PATH getrennt (PATH: aurea; PABI: pro mente, PSP, start pro mente), PWG und PWGG: pro mente, PSP (BEP psychosoziale Versorgung, Kap. 6.5.3); PWGI ohne Dienstleisterin. **Bei Neuerzeugung mit `dienstleisterinnen2md.py` werden diese Ergänzungen überschrieben → danach wieder nachtragen.**
 
 ### Trägerspezifische Bezeichnungen
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
@@ -78,6 +79,7 @@ Stand: 04.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
 - ✔ Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)
 - ✔ Wissensstand LHT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
+- ✔ Wissensstand LHT (sts), 08.12.2026: PABI/PATH = zwei Tarife derselben Leistung mit verschiedener Zielgruppe (PATH ab 15 Jahren mit Autismus), getrennte Einrichtungen; PABI = Psychiatrie, Arbeit, Beschäftigungsinitiativen; Zielgruppensatz Anlage 11 (erster Teil PABI, zweiter Teil PATH); Zuordnung der Dienstleisterinnen laut BEP psychosoziale Versorgung bestätigt (leistungskatalog.md Fn. 5, finanzierung.md Fn. 2, leistungsangebot.md, bep-psychosozial.md)
 
 ## Aktualisierung der RIS-Quellen
 
@@ -156,5 +158,6 @@ Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus de
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Rückmeldungs-Mails (tthg.skill@gmail.com) prüfen und einarbeiten; Empfindlichkeit nach Erfahrung anpassen
+- Qualifikationsmatrix: Fn. 5 („PABI bei Aurea Next“) ist falsch, richtig PATH; korrigierte Fassung kommt (Stand 08.12.2026) → Quelltext neu erzeugen, qualifikationen.md prüfen
 - Nach Beschluss der Qualifikationsmatrix: Status in quellen.md, qualifikationen.md und SKILL.md anpassen, Quelltext aus der beschlossenen Fassung neu erzeugen
 - Weitergabeform testen: ZIP oder Gesamt-Markdown (beide in `zum_weitergeben/`); danach entscheiden; README für Empfängerinnen schreiben

@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 04.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
+Stand: 08.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -137,8 +137,8 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 | Berufsvorbereitung | BABV | TS | 75 %: 147,80 · 80 %: 149,40 · 85 %: 150,80 · 90 %: 152,60 · 95 %: 154,50 · 100 %: 156,20 |
 | Tagesstruktur | BATH | TS | 70 %: 121,00 (146,40) · 75 %: 122,10 (147,50) · 80 %: 123,30 (148,70) · 85 %: 124,30 (149,70) · 90 %: 125,20 (150,60) · 95 %: 126,30 (151,70) · 100 %: 127,30 (152,70) |
 | Tagesstruktur intensiv | BATI | TS | 70 %: 157,30 (182,70) · 75 %: 158,70 (184,10) · 80 %: 160,30 (185,70) · 85 %: 161,60 (187,00) · 90 %: 162,80 (188,20) · 95 %: 164,20 (189,60) · 100 %: 165,50 (190,90) |
-| Tagesstruktur – Sozialpsychiatrie (allgemein) ² | PABI | TS | 70 %: 58,00 · 75 %: 58,50 · 80 %: 59,10 · 85 %: 59,70 · 90 %: 60,10 · 95 %: 60,70 · 100 %: 61,10 |
-| Tagesstruktur – Sozialpsychiatrie (ASS) ² | PATH | TS | 90 %: 357,50 · 95 %: 360,60 · 100 %: 364,00 |
+| Tagesstruktur – Sozialpsychiatrie (Erwachsene mit psychischer Erkrankung) ² | PABI | TS | 70 %: 58,00 · 75 %: 58,50 · 80 %: 59,10 · 85 %: 59,70 · 90 %: 60,10 · 95 %: 60,70 · 100 %: 61,10 |
+| Tagesstruktur – Sozialpsychiatrie (ab 15 Jahren mit Autismus) ² | PATH | TS | 90 %: 357,50 · 95 %: 360,60 · 100 %: 364,00 |
 | Berufsvorbereitung – Sozialpsychiatrie | PABV | TS | 100 %: 57,38 |
 | Tagesstruktur in Wohnhäusern | BTW | TS | 70 %: 114,80 · 75 %: 115,90 · 80 %: 116,60 · 85 %: 117,80 · 90 %: 118,70 · 95 %: 119,60 · 100 %: 120,60 |
 | Tagesstruktur in Wohnhäusern intensiv | BTWI | TS | 70 %: 149,20 · 75 %: 150,70 · 80 %: 151,60 · 85 %: 153,10 · 90 %: 154,30 · 95 %: 155,50 · 100 %: 156,80 |
@@ -151,4 +151,4 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 | Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie intensiv | PWGI | TS | 100 %: 225,90 (Sondertarif) |
 
 ¹ In der Anlage als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“ bezeichnet; verbindlich ist die Bezeichnung nach TTHG.
-² Eine Leistungsbeschreibung (Anlage 11 zur VO) mit zwei Varianten: PABI = Sozialpsychiatrie allgemein (Begleitschlüssel 1 : 6 im Jahresschnitt, Mindest-QG 70 %), PATH = Menschen mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %). Der Code PATH ist in Anlage 11 genannt; PABI ergibt sich aus der Q-Grad-Staffel der Tarif-Anlage (ab 70 % bzw. ab 90 %).
+² Eine Leistungsbeschreibung (Anlage 11 zur VO), zwei Tarife für dieselbe Leistung mit verschiedener Zielgruppe: PABI = Erwachsene mit psychischer Erkrankung (Begleitschlüssel 1 : 6 im Jahresschnitt, Mindest-QG 70 %), PATH = Menschen ab 15 Jahren mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %). Anlage 11 nennt beide Codes im Titel, ordnet aber nur PATH ausdrücklich zu; die Tarif-Anlage bezeichnet beide Zeilen gleich, die Q-Grad-Staffel (ab 70 % bzw. ab 90 %) entspricht den Mindest-QG. Zuordnung bestätigt (Wissensstand LHT (sts), 08.12.2026); Näheres → leistungskatalog.md Fn. 5.

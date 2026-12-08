@@ -1,6 +1,6 @@
 # Leistungsangebot der Dienstleisterinnen
 
-Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
+Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Aufteilung PABI/PATH sowie Dienstleisterinnen für PWG und PWGG nach BEP psychosoziale Versorgung (Kap. 6.3.10 und 6.5.3) und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
 
 ## Je Leistung
 
@@ -45,7 +45,8 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 - **BABV** Berufsvorbereitung: AufBauWerk, Diakoniewerk, IBBA, Lebenshilfe, slw, TAFIE
 - **BATH/BATI** Tagesstruktur: Arche, Caritas, De La Tour, Diakoniewerk, IBBA, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, Via Claudia, W.I.R.
 - **BIB** Intensivbegleitung: Arche, AufBauWerk, Caritas, De La Tour, Diakoniewerk, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, St. Raphael, TAFIE, W.I.R.
-- **PABI/PATH** Tagesstruktur – Sozialpsychiatrie: aurea, pro mente, PSP, start pro mente
+- **PABI** Tagesstruktur – Sozialpsychiatrie (Erwachsene mit psychischer Erkrankung): pro mente, PSP, start pro mente
+- **PATH** Tagesstruktur – Sozialpsychiatrie (Menschen ab 15 Jahren mit Autismus): aurea
 - **PABV** Berufsvorbereitung – Sozialpsychiatrie: pro mente
 - **BTW/BTWI** Tagesstruktur in Wohnhäusern (Quelle: BTW/I): Arche, Caritas, Diakoniewerk, ifs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, W.I.R.
 - **BIA/PIA** Inklusive Arbeit: arbas, innovia, Lebenshilfe, Vianova, W.I.R.
@@ -56,8 +57,8 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 - **BVW** Wohnen exklusive Berufsvorbereitung: AufBauWerk
 - **BWG** Begleitetes Wohnen in einer Wohngemeinschaft: slw
 - **BWH/BWHI** Wohnen exklusive Tagesstruktur: – keine Dienstleisterin in der Quelle
-- **PWG** Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
-- **PWGG/PWGI** Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
+- **PWG** Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie: pro mente, PSP (BEP psychosoziale Versorgung)
+- **PWGG/PWGI** Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie: PWGG pro mente, PSP (BEP psychosoziale Versorgung); PWGI (Sondertarif) – Dienstleisterin in den Quellen nicht genannt
 
 ## Je Dienstleisterin
 
@@ -66,7 +67,7 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | arbas | BIA/PIA, BBA |
 | Arche | BATH/BATI, BIB, BTW/BTWI |
 | AufBauWerk | BSG, BABV, BIB, BVW |
-| aurea | BEF, BGF, BHF, PABI/PATH |
+| aurea | BEF, BGF, BHF, PATH |
 | BSVT | BBG, BKFF |
 | Caritas | BHP, BATH/BATI, BIB, BTW/BTWI |
 | De La Tour | BMB, BATH/BATI, BIB |
@@ -82,12 +83,12 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | Lebenshilfe | BB, BFE, BMB, BKFF, BABV, BATH/BATI, BIB, BTW/BTWI, BIA/PIA, BBA |
 | MOHI | BFE, BMB, PN |
 | Netzwerk St. Josef | BMB, BHE, BHL, BHP, BATH/BATI, BIB, BTW/BTWI |
-| pro mente | PN, PWGJ, PABI/PATH, PABV |
-| PSP | PN, PABI/PATH |
+| pro mente | PN, PWGJ, PABI, PABV, PWG, PWGG |
+| PSP | PN, PABI, PWG, PWGG |
 | sli | BB, BBA |
 | slw | BB, BMB, BHE, BHL, BHP, BSE/BLE/BSEI, BSI/BLI/BSII, BABV, BATH/BATI, BIB, BTW/BTWI, BWG |
 | St. Raphael | BSE/BLE/BSEI, BSI/BLI/BSII, BIB |
-| start pro mente | PN, PABI/PATH |
+| start pro mente | PN, PABI |
 | TAFIE | BABV, BATH/BATI, BIB, BTW/BTWI |
 | UK-Unterwegs | BSG |
 | Via Claudia | BMB, BATH/BATI |

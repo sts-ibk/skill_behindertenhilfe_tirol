@@ -5,7 +5,7 @@ description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behi
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 04.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 08.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -152,7 +152,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 
 ## Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (BEP psychosoziale Versorgung) (`references/bep-psychosozial.md`)
 
-Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, Langversion (im Auftrag des Amts der Tiroler Landesregierung, datiert Januar 2025, von der Landesregierung am 18.02.2025 beschlossen, ca. 127 Seiten plus Anhang mit Tabellen). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2023.
+Stand: 08.12.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035, Langversion (im Auftrag des Amts der Tiroler Landesregierung, datiert Januar 2025, von der Landesregierung am 18.02.2025 beschlossen, ca. 127 Seiten plus Anhang mit Tabellen). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2023.
 
 ### Einordnung
 - Planungsdokument für alle betroffenen Landeszuständigkeiten der psychosozialen Versorgung (Gesundheit, Behindertenhilfe, Kinder- und Jugendhilfe u. a.), nicht nur für die Behindertenhilfe. Planungszeitraum 2025–2035.
@@ -187,7 +187,7 @@ Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgun
 
 ### Kennzahlen zu den sozialpsychiatrischen Leistungen des TTHG (2023, Datenquelle Abt. Inklusion und Kinder- und Jugendhilfe)
 - Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.)
-- Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol, pro mente tirol, PSP, start pro mente (S. 63 ff.)
+- Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol (Schwerpunkt PATH), pro mente tirol, PSP, start pro mente (Schwerpunkt PABI) (S. 63 ff.); die Zuordnung trifft zu: aurea bietet nur PATH, die übrigen nur PABI (Wissensstand LHT (sts), 08.12.2026)
 - Berufsvorbereitung – Sozialpsychiatrie (PABV): 3 Klient*innen, 57 Plätze (ARTIS Innsbruck und Wörgl); Finanzierung durch das Land nur für wenige Plätze (S. 68 f.)
 - Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie (PWG): 116 · inklusive Tagesstruktur (PWGG): 55 · Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (PWGJ): 17 Klient*innen; gesamt 188 Klient*innen, 124 Plätze, 60,85 VZÄ; Dienstleisterinnen pro mente tirol und PSP (S. 87 ff.)
 
@@ -393,7 +393,7 @@ Ohne Leistungszuordnung in der Quelle: Autistenhilfe, Emmaus, Johanniter, lebens
 
 ## Finanzierung: Kostenbeiträge und Abrechnung (`references/finanzierung.md`)
 
-Stand: 04.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
+Stand: 08.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ### Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -530,8 +530,8 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 | Berufsvorbereitung | BABV | TS | 75 %: 147,80 · 80 %: 149,40 · 85 %: 150,80 · 90 %: 152,60 · 95 %: 154,50 · 100 %: 156,20 |
 | Tagesstruktur | BATH | TS | 70 %: 121,00 (146,40) · 75 %: 122,10 (147,50) · 80 %: 123,30 (148,70) · 85 %: 124,30 (149,70) · 90 %: 125,20 (150,60) · 95 %: 126,30 (151,70) · 100 %: 127,30 (152,70) |
 | Tagesstruktur intensiv | BATI | TS | 70 %: 157,30 (182,70) · 75 %: 158,70 (184,10) · 80 %: 160,30 (185,70) · 85 %: 161,60 (187,00) · 90 %: 162,80 (188,20) · 95 %: 164,20 (189,60) · 100 %: 165,50 (190,90) |
-| Tagesstruktur – Sozialpsychiatrie (allgemein) ² | PABI | TS | 70 %: 58,00 · 75 %: 58,50 · 80 %: 59,10 · 85 %: 59,70 · 90 %: 60,10 · 95 %: 60,70 · 100 %: 61,10 |
-| Tagesstruktur – Sozialpsychiatrie (ASS) ² | PATH | TS | 90 %: 357,50 · 95 %: 360,60 · 100 %: 364,00 |
+| Tagesstruktur – Sozialpsychiatrie (Erwachsene mit psychischer Erkrankung) ² | PABI | TS | 70 %: 58,00 · 75 %: 58,50 · 80 %: 59,10 · 85 %: 59,70 · 90 %: 60,10 · 95 %: 60,70 · 100 %: 61,10 |
+| Tagesstruktur – Sozialpsychiatrie (ab 15 Jahren mit Autismus) ² | PATH | TS | 90 %: 357,50 · 95 %: 360,60 · 100 %: 364,00 |
 | Berufsvorbereitung – Sozialpsychiatrie | PABV | TS | 100 %: 57,38 |
 | Tagesstruktur in Wohnhäusern | BTW | TS | 70 %: 114,80 · 75 %: 115,90 · 80 %: 116,60 · 85 %: 117,80 · 90 %: 118,70 · 95 %: 119,60 · 100 %: 120,60 |
 | Tagesstruktur in Wohnhäusern intensiv | BTWI | TS | 70 %: 149,20 · 75 %: 150,70 · 80 %: 151,60 · 85 %: 153,10 · 90 %: 154,30 · 95 %: 155,50 · 100 %: 156,80 |
@@ -544,7 +544,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 | Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie intensiv | PWGI | TS | 100 %: 225,90 (Sondertarif) |
 
 ¹ In der Anlage als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“ bezeichnet; verbindlich ist die Bezeichnung nach TTHG.
-² Eine Leistungsbeschreibung (Anlage 11 zur VO) mit zwei Varianten: PABI = Sozialpsychiatrie allgemein (Begleitschlüssel 1 : 6 im Jahresschnitt, Mindest-QG 70 %), PATH = Menschen mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %). Der Code PATH ist in Anlage 11 genannt; PABI ergibt sich aus der Q-Grad-Staffel der Tarif-Anlage (ab 70 % bzw. ab 90 %).
+² Eine Leistungsbeschreibung (Anlage 11 zur VO), zwei Tarife für dieselbe Leistung mit verschiedener Zielgruppe: PABI = Erwachsene mit psychischer Erkrankung (Begleitschlüssel 1 : 6 im Jahresschnitt, Mindest-QG 70 %), PATH = Menschen ab 15 Jahren mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %). Anlage 11 nennt beide Codes im Titel, ordnet aber nur PATH ausdrücklich zu; die Tarif-Anlage bezeichnet beide Zeilen gleich, die Q-Grad-Staffel (ab 70 % bzw. ab 90 %) entspricht den Mindest-QG. Zuordnung bestätigt (Wissensstand LHT (sts), 08.12.2026); Näheres → leistungskatalog.md Fn. 5.
 
 
 ---
@@ -1392,7 +1392,7 @@ Die eingesetzten Methoden bzw. Vorgehensweisen werden im Vorfeld festgelegt. Ein
 
 ## Leistungsangebot der Dienstleisterinnen (`references/leistungsangebot.md`)
 
-Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
+Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Aufteilung PABI/PATH sowie Dienstleisterinnen für PWG und PWGG nach BEP psychosoziale Versorgung (Kap. 6.3.10 und 6.5.3) und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
 
 ### Je Leistung
 
@@ -1437,7 +1437,8 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 - **BABV** Berufsvorbereitung: AufBauWerk, Diakoniewerk, IBBA, Lebenshilfe, slw, TAFIE
 - **BATH/BATI** Tagesstruktur: Arche, Caritas, De La Tour, Diakoniewerk, IBBA, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, Via Claudia, W.I.R.
 - **BIB** Intensivbegleitung: Arche, AufBauWerk, Caritas, De La Tour, Diakoniewerk, Impulse Völs, Lebenshilfe, Netzwerk St. Josef, slw, St. Raphael, TAFIE, W.I.R.
-- **PABI/PATH** Tagesstruktur – Sozialpsychiatrie: aurea, pro mente, PSP, start pro mente
+- **PABI** Tagesstruktur – Sozialpsychiatrie (Erwachsene mit psychischer Erkrankung): pro mente, PSP, start pro mente
+- **PATH** Tagesstruktur – Sozialpsychiatrie (Menschen ab 15 Jahren mit Autismus): aurea
 - **PABV** Berufsvorbereitung – Sozialpsychiatrie: pro mente
 - **BTW/BTWI** Tagesstruktur in Wohnhäusern (Quelle: BTW/I): Arche, Caritas, Diakoniewerk, ifs, Lebenshilfe, Netzwerk St. Josef, slw, TAFIE, W.I.R.
 - **BIA/PIA** Inklusive Arbeit: arbas, innovia, Lebenshilfe, Vianova, W.I.R.
@@ -1448,8 +1449,8 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 - **BVW** Wohnen exklusive Berufsvorbereitung: AufBauWerk
 - **BWG** Begleitetes Wohnen in einer Wohngemeinschaft: slw
 - **BWH/BWHI** Wohnen exklusive Tagesstruktur: – keine Dienstleisterin in der Quelle
-- **PWG** Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
-- **PWGG/PWGI** Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie: – keine Dienstleisterin in der Quelle
+- **PWG** Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie: pro mente, PSP (BEP psychosoziale Versorgung)
+- **PWGG/PWGI** Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie: PWGG pro mente, PSP (BEP psychosoziale Versorgung); PWGI (Sondertarif) – Dienstleisterin in den Quellen nicht genannt
 
 ### Je Dienstleisterin
 
@@ -1458,7 +1459,7 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | arbas | BIA/PIA, BBA |
 | Arche | BATH/BATI, BIB, BTW/BTWI |
 | AufBauWerk | BSG, BABV, BIB, BVW |
-| aurea | BEF, BGF, BHF, PABI/PATH |
+| aurea | BEF, BGF, BHF, PATH |
 | BSVT | BBG, BKFF |
 | Caritas | BHP, BATH/BATI, BIB, BTW/BTWI |
 | De La Tour | BMB, BATH/BATI, BIB |
@@ -1474,12 +1475,12 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | Lebenshilfe | BB, BFE, BMB, BKFF, BABV, BATH/BATI, BIB, BTW/BTWI, BIA/PIA, BBA |
 | MOHI | BFE, BMB, PN |
 | Netzwerk St. Josef | BMB, BHE, BHL, BHP, BATH/BATI, BIB, BTW/BTWI |
-| pro mente | PN, PWGJ, PABI/PATH, PABV |
-| PSP | PN, PABI/PATH |
+| pro mente | PN, PWGJ, PABI, PABV, PWG, PWGG |
+| PSP | PN, PABI, PWG, PWGG |
 | sli | BB, BBA |
 | slw | BB, BMB, BHE, BHL, BHP, BSE/BLE/BSEI, BSI/BLI/BSII, BABV, BATH/BATI, BIB, BTW/BTWI, BWG |
 | St. Raphael | BSE/BLE/BSEI, BSI/BLI/BSII, BIB |
-| start pro mente | PN, PABI/PATH |
+| start pro mente | PN, PABI |
 | TAFIE | BABV, BATH/BATI, BIB, BTW/BTWI |
 | UK-Unterwegs | BSG |
 | Via Claudia | BMB, BATH/BATI |
@@ -1491,9 +1492,9 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 
 ## Leistungskatalog Behindertenhilfe Tirol (`references/leistungskatalog.md`)
 
-Stand: 20.11.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
+Stand: 08.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
 
-Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5; K/L vermutlich kleine/große Gruppe) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
+Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
 
 | Gr. | Leistung | § TTHG | Leistungscode | Kurzbez. | Ebene | Art | Tarifart |
 |---|---|---|---|---|---|---|---|
@@ -1532,7 +1533,7 @@ Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hohei
 | 7 | Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | 12 Abs. 2 lit. d | PWG | – | VO | stationär | TS |
 | 7 | Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | 12 Abs. 2 lit. e | PWGG/PWGI ⁴ | – | VO | stationär | TS |
 
-¹ Nicht im TTHG. Gemeinsames Angebot der Abteilung Inklusion und Kinder- und Jugendhilfe mit der Abteilung Gesundheit. Bis zur Novelle LGBl. Nr. 17/2022 in § 8 Abs. 2 lit. d TTHG geregelt (Präambel Sozialpädiatrische Versorgungs-Richtlinie); umfasst keine Psychotherapie (EB zu § 8). ² Zusatzleistung zu Internat, Berufsvorbereitung, Tagesstruktur, Tagesstruktur in Wohnhäusern und Wohnen exklusive Tagesstruktur; nur traditionelle Behindertenhilfe. In der Praxis vereinzelt auch zu Wohnen exklusive Berufsvorbereitung (BVW): Datenstand 2024 eine Person (BIB-Erhebung der argeSODiT im Rahmen der Leistungsbeschreibungsgruppe, Frühjahr 2025). ³ Finanzierung grundsätzlich über AMS und PVA; Land übernimmt PVA-Anteil bei Ablehnung durch die PVA. ⁴ PWGI = Sondertarif „intensiv“, bedingt durch dienstleisterinnenspezifische Gründe (Anlage Tarife). Die Anlage bezeichnet BKJF als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“; verbindlich ist die TTHG-Bezeichnung. ⁵ Eine Leistungsbeschreibung (Anlage 11 zur VO) mit zwei Varianten: PABI = Sozialpsychiatrie allgemein (Begleitschlüssel 1 : 6, Mindest-QG 70 %), PATH = Menschen mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %); Kombination mit Einzelförderung ASS nur bei PATH.
+¹ Nicht im TTHG. Gemeinsames Angebot der Abteilung Inklusion und Kinder- und Jugendhilfe mit der Abteilung Gesundheit. Bis zur Novelle LGBl. Nr. 17/2022 in § 8 Abs. 2 lit. d TTHG geregelt (Präambel Sozialpädiatrische Versorgungs-Richtlinie); umfasst keine Psychotherapie (EB zu § 8). ² Zusatzleistung zu Internat, Berufsvorbereitung, Tagesstruktur, Tagesstruktur in Wohnhäusern und Wohnen exklusive Tagesstruktur; nur traditionelle Behindertenhilfe. In der Praxis vereinzelt auch zu Wohnen exklusive Berufsvorbereitung (BVW): Datenstand 2024 eine Person (BIB-Erhebung der argeSODiT im Rahmen der Leistungsbeschreibungsgruppe, Frühjahr 2025). ³ Finanzierung grundsätzlich über AMS und PVA; Land übernimmt PVA-Anteil bei Ablehnung durch die PVA. ⁴ PWGI = Sondertarif „intensiv“, bedingt durch dienstleisterinnenspezifische Gründe (Anlage Tarife). Die Anlage bezeichnet BKJF als „Mobile Frühförderung für Kinder und Jugendliche ab dem 6. Lebensjahr“; verbindlich ist die TTHG-Bezeichnung. ⁵ Eine Leistungsbeschreibung (Anlage 11 zur VO), zwei Tarife für dieselbe Leistung mit verschiedener Zielgruppe: PABI = Erwachsene mit psychischer Erkrankung und wesentlichen Einschränkungen ihrer psychosozialen Fähigkeiten (Begleitschlüssel 1 : 6, Mindest-QG 70 %; P = Psychiatrie, A = Arbeit, BI = Beschäftigungsinitiativen), PATH = Menschen ab 15 Jahren mit Autismus-Spektrum-Störungen (Begleitschlüssel 1 : 2, Mindest-QG 90 %); Kombination mit Einzelförderung ASS nur bei PATH. Die Angebote werden in getrennten Einrichtungen erbracht, gemischte Gruppen gibt es nicht. Der Zielgruppensatz in Anlage 11 ist mehrdeutig formuliert; gemeint ist: erster Satzteil = PABI, zweiter Satzteil (Jugendliche ab 15 Jahren und Erwachsene mit Autismus) = PATH (Wissensstand LHT (sts), 08.12.2026). Dienstleisterinnen → leistungsangebot.md.
 
 Hinweise aus den Erläuternden Bemerkungen (EB, Stand Stammfassung 2018): Tagesbetreuung für Kinder und Jugendliche und Internat (§ 10 Abs. 1 lit. a, b) umfassen nur das bereits bestehende Angebot (2018: Landessonderschule Kramsach, Zentrum für Hör- und Sprachpädagogik Mils, St. Raphael für die Landesblinden- und -sehbehindertenschule, Elisabethinum des SLW). Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (§ 10 Abs. 1 lit. c) = Einrichtung „Space“ von pro mente Tirol. Hausunterricht für schulpflichtige Kinder und Jugendliche (§ 9 Abs. 2 lit. f) setzt die Befreiung vom Schulbesuch nach § 15 Schulpflichtgesetz 1985 voraus; kein „häuslicher Unterricht“ im Sinn des § 11 Schulpflichtgesetz 1985. Kinder und Jugendliche, die nicht in der Familie wohnen können, grundsätzlich in Einrichtungen der Kinder- und Jugendhilfe, ergänzt um behinderungsspezifische Leistungen.
 
@@ -1583,7 +1584,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+Stand: 08.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
 
 ### Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -1626,6 +1627,7 @@ Stand: 04.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
+- Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
 
 ### Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.
