@@ -637,7 +637,8 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 - argeSODiT (Arbeitsgemeinschaft Sozialer Dienstleister in Tirol; im TTHG § 47 Abs. 2 lit. c „Arbeitsgemeinschaft der sozialen Dienstleistungsanbieter“): Dachverband der gemeinnützigen Dienstleisterinnen in der Tiroler Behindertenhilfe; vertritt deren Interessen gegenüber Land und Politik, Ansprechpartnerin des Landes im Transparenzprozess, schlägt die Vertreterinnen der Dienstleisterinnen im Teilhabebeirat vor – https://www.argesodit.at/
 - Nutzer:innen-Vertretung Tirol (TTHG: Nutzerinnenvertretung, § 48): gewählte Interessenvertretung der Menschen mit Behinderungen, die Leistungen der Behindertenhilfe beziehen; wirkt an Entscheidungsprozessen der Behindertenhilfe mit, ist im Teilhabebeirat und in der Schlichtungsstelle vertreten – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/
 - ArGe ANiT (Arbeitsgemeinschaft der Angehörigenvereine und Selbsthilfegruppen in Tirol): Angehörigenvertretung nach § 48 Abs. 10 TTHG, entsendet eine Vertreterin in den Teilhabebeirat – https://argeanit.ev.at/
-- VertretungsNetz: Erwachsenenschutzverein (Erwachsenenvertretung, Bewohnervertretung, Patientenanwaltschaft); für die Behindertenhilfe v. a. Erwachsenenvertretung und Bewohnervertretung (Freiheitsbeschränkungen in Einrichtungen); in Tirol Adamgasse 2a, Innsbruck – https://www.vertretungsnetz.at/
+- Bewohnervertretung (VertretungsNetz): zuständig für freiheitsbeschränkende Maßnahmen (fbM) nach dem Heimaufenthaltsgesetz (HeimAufG), u. a. in Einrichtungen der Behindertenhilfe; prüft gemeldete fbM, regt Alternativen an, beantragt bei Bedarf die Überprüfung beim Bezirksgericht und vertritt die Betroffene im Verfahren; Meldung über Online-Formular – https://vertretungsnetz.at/bewohnervertretung/ueber-uns/
+- Erwachsenenschutzverein (VertretungsNetz): Erwachsenenvertretung (Beratung, Errichtung und Übernahme von Vertretungen); in Tirol Adamgasse 2a, Innsbruck – https://www.vertretungsnetz.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
 
 
@@ -1631,7 +1632,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - argeSODiT, https://www.argesodit.at/ (Startseite, „Ziele“); Langform: Wissensstand LHT (sts), 08.12.2026, bzw. § 47 Abs. 2 lit. c TTHG
 - Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
 - ArGe ANiT, https://argeanit.ev.at/
-- VertretungsNetz, https://www.vertretungsnetz.at/ (Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“)
+- VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung)
 
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.

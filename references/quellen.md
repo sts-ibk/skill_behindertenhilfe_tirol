@@ -44,7 +44,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - argeSODiT, https://www.argesodit.at/ (Startseite, „Ziele“); Langform: Wissensstand LHT (sts), 08.12.2026, bzw. § 47 Abs. 2 lit. c TTHG
 - Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
 - ArGe ANiT, https://argeanit.ev.at/
-- VertretungsNetz, https://www.vertretungsnetz.at/ (Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“)
+- VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung)
 
 ## Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.

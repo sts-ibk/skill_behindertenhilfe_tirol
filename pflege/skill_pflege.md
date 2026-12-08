@@ -71,7 +71,7 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
 
 ### Websites
-- ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt; Langform von sts), Nutzer:innen-Vertretung Tirol (tirol.gv.at), ArGe ANiT (argeanit.ev.at), VertretungsNetz (vertretungsnetz.at) → glossar.md, Abschnitt Organisation; nur Kurzinfo
+- ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt; Langform von sts), Nutzer:innen-Vertretung Tirol (tirol.gv.at), ArGe ANiT (argeanit.ev.at), VertretungsNetz (vertretungsnetz.at; Bewohnervertretung und Erwachsenenschutzverein getrennt) → glossar.md, Abschnitt Organisation; nur Kurzinfo
 
 ### Erhebungen
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
