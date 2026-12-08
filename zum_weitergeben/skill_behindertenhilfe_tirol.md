@@ -186,7 +186,7 @@ Stand: 08.12.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgun
 - Impressum (127) · Literaturverzeichnis, Datenquellen, Anhang (Tabellen)
 
 ### Kennzahlen zu den sozialpsychiatrischen Leistungen des TTHG (2023, Datenquelle Abt. Inklusion und Kinder- und Jugendhilfe)
-- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.)
+- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.); MOHI bietet PN erst seit der Zeit nach 2023 an und ist daher nicht enthalten (→ leistungsangebot.md)
 - Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol (Schwerpunkt PATH), pro mente tirol, PSP, start pro mente (Schwerpunkt PABI) (S. 63 ff.); die Zuordnung trifft zu: aurea bietet nur PATH, die übrigen nur PABI (Wissensstand LHT (sts), 08.12.2026)
 - Berufsvorbereitung – Sozialpsychiatrie (PABV): 3 Klient*innen, 57 Plätze (ARTIS Innsbruck und Wörgl); Finanzierung durch das Land nur für wenige Plätze (S. 68 f.)
 - Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie (PWG): 116 · inklusive Tagesstruktur (PWGG): 55 · Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (PWGJ): 17 Klient*innen; gesamt 188 Klient*innen, 124 Plätze, 60,85 VZÄ; Dienstleisterinnen pro mente tirol und PSP (S. 87 ff.)
@@ -1406,7 +1406,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 - **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
 - **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
 - **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
-- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI; Wissensstand LHT (sts), 08.12.2026) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). Der BEP nennt für 2023 zusätzlich TAFIE und Mag. Chwatal, die in der Liste 2026 nicht enthalten sind.
 
 #### Gruppe 2: Therapien und psychologische Behandlungen
 
@@ -1499,7 +1499,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 
 Stand: 08.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
 
-Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
+Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · PN = Psychiatrische Nachsorge (Herkunft des Codes; Wissensstand LHT (sts), 08.12.2026) · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
 
 | Gr. | Leistung | § TTHG | Leistungscode | Kurzbez. | Ebene | Art | Tarifart |
 |---|---|---|---|---|---|---|---|
@@ -1641,6 +1641,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 - Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
+- Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge) → leistungskatalog.md, leistungsangebot.md, bep-psychosozial.md
 
 ### Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.

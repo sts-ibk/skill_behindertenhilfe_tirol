@@ -84,6 +84,7 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)
 - ✔ Wissensstand LHT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
 - ✔ Wissensstand LHT (sts), 08.12.2026: PABI/PATH = zwei Tarife derselben Leistung mit verschiedener Zielgruppe (PATH ab 15 Jahren mit Autismus), getrennte Einrichtungen; PABI = Psychiatrie, Arbeit, Beschäftigungsinitiativen; Zielgruppensatz Anlage 11 (erster Teil PABI, zweiter Teil PATH); Zuordnung der Dienstleisterinnen laut BEP psychosoziale Versorgung bestätigt (leistungskatalog.md Fn. 5, finanzierung.md Fn. 2, leistungsangebot.md, bep-psychosozial.md)
+- ✔ Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge (leistungskatalog.md Legende); MOHI bietet PN seit der Zeit nach 2023 an, genauer Beginn öffentlich nicht dokumentiert (leistungsangebot.md, bep-psychosozial.md); Abweichung BEP 2023 (zusätzlich TAFIE, Mag. Chwatal) vermerkt, nicht geklärt
 
 ## Aktualisierung der RIS-Quellen
 

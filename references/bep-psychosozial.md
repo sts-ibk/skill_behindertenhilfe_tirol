@@ -34,7 +34,7 @@ Stand: 08.12.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgun
 - Impressum (127) · Literaturverzeichnis, Datenquellen, Anhang (Tabellen)
 
 ## Kennzahlen zu den sozialpsychiatrischen Leistungen des TTHG (2023, Datenquelle Abt. Inklusion und Kinder- und Jugendhilfe)
-- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.)
+- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.); MOHI bietet PN erst seit der Zeit nach 2023 an und ist daher nicht enthalten (→ leistungsangebot.md)
 - Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol (Schwerpunkt PATH), pro mente tirol, PSP, start pro mente (Schwerpunkt PABI) (S. 63 ff.); die Zuordnung trifft zu: aurea bietet nur PATH, die übrigen nur PABI (Wissensstand LHT (sts), 08.12.2026)
 - Berufsvorbereitung – Sozialpsychiatrie (PABV): 3 Klient*innen, 57 Plätze (ARTIS Innsbruck und Wörgl); Finanzierung durch das Land nur für wenige Plätze (S. 68 f.)
 - Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie (PWG): 116 · inklusive Tagesstruktur (PWGG): 55 · Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (PWGJ): 17 Klient*innen; gesamt 188 Klient*innen, 124 Plätze, 60,85 VZÄ; Dienstleisterinnen pro mente tirol und PSP (S. 87 ff.)

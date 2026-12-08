@@ -2,7 +2,7 @@
 
 Stand: 08.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
 
-Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
+Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · PN = Psychiatrische Nachsorge (Herkunft des Codes; Wissensstand LHT (sts), 08.12.2026) · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
 
 | Gr. | Leistung | § TTHG | Leistungscode | Kurzbez. | Ebene | Art | Tarifart |
 |---|---|---|---|---|---|---|---|

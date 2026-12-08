@@ -9,7 +9,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 - **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
 - **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
 - **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
-- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI; Wissensstand LHT (sts), 08.12.2026) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). Der BEP nennt für 2023 zusätzlich TAFIE und Mag. Chwatal, die in der Liste 2026 nicht enthalten sind.
 
 ### Gruppe 2: Therapien und psychologische Behandlungen
 
