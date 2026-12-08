@@ -40,6 +40,7 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ◐ TTHG-Leistungs-Verordnung: Stammtext ✔ (Quelltext: verordnungen/leistungs-vo.md; lb-eckdaten.md, quellen.md) · Anlagen 1–5, 7–21 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlage 6 ✖ (Quelltext vorhanden: verordnungen/leistungs-vo-anlage-06-eltern-kind-gruppe.md)
 - ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (nicht vorhanden)
 - ✖ Arbeitsplatzzuschuss-Verordnung, Aufwertungszahl-Verordnung 2026, Schlichtungsstelle-Verordnung (nicht vorhanden)
+- ✖ Heimaufenthaltsgesetz (HeimAufG, Bundesrecht; fbM, Meldepflicht) – nicht vorhanden, in quellen.md als fehlend vermerkt (08.12.2026)
 
 ### Richtlinien
 - ◐ TTHG-Leistungs-Richtlinie: Stammtext ✖ (nicht vorhanden) · Anlagen 3, 4, 11 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlagen 1, 2, 5–10 ✖ (Quelltexte vorhanden) · Anlage 11 = Anlage 21 zur VO, daher nicht gesondert in quellen/
@@ -71,7 +72,7 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
 
 ### Websites
-- ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt; Langform von sts), Nutzer:innen-Vertretung Tirol (tirol.gv.at), ArGe ANiT (argeanit.ev.at), VertretungsNetz (vertretungsnetz.at; Bewohnervertretung und Erwachsenenschutzverein getrennt) → glossar.md, Abschnitt Organisation; nur Kurzinfo
+- ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt; Langform von sts), Nutzer:innen-Vertretung Tirol (tirol.gv.at), ArGe ANiT (argeanit.ev.at), VertretungsNetz (vertretungsnetz.at; Bewohnervertretung und Erwachsenenschutzverein getrennt), Volksanwaltschaft Kommission 1/OPCAT (volksanwaltschaft.gv.at) → glossar.md, Abschnitt Organisation; nur Kurzinfo
 
 ### Erhebungen
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖

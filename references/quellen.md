@@ -44,7 +44,8 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - argeSODiT, https://www.argesodit.at/ (Startseite, „Ziele“); Langform: Wissensstand LHT (sts), 08.12.2026, bzw. § 47 Abs. 2 lit. c TTHG
 - Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
 - ArGe ANiT, https://argeanit.ev.at/
-- VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung)
+- VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung); Meldepflicht fbM: Wissensstand LHT (sts), 08.12.2026
+- Volksanwaltschaft, Kommission 1 (OPCAT), https://volksanwaltschaft.gv.at/ (Folder „Nationaler Präventionsmechanismus“, Kommissionen)
 
 ## Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
@@ -60,6 +61,7 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - Arbeitsplatzzuschuss-Verordnung LGBl. Nr. 82/2018 – https://www.ris.bka.gv.at/eli/lgbl/TI/2018/82/20180717
 - Aufwertungszahl-Verordnung 2026 – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20001050
 - Schlichtungsstelle-Verordnung LGBl. Nr. 86/2018
+- Heimaufenthaltsgesetz (HeimAufG, Bundesgesetz; freiheitsbeschränkende Maßnahmen, Meldepflicht an die Bewohnervertretung) – https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003231
 - Sozialpädiatrische Versorgungs-Richtlinie (Fassung 30.05.2023) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-sozialpaediatrische-versorgung.md)
 - Persönliches Budget-Richtlinie (Fassung 30.11.2021) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-persoenliches-budget.md); Begleitmaterial (Flyer, Infoheft, Leicht Lesen) nicht vorliegend
 - Förder-Richtlinie, sonstige Zuschüsse nach § 20 TTHG (Fassung 10.07.2018) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-foerderung.md)
