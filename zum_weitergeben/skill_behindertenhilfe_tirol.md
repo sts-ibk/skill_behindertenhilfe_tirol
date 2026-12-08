@@ -634,7 +634,10 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
   - Sachbearbeiterinnen: fallführend; holen die Stellungnahmen ein, berechnen die Kostenbeiträge; fachlicher Bezug zu den rechtlichen und wirtschaftlichen Angelegenheiten der Abteilung
   - Sozialarbeiterinnen: Gutachterinnen bei Anträgen von Nutzerinnen (vgl. Sachverständige, § 30 TTHG); fachlicher Bezug zu den inhaltlichen Angelegenheiten der Abteilung
 - Parallele der Rollen: Wie die Sozialarbeiterinnen der Bezirksverwaltungsbehörde bei Anträgen von Nutzerinnen haben die inhaltlichen Angelegenheiten der Abteilung im Betriebsbewilligungsverfahren Gutachterstatus; fallführend sind jeweils die rechtlichen und wirtschaftlichen Angelegenheiten bzw. die Sachbearbeiterinnen (Wissensstand LHT (sts), 04.12.2026)
-- argeSODiT: Dachverband der gemeinnützigen Organisationen, die in Tirol Leistungen für Menschen mit Behinderungen anbieten („Zusammenschluss der Sozialen Dienstleistungsanbieter in Tirol“; die Website löst die Abkürzung nicht auf). Vertritt die Interessen der Dienstleisterinnen gegenüber Land und Politik, ist Ansprechpartnerin des Landes im Transparenzprozess – https://www.argesodit.at/
+- argeSODiT (Arbeitsgemeinschaft Sozialer Dienstleister in Tirol; im TTHG § 47 Abs. 2 lit. c „Arbeitsgemeinschaft der sozialen Dienstleistungsanbieter“): Dachverband der gemeinnützigen Dienstleisterinnen in der Tiroler Behindertenhilfe; vertritt deren Interessen gegenüber Land und Politik, Ansprechpartnerin des Landes im Transparenzprozess, schlägt die Vertreterinnen der Dienstleisterinnen im Teilhabebeirat vor – https://www.argesodit.at/
+- Nutzer:innen-Vertretung Tirol (TTHG: Nutzerinnenvertretung, § 48): gewählte Interessenvertretung der Menschen mit Behinderungen, die Leistungen der Behindertenhilfe beziehen; wirkt an Entscheidungsprozessen der Behindertenhilfe mit, ist im Teilhabebeirat und in der Schlichtungsstelle vertreten – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/
+- ArGe ANiT (Arbeitsgemeinschaft der Angehörigenvereine und Selbsthilfegruppen in Tirol): Angehörigenvertretung nach § 48 Abs. 10 TTHG, entsendet eine Vertreterin in den Teilhabebeirat – https://argeanit.ev.at/
+- VertretungsNetz: Erwachsenenschutzverein (Erwachsenenvertretung, Bewohnervertretung, Patientenanwaltschaft); für die Behindertenhilfe v. a. Erwachsenenvertretung und Bewohnervertretung (Freiheitsbeschränkungen in Einrichtungen); in Tirol Adamgasse 2a, Innsbruck – https://www.vertretungsnetz.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
 
 
@@ -1624,7 +1627,11 @@ Stand: 08.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 - BIB-Erhebung der argeSODiT (Excel), erhoben im Frühjahr 2025 im Rahmen der Leistungsbeschreibungsgruppe (LB-Gruppe), Datenstand 2024; nicht Teil des Skills, nur einzelne Angaben übernommen (Intensivbegleitung zu Wohnen exklusive Berufsvorbereitung) → leistungskatalog.md, lb-eckdaten.md
 
 ### Websites (keine Rechtsquellen)
-- argeSODiT, https://www.argesodit.at/ (Startseite und „Ziele“, abgerufen 08.12.2026); Selbstbezeichnung „Zusammenschluss der Sozialen Dienstleistungsanbieter in Tirol“ aus der Stellungnahme der argeSODiT zum Vergaberechtsreformgesetz 2017 (39/SN-292/ME XXV. GP) → glossar.md
+Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
+- argeSODiT, https://www.argesodit.at/ (Startseite, „Ziele“); Langform: Wissensstand LHT (sts), 08.12.2026, bzw. § 47 Abs. 2 lit. c TTHG
+- Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
+- ArGe ANiT, https://argeanit.ev.at/
+- VertretungsNetz, https://www.vertretungsnetz.at/ (Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“)
 
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
