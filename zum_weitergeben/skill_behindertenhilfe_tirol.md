@@ -1,6 +1,6 @@
 ---
 name: fachsprache-behindertenhilfe-tirol
-description: Sichert einheitliche Fachsprache und Rechtskonformität in der Behindertenhilfe Tirol (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, UN-BRK). Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
+description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem Wissen aus offiziellen, laufend aktualisierten Quellen (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, Bedarfs- und Entwicklungspläne, UN-BRK), ergänzt um Wissen von Expertinnen aus der Praxis. Unterstützt dabei, eine einheitliche Fachsprache und Rechtskonformität herzustellen und zu bewahren. Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
 ---
 
 # Fachsprache Behindertenhilfe Tirol
