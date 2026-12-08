@@ -9,7 +9,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 - **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
 - **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
 - **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
-- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI; Wissensstand LHT (sts), 08.12.2026) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). Der BEP nennt für 2023 zusätzlich TAFIE und Mag. Chwatal, die in der Liste 2026 nicht enthalten sind.
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: Chwatal, IWO, MOHI, pro mente, PSP, start pro mente, TAFIE. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). TAFIE und Chwatal fehlen in der Liste 2026, bieten PN aber laut BEP psychosoziale Versorgung an: TAFIE mit einem kleinen Angebot für Menschen im Autismus-Spektrum (Projekt IST – Integrations- und Selbstständigkeits-Training, https://www.tafie.at/angebote/training; sonst in der traditionellen Behindertenhilfe tätig), Chwatal als Einpersonenunternehmen für Menschen mit Autismus (Wissensstand LHT (sts), 08.12.2026).
 
 ### Gruppe 2: Therapien und psychologische Behandlungen
 
@@ -70,6 +70,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 | aurea | BEF, BGF, BHF, PATH |
 | BSVT | BBG, BKFF |
 | Caritas | BHP, BATH/BATI, BIB, BTW/BTWI |
+| Chwatal | PN |
 | De La Tour | BMB, BATH/BATI, BIB |
 | Diakoniewerk | BMB, BHE, BHL, BHP, BABV, BATH/BATI, BIB, BTW/BTWI |
 | forKIDS | BHE, BHL, BHP, BHI |
@@ -89,7 +90,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 | slw | BB, BMB, BHE, BHL, BHP, BSE/BLE/BSEI, BSI/BLI/BSII, BABV, BATH/BATI, BIB, BTW/BTWI, BWG |
 | St. Raphael | BSE/BLE/BSEI, BSI/BLI/BSII, BIB |
 | start pro mente | PN, PABI |
-| TAFIE | BABV, BATH/BATI, BIB, BTW/BTWI |
+| TAFIE | PN, BABV, BATH/BATI, BIB, BTW/BTWI |
 | UK-Unterwegs | BSG |
 | Via Claudia | BMB, BATH/BATI |
 | Vianova | BB, BFE, BMB, BIA/PIA, BBA |

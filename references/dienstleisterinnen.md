@@ -1,6 +1,6 @@
 # Dienstleisterinnen der Behindertenhilfe Tirol
 
-Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
+Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Chwatal nach BEP psychosoziale Versorgung und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
 
 | Kurzbezeichnung | Dienstleisterin | Mail-Domain | Website |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | Autistenhilfe | Verein Autistenhilfe und Wahrnehmungsentwicklung in Tirol | @autistenhilfe.tirol | https://www.autistenhilfe.tirol |
 | BSVT | Blinden- und Sehbehinderten- verband Tirol (BSVT) | @bsvt.at | https://www.bsvt.at |
 | Caritas | Caritas | @caritas.tirol | https://www.caritas-tirol.at |
+| Chwatal | Mag. Wolfgang Chwatal, Heilpädagogische Förderung und Erziehungshilfe für Autist*innen (Einpersonenunternehmen) | – | – |
 | De La Tour | Diakonie de la Tour - Sprungbrett Glöcklturm | @diakonie-delatour.at | https://www.diakonie.at/unsere-angebote-und-einrichtungen/sprungbrett-gloecklturm |
 | Diakoniewerk | Diakoniewerk Soziale Dienstleistungen GmbH | @diakoniewerk.at | https://www.diakoniewerk.at |
 | Emmaus | Verein Emmaus Innsbruck | @emmaus-innsbruck.at | https://www.emmaus-innsbruck.at |

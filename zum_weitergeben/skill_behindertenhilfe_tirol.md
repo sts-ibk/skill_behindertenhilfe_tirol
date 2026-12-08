@@ -186,7 +186,7 @@ Stand: 08.12.2026. Quelle: Bedarfs- und Entwicklungsplan psychosoziale Versorgun
 - Impressum (127) · Literaturverzeichnis, Datenquellen, Anhang (Tabellen)
 
 ### Kennzahlen zu den sozialpsychiatrischen Leistungen des TTHG (2023, Datenquelle Abt. Inklusion und Kinder- und Jugendhilfe)
-- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.); MOHI bietet PN erst seit der Zeit nach 2023 an und ist daher nicht enthalten (→ leistungsangebot.md)
+- Sozialpsychiatrische Einzelbegleitung/Case-Management (PN): 3.205 Klient*innen (1 unter 18, 2.536 18–59 J., 668 60+), 218.198 Mengeneinheiten, 201,56 VZÄ; sechs Dienstleisterinnen (größte: PSP 1.787, pro mente tirol 1.155) (S. 69 ff.); MOHI bietet PN erst seit der Zeit nach 2023 an und ist daher nicht enthalten; die übrigen Angaben (inkl. TAFIE und Mag. Chwatal) sind bestätigt (→ leistungsangebot.md)
 - Tagesstruktur – Sozialpsychiatrie (PABI/PATH): 1.194 Klient*innen (keine unter 18), 961 Plätze; Dienstleisterinnen aurea Tirol (Schwerpunkt PATH), pro mente tirol, PSP, start pro mente (Schwerpunkt PABI) (S. 63 ff.); die Zuordnung trifft zu: aurea bietet nur PATH, die übrigen nur PABI (Wissensstand LHT (sts), 08.12.2026)
 - Berufsvorbereitung – Sozialpsychiatrie (PABV): 3 Klient*innen, 57 Plätze (ARTIS Innsbruck und Wörgl); Finanzierung durch das Land nur für wenige Plätze (S. 68 f.)
 - Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie (PWG): 116 · inklusive Tagesstruktur (PWGG): 55 · Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie (PWGJ): 17 Klient*innen; gesamt 188 Klient*innen, 124 Plätze, 60,85 VZÄ; Dienstleisterinnen pro mente tirol und PSP (S. 87 ff.)
@@ -347,7 +347,7 @@ Punkt 5 des Protokolls (Aufnahme- und Beendigungsanzeigen, Fahrtkostenzuschuss) 
 
 ## Dienstleisterinnen der Behindertenhilfe Tirol (`references/dienstleisterinnen.md`)
 
-Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
+Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Chwatal nach BEP psychosoziale Versorgung und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
 
 | Kurzbezeichnung | Dienstleisterin | Mail-Domain | Website |
 |---|---|---|---|
@@ -358,6 +358,7 @@ Stand: 27.11.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026. Keine 
 | Autistenhilfe | Verein Autistenhilfe und Wahrnehmungsentwicklung in Tirol | @autistenhilfe.tirol | https://www.autistenhilfe.tirol |
 | BSVT | Blinden- und Sehbehinderten- verband Tirol (BSVT) | @bsvt.at | https://www.bsvt.at |
 | Caritas | Caritas | @caritas.tirol | https://www.caritas-tirol.at |
+| Chwatal | Mag. Wolfgang Chwatal, Heilpädagogische Förderung und Erziehungshilfe für Autist*innen (Einpersonenunternehmen) | – | – |
 | De La Tour | Diakonie de la Tour - Sprungbrett Glöcklturm | @diakonie-delatour.at | https://www.diakonie.at/unsere-angebote-und-einrichtungen/sprungbrett-gloecklturm |
 | Diakoniewerk | Diakoniewerk Soziale Dienstleistungen GmbH | @diakoniewerk.at | https://www.diakoniewerk.at |
 | Emmaus | Verein Emmaus Innsbruck | @emmaus-innsbruck.at | https://www.emmaus-innsbruck.at |
@@ -1406,7 +1407,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 - **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
 - **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
 - **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
-- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: IWO, MOHI, pro mente, PSP, start pro mente. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI; Wissensstand LHT (sts), 08.12.2026) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). Der BEP nennt für 2023 zusätzlich TAFIE und Mag. Chwatal, die in der Liste 2026 nicht enthalten sind.
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: Chwatal, IWO, MOHI, pro mente, PSP, start pro mente, TAFIE. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). TAFIE und Chwatal fehlen in der Liste 2026, bieten PN aber laut BEP psychosoziale Versorgung an: TAFIE mit einem kleinen Angebot für Menschen im Autismus-Spektrum (Projekt IST – Integrations- und Selbstständigkeits-Training, https://www.tafie.at/angebote/training; sonst in der traditionellen Behindertenhilfe tätig), Chwatal als Einpersonenunternehmen für Menschen mit Autismus (Wissensstand LHT (sts), 08.12.2026).
 
 #### Gruppe 2: Therapien und psychologische Behandlungen
 
@@ -1467,6 +1468,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 | aurea | BEF, BGF, BHF, PATH |
 | BSVT | BBG, BKFF |
 | Caritas | BHP, BATH/BATI, BIB, BTW/BTWI |
+| Chwatal | PN |
 | De La Tour | BMB, BATH/BATI, BIB |
 | Diakoniewerk | BMB, BHE, BHL, BHP, BABV, BATH/BATI, BIB, BTW/BTWI |
 | forKIDS | BHE, BHL, BHP, BHI |
@@ -1486,7 +1488,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 | slw | BB, BMB, BHE, BHL, BHP, BSE/BLE/BSEI, BSI/BLI/BSII, BABV, BATH/BATI, BIB, BTW/BTWI, BWG |
 | St. Raphael | BSE/BLE/BSEI, BSI/BLI/BSII, BIB |
 | start pro mente | PN, PABI |
-| TAFIE | BABV, BATH/BATI, BIB, BTW/BTWI |
+| TAFIE | PN, BABV, BATH/BATI, BIB, BTW/BTWI |
 | UK-Unterwegs | BSG |
 | Via Claudia | BMB, BATH/BATI |
 | Vianova | BB, BFE, BMB, BIA/PIA, BBA |
@@ -1641,7 +1643,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 - Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
-- Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge) → leistungskatalog.md, leistungsangebot.md, bep-psychosozial.md
+- Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge); Angaben des BEP psychosoziale Versorgung zu PN bestätigt, TAFIE (kleines PN-Angebot, Projekt IST, https://www.tafie.at/angebote/training) und Chwatal (Einpersonenunternehmen, Menschen mit Autismus) → leistungskatalog.md, leistungsangebot.md, dienstleisterinnen.md, bep-psychosozial.md
 
 ### Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.
