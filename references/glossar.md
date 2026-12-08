@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 04.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 08.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -83,5 +83,5 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
   - Sachbearbeiterinnen: fallführend; holen die Stellungnahmen ein, berechnen die Kostenbeiträge; fachlicher Bezug zu den rechtlichen und wirtschaftlichen Angelegenheiten der Abteilung
   - Sozialarbeiterinnen: Gutachterinnen bei Anträgen von Nutzerinnen (vgl. Sachverständige, § 30 TTHG); fachlicher Bezug zu den inhaltlichen Angelegenheiten der Abteilung
 - Parallele der Rollen: Wie die Sozialarbeiterinnen der Bezirksverwaltungsbehörde bei Anträgen von Nutzerinnen haben die inhaltlichen Angelegenheiten der Abteilung im Betriebsbewilligungsverfahren Gutachterstatus; fallführend sind jeweils die rechtlichen und wirtschaftlichen Angelegenheiten bzw. die Sachbearbeiterinnen (Wissensstand LHT (sts), 04.12.2026)
-- argeSODiT: Interessenvertretung der Dienstleisterinnen – https://www.argesodit.at/
+- argeSODiT: Dachverband der gemeinnützigen Organisationen, die in Tirol Leistungen für Menschen mit Behinderungen anbieten („Zusammenschluss der Sozialen Dienstleistungsanbieter in Tirol“; die Website löst die Abkürzung nicht auf). Vertritt die Interessen der Dienstleisterinnen gegenüber Land und Politik, ist Ansprechpartnerin des Landes im Transparenzprozess – https://www.argesodit.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)

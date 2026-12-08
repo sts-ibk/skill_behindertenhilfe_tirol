@@ -39,6 +39,9 @@ Stand: 08.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ## Erhebungen (keine Rechtsquellen)
 - BIB-Erhebung der argeSODiT (Excel), erhoben im Frühjahr 2025 im Rahmen der Leistungsbeschreibungsgruppe (LB-Gruppe), Datenstand 2024; nicht Teil des Skills, nur einzelne Angaben übernommen (Intensivbegleitung zu Wohnen exklusive Berufsvorbereitung) → leistungskatalog.md, lb-eckdaten.md
 
+## Websites (keine Rechtsquellen)
+- argeSODiT, https://www.argesodit.at/ (Startseite und „Ziele“, abgerufen 08.12.2026); Selbstbezeichnung „Zusammenschluss der Sozialen Dienstleistungsanbieter in Tirol“ aus der Stellungnahme der argeSODiT zum Vergaberechtsreformgesetz 2017 (39/SN-292/ME XXV. GP) → glossar.md
+
 ## Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md

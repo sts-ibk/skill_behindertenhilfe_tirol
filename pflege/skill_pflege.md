@@ -70,6 +70,9 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 ### Trägerspezifische Bezeichnungen
 - ✔ Lebenshilfe Tirol, interne Dienstleistungsliste, Stand 19.11.2026 (interne Liste, nicht in quellen/; traegerbezeichnungen.md)
 
+### Websites
+- ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt, Abkürzung dort nicht aufgelöst) → glossar.md
+
 ### Erhebungen
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
 
