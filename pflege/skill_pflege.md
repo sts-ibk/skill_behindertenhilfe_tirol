@@ -38,16 +38,16 @@ Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Tarif- und Abrechnungs-Verordnung samt Anlage Tarife (Quelltext: verordnungen/tarif-vo.md, verordnungen/tarife.md; finanzierung.md, leistungskatalog.md). VBl. Tirol Nr. 62/2025 ändert nur § 5 (in Kraft 06.06.2025, im Quelltext enthalten); Anlage Tarife zuletzt VBl. Tirol Nr. 92/2024 = Stand verordnungen/tarife.md
 - ✔ Kostenbeitrags-Verordnung (Quelltext: verordnungen/kostenbeitrags-vo.md; finanzierung.md)
 - ◐ TTHG-Leistungs-Verordnung: Stammtext ✔ (Quelltext: verordnungen/leistungs-vo.md; lb-eckdaten.md, quellen.md) · Anlagen 1–5, 7–21 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlage 6 ✖ (Quelltext vorhanden: verordnungen/leistungs-vo-anlage-06-eltern-kind-gruppe.md)
-- ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (nicht vorhanden)
+- ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (kein Quelltext; Original beim Land, Link in quellen.md seit 09.12.2026)
 - ✖ Arbeitsplatzzuschuss-Verordnung, Aufwertungszahl-Verordnung 2026, Schlichtungsstelle-Verordnung (nicht vorhanden)
 - ✖ Heimaufenthaltsgesetz (HeimAufG, Bundesrecht; fbM, Meldepflicht) – nicht vorhanden, in quellen.md als fehlend vermerkt (08.12.2026)
 
 ### Richtlinien
-- ◐ TTHG-Leistungs-Richtlinie: Stammtext ✖ (nicht vorhanden) · Anlagen 3, 4, 11 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlagen 1, 2, 5–10 ✖ (Quelltexte vorhanden) · Anlage 11 = Anlage 21 zur VO, daher nicht gesondert in quellen/
+- ◐ TTHG-Leistungs-Richtlinie: Stammtext ✖ (kein Quelltext; Original beim Land, Link in quellen.md seit 09.12.2026) · Anlagen 3, 4, 11 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlagen 1, 2, 5–10 ✖ (Quelltexte vorhanden) · Anlage 11 = Anlage 21 zur VO, daher nicht gesondert in quellen/
 - ✔ Kostenbeitrags-Richtlinie (Quelltext: richtlinien/rl-kostenbeitrag.md; finanzierung.md)
 - ✖ Quelltext vorhanden: Sozialpädiatrische Versorgungs-Richtlinie · Persönliches Budget-Richtlinie · Förder-Richtlinie · Sucht-Richtlinie
 - ✔ Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Quelltext: richtlinien/rl-kurzzeit.md; finanzierung.md, glossar.md)
-- ✖ nicht vorhanden: Schulassistenz-Richtlinie · Therapien-Richtlinie (offen, ob noch eigenständig; Ergotherapie, Logopädie, Physiotherapie liegen als Anlagen 8–10 zur TTHG-Leistungs-Richtlinie vor; Therapien für Kinder und Jugendliche in Zentren auch über die Sozialpädiatrische Versorgungs-Richtlinie) · Begleitmaterial Persönliches Budget (Flyer, Infoheft, Leicht Lesen)
+- ✖ kein Quelltext (Original beim Land, Link in quellen.md seit 09.12.2026): Schulassistenz-Richtlinie · Therapien-Richtlinie (offen, ob noch eigenständig; Ergotherapie, Logopädie, Physiotherapie liegen als Anlagen 8–10 zur TTHG-Leistungs-Richtlinie vor; Therapien für Kinder und Jugendliche in Zentren auch über die Sozialpädiatrische Versorgungs-Richtlinie) · Begleitmaterial Persönliches Budget (Flyer, Infoheft, Leicht Lesen)
 
 ### Gesetzesmaterialien
 - ✔ Erläuternde Bemerkungen zum TTHG, Stammfassung 2018 (Quelltext: gesetz/tthg-erlaeuternde-bemerkungen.md; skill.md, glossar.md, finanzierung.md, leistungskatalog.md). OCR-Scan: „§“ fehlt oder erscheint als „S“, „1“ teils als „I“ oder „l“ → Zitate am Original prüfen
@@ -57,7 +57,7 @@ Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT, 20.03.2026 (Quelltext: vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md, aus PDF am 04.12.2026, Namen entfernt; betriebsbewilligung.md, finanzierung.md, glossar.md, SKILL.md). PDF nicht im Repo (nicht veröffentlicht). Offene Punkte laut Protokoll: Formulierung „planmäßig“ bei der Auflage zu unqualifiziertem Personal; Datenauswertung der Lebenshilfe Tirol zu Aufnahme-/Beendigungsanzeigen – bei Ergebnis nachtragen.
 
 ### Planungsdokumente
-- ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md)
+- ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md). Offizielle, vom Land versandte Fassung; Stand 09.12.2026 noch nicht im Web → Original-Link in quellen.md nachtragen, sobald veröffentlicht
 - ✔ BEP psychosoziale Versorgung 2025–2035 (Quelltext: plaene/bep-psychosozial-2025-2035.md; bep-psychosozial.md)
 
 ### Qualifikationen
@@ -158,7 +158,12 @@ Nutzungsstatistik: `pflege/statistik.sh` hängt wöchentlich Release-Downloads (
 Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus der Stand-Zeile von SKILL.md, vom Skript erzeugt); der Skill vergleicht damit einmal pro Chat, sofern die KI Links öffnen kann. Stand-Zeile in SKILL.md daher bei jeder inhaltlichen Änderung aktualisieren. Versionskennzeichnung derzeit „Beta“ (seit 30.11.2026, geschlossener Test); steht in SKILL.md (Stand-Zeile) und pflege/readme_vorlage.md – bei Wechsel beide anpassen.
 `zum_weitergeben/` enthält ein ZIP (SKILL.md, references/, quellen/ im Ordner fachsprache-behindertenhilfe-tirol/) und eine Gesamt-Markdown-Datei (SKILL.md und alle references/*.md; Quelltexte nur verlinkt), mit festen Dateinamen ohne Datum (verschickte Links bleiben gültig, Stand steht in den Dateien), dazu LIESMICH.md als Begleitinfo zum Verschicken (Vorlage: `pflege/readme_vorlage.md`). Erzeugen mit `pflege/build_weitergabe.sh` (aus dem Repo-Hauptordner); nach jeder Skill-Änderung neu erzeugen und mitcommitten.
 
+## Original-Links
+Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quelltext“, für die KI) möglichst auch das Original („Original“ beim Land Tirol bzw. „RIS“, für Menschen). Anlagen zur TTHG-Leistungs-Verordnung und zur TTHG-Leistungs-Richtlinie nur als Link auf die jeweilige Unterseite des Landes (hält die Gesamt-Markdown-Datei schlank). Hauptquelle: Seite „Gesetze, Verordnungen und Richtlinien“ (Behindertenhilfe) des Landes; BEP psychosoziale Versorgung auf der Seite „Psychosoziale Versorgung“. Download-Links des Landes ändern sich gelegentlich → bei neuen Fassungen mitprüfen.
+
 ## Offene Aufgaben
+- BEP Behindertenhilfe 2027–2031: Original-Link nachtragen, sobald das Land ihn veröffentlicht
+- Fassungen beim Land prüfen (09.12.2026 aufgefallen): Dateien mit 2025er-Präfix „db…“ (Kostenbeitrags-RL db080725, Kurzzeit-RL db270825, Sozialpädiatrie db270525, Persönliches Budget db280525, Therapien db220525, Schulassistenz db080725) – nur neu hochgeladen oder neuere Fassung als im Skill angegeben? Sucht-Richtlinie liegt in zwei Dateien vor (Seite Behindertenhilfe: db170725_Sucht-Richtlinie.pdf; Seite Psychosoziale Versorgung: Suchtrichtlinie07072020.pdf) – Unterschied prüfen
 - Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Förder, Sucht)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
