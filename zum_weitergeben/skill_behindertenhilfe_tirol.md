@@ -5,7 +5,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 08.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 09.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -552,7 +552,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 08.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -638,6 +638,7 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 - argeSODiT (Arbeitsgemeinschaft Sozialer Dienstleister in Tirol; im TTHG § 47 Abs. 2 lit. c „Arbeitsgemeinschaft der sozialen Dienstleistungsanbieter“): Dachverband der gemeinnützigen Dienstleisterinnen in der Tiroler Behindertenhilfe; vertritt deren Interessen gegenüber Land und Politik, Ansprechpartnerin des Landes im Transparenzprozess, schlägt die Vertreterinnen der Dienstleisterinnen im Teilhabebeirat vor – https://www.argesodit.at/
 - Nutzer:innen-Vertretung Tirol (TTHG: Nutzerinnenvertretung, § 48): gewählte Interessenvertretung der Menschen mit Behinderungen, die Leistungen der Behindertenhilfe beziehen; wirkt an Entscheidungsprozessen der Behindertenhilfe mit, ist im Teilhabebeirat und in der Schlichtungsstelle vertreten – https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/
 - ArGe ANiT (Arbeitsgemeinschaft der Angehörigenvereine und Selbsthilfegruppen in Tirol): Angehörigenvertretung nach § 48 Abs. 10 TTHG, entsendet eine Vertreterin in den Teilhabebeirat – https://argeanit.ev.at/
+- AMB (Verein „Angehörige von Menschen mit Behinderungen“, Sitz Innsbruck, gegründet 2017): Interessenvertretung von Angehörigen, besonders pflegenden Angehörigen, in Tirol; mit Bezirksvertreterinnen und Arbeitsgruppen (z. B. Wohnen); setzt sich für Inklusion, Mitsprache und Versorgungssicherheit ein, äußert sich öffentlich zur Behindertenhilfe (z. B. 2025 zu geplanten Kürzungen bei Tagesstruktur und Schulassistenz). Im TTHG nicht genannt; die Angehörigenvertretung nach § 48 Abs. 10 TTHG ist die ArGe ANiT. Laut Vereinswebsite personell mit der ArGe ANiT verbunden (gleicher Vorsitz); ob AMB Mitglied der ArGe ANiT ist, ist nicht bestätigt – office@amb.tirol – https://amb.ev.at/
 - Bewohnervertretung (VertretungsNetz): zuständig für freiheitsbeschränkende Maßnahmen (fbM) nach dem Heimaufenthaltsgesetz (HeimAufG), u. a. in Einrichtungen der Behindertenhilfe; Einrichtungen müssen fbM der Bewohnervertretung melden (Meldepflicht; Online-Formular); prüft gemeldete fbM, regt Alternativen an, beantragt bei Bedarf die Überprüfung beim Bezirksgericht und vertritt die Betroffene im Verfahren. HeimAufG im Skill nicht als Quelle hinterlegt – https://vertretungsnetz.at/bewohnervertretung/ueber-uns/
 - OPCAT-Kommission (Kommission 1 der Volksanwaltschaft, Tirol und Vorarlberg): präventive Menschenrechtskontrolle als Nationaler Präventionsmechanismus nach dem UN-Fakultativprotokoll zur Anti-Folter-Konvention (OPCAT) und Art. 16 Abs. 3 UN-BRK; besucht Orte mit Freiheitsbeschränkungen sowie Einrichtungen für Menschen mit Behinderungen, meist unangekündigt, mit Akteneinsicht und vertraulichen Gesprächen; Ergebnisse im Jahresbericht der Volksanwaltschaft – kommission1@volksanwaltschaft.gv.at – https://volksanwaltschaft.gv.at/
 - Erwachsenenschutzverein (VertretungsNetz): Erwachsenenvertretung (Beratung, Errichtung und Übernahme von Vertretungen); in Tirol Adamgasse 2a, Innsbruck – https://www.vertretungsnetz.at/
@@ -1591,7 +1592,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 08.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
+Stand: 09.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol).
 
 ### Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -1635,6 +1636,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - argeSODiT, https://www.argesodit.at/ (Startseite, „Ziele“); Langform: Wissensstand LHT (sts), 08.12.2026, bzw. § 47 Abs. 2 lit. c TTHG
 - Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
 - ArGe ANiT, https://argeanit.ev.at/
+- AMB (Angehörige von Menschen mit Behinderungen), https://amb.ev.at/ (Vereinsregisterauszug 2022, Beiträge und Termine), abgerufen 09.12.2026
 - VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung); Meldepflicht fbM: Wissensstand LHT (sts), 08.12.2026
 - Volksanwaltschaft, Kommission 1 (OPCAT), https://volksanwaltschaft.gv.at/ (Folder „Nationaler Präventionsmechanismus“, Kommissionen)
 

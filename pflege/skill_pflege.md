@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -73,6 +73,7 @@ Stand: 08.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ### Websites
 - ✔ argeSODiT (argesodit.at, abgerufen 08.12.2026; Statuten-PDF für Abrufe gesperrt; Langform von sts), Nutzer:innen-Vertretung Tirol (tirol.gv.at), ArGe ANiT (argeanit.ev.at), VertretungsNetz (vertretungsnetz.at; Bewohnervertretung und Erwachsenenschutzverein getrennt), Volksanwaltschaft Kommission 1/OPCAT (volksanwaltschaft.gv.at) → glossar.md, Abschnitt Organisation; nur Kurzinfo
+- ✔ AMB – Angehörige von Menschen mit Behinderungen (amb.ev.at, abgerufen 09.12.2026; Hinweis auf AMB von sts) → glossar.md, Abschnitt Organisation; nur Kurzinfo. Offen: Verhältnis AMB – ArGe ANiT (Mitgliedschaft) bestätigen lassen; argeanit.ev.at war am 09.12.2026 nicht abrufbar
 
 ### Erhebungen
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
