@@ -32,7 +32,7 @@ Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ### Gesetz
 - ✔ TTHG (Quelltext: gesetz/tthg.md; alle Skill-Dateien)
-- ◐ Meldegesetz 1991, nur § 1 (Quelltext: gesetz/meldegesetz.md, aus dem RIS am 30.11.2026; quellen.md, Stand-Zeile SKILL.md). Glossar „Hauptwohnsitz, dauernder Aufenthalt“ ✔ (09.12.2026: § 1 Abs. 7, 8 MeldeG, § 4 Abs. 1 lit. c, § 26 Abs. 5, § 28 Abs. 3 TTHG, EB, Praxiswissen sts inkl. Kurzzeitunterbringung). Offen: Bezug zu Anzeigepflicht/Widerruf (§§ 34, 35 TTHG) und Abgrenzung häusliches Umfeld (§ 3 lit. d) prüfen; Hauptwohnsitz-Regeln der Richtlinien (Sucht, sozialpädiatrische Versorgung, Förderung) erst mit deren Einarbeitung
+- ✔ Meldegesetz 1991, nur § 1 (Quelltext: gesetz/meldegesetz.md, aus dem RIS am 30.11.2026; quellen.md, Stand-Zeile SKILL.md). Glossar „Hauptwohnsitz, dauernder Aufenthalt“ ✔ (09.12.2026: § 1 Abs. 7, 8 MeldeG, § 4 Abs. 1 lit. c, § 26 Abs. 5, § 28 Abs. 3 TTHG, EB, Praxiswissen sts inkl. Kurzzeitunterbringung). Bezug zu §§ 34, 35 TTHG und häuslichem Umfeld (§ 3 lit. d) geprüft, bewusst nicht aufgenommen (09.12.2026). Hauptwohnsitz-Regeln der Richtlinien (Sucht, sozialpädiatrische Versorgung, Förderung) mit deren Einarbeitung
 
 ### Verordnungen
 - ✔ Tarif- und Abrechnungs-Verordnung samt Anlage Tarife (Quelltext: verordnungen/tarif-vo.md, verordnungen/tarife.md; finanzierung.md, leistungskatalog.md). VBl. Tirol Nr. 62/2025 ändert nur § 5 (in Kraft 06.06.2025, im Quelltext enthalten); Anlage Tarife zuletzt VBl. Tirol Nr. 92/2024 = Stand verordnungen/tarife.md
