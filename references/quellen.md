@@ -1,6 +1,6 @@
 # Quellen
 
-Stand: 09.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 10.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ## Staatsvertrag
 - UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008) – kein Quelltext, Kenntnis vorausgesetzt – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
@@ -49,6 +49,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - ArGe ANiT, https://argeanit.ev.at/
 - AMB (Angehörige von Menschen mit Behinderungen), https://amb.ev.at/ (Vereinsregisterauszug 2022, Beiträge und Termine), abgerufen 09.12.2026
 - VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung); Meldepflicht fbM: Wissensstand LHT (sts), 08.12.2026
+- Land Tirol, Formulare des Fachbereichs Behindertenhilfe, https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/formulare/ (Antragsformulare), abgerufen 10.12.2026 → antragstellung.md
 - Volksanwaltschaft, Kommission 1 (OPCAT), https://volksanwaltschaft.gv.at/ (Folder „Nationaler Präventionsmechanismus“, Kommissionen)
 
 ## Wissensstand von Fachpersonen (keine Rechtsquellen)
@@ -57,6 +58,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 - Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
 - Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge); Angaben des BEP psychosoziale Versorgung zu PN bestätigt, TAFIE (kleines PN-Angebot, Projekt IST, https://www.tafie.at/angebote/training) und Chwatal (Einpersonenunternehmen, Menschen mit Autismus) → leistungskatalog.md, leistungsangebot.md, dienstleisterinnen.md, bep-psychosozial.md
+- Wissensstand LHT (sts), 10.12.2026: Antragstellung in der Praxis – Einbringung, Stellungnahme der Dienstleisterin (Begleitkonzept, Verlaufsbericht, Unterstützungsbedarfserhebung; Sozialpsychiatrie: ärztliche Stellungnahme), Bindung an eine Dienstleisterin, Zustellung und Schreiben an die Dienstleisterin, Sprachgebrauch Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung durch Dienstleisterin, Hinweis Rechtsschutz → antragstellung.md, glossar.md
 
 ## Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.

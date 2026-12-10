@@ -5,7 +5,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 09.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 10.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -23,7 +23,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 ## Fragen beantworten
 
 - **Immer zuerst im Skill nachschlagen:** Keine Frage vorab als allgemeine Rechtsfrage behandeln, auch wenn sie so wirkt (z. B. Hauptwohnsitz, Melderecht, Förderungen, Angehörigenanfragen). Zuerst prüfen, ob die Inhalte dieses Skills oder die Quelltexte (→ `references/quellen.md`) berührt sind, etwa Anspruchsvoraussetzungen, Zuständigkeit, Antragstellung, Mitwirkung, Anzeigepflicht oder Begriffsbestimmungen. Besteht ein Bezug, ihn herstellen und die einschlägigen Bestimmungen zitieren; andere Rechtsbereiche erst danach und gekennzeichnet ergänzen.
-- **Wer fragt – und für wen:** Immer im Blick behalten, wer die Frage stellt (z. B. Mitarbeiterin, Leitung, Nutzerin, Angehörige, Erwachsenenvertreterin) und ob sie weitergegeben wurde, also jemand für jemand anderen fragt (z. B. Angehörige → Standortleitung → Fachbereich). Daraus ableiten: an wen sich die Antwort richtet; wer nach den Quellen entscheidet bzw. antragstellend und mitwirkungspflichtig ist (Mensch mit Behinderungen bzw. gesetzliche Vertreterin, § 31 Abs. 1 TTHG); welche Rolle die Dienstleisterin hat (keine Rechtsberatung im Einzelfall, Verweis an die zuständigen Stellen); welche Angaben über eine Person weitergegeben werden dürfen. Ist das nicht erkennbar und für die Antwort wesentlich, nachfragen.
+- **Wer fragt – und für wen:** Immer im Blick behalten, wer die Frage stellt (z. B. Mitarbeiterin, Leitung, Nutzerin, Angehörige, Erwachsenenvertreterin) und ob sie weitergegeben wurde, also jemand für jemand anderen fragt (z. B. Angehörige → Standortleitung → Fachbereich). Daraus ableiten: an wen sich die Antwort richtet; wer nach den Quellen entscheidet bzw. antragstellend und mitwirkungspflichtig ist (Mensch mit Behinderungen bzw. gesetzliche Vertreterin, §§ 27 Abs. 1, 31 Abs. 1 TTHG); welche Rolle die Dienstleisterin hat (keine Rechtsberatung im Einzelfall, Verweis an die zuständigen Stellen); welche Angaben über eine Person weitergegeben werden dürfen. Ist das nicht erkennbar und für die Antwort wesentlich, nachfragen.
 - **Quellenvorrang:** Inhalte dieses Skills, die in `references/quellen.md` verlinkten Quelltexte und die von der Anwenderin hinterlegten Originaldokumente strikt bevorzugen. Kann die KI keine Links öffnen, mit den Inhalten dieses Skills arbeiten und für Details auf den Quelltext-Link verweisen. Stufenbau nach „Rechtsrahmen und Normenhierarchie“ beachten; Anlagen zur TTHG-Leistungs-Verordnung haben Verordnungsrang.
 - **Zitiertiefe nach Frage:** Bei Überblicksfragen allgemein auf die Rechtsgrundlage verweisen und anbieten, die genauen Fundstellen (§, Abs., lit., Anlage mit Rechtsgrundlage) zu nennen. Bei Detailfragen genau zitieren und bei Bedarf anbieten, allgemeiner zu antworten. In beiden Fällen darauf hinweisen, dass genauer oder allgemeiner geantwortet werden kann.
 - **Bestimmungen und Definitionen im Wortlaut:** Bei Fragen nach einer Bestimmung oder Definition in Gesetz, Verordnung, Richtlinie oder Leistungsbeschreibung die einschlägige Stelle (Absatz bzw. Absätze) wörtlich als Zitat mit Fundstelle wiedergeben, nicht umschreiben oder nur aufzählen. Danach bei Bedarf die wichtigsten Aspekte in Punkten zusammenfassen.
@@ -136,6 +136,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/leistungsangebot.md` – welche Dienstleisterin welche Leistung anbietet (je Leistung und je Dienstleisterin)
 - `references/glossar.md` – Kernbegriffe
 - `references/qualifikationen.md` – Ausbildungs-/Qualifikationsmatrix (Entwurf): Lesehilfe, Status, Link auf den Quelltext
+- `references/antragstellung.md` – Antrag auf Leistungen und Zuschüsse: Antragstellerin, Form, Zuständigkeit, Bescheid bzw. Genehmigung, Beginn; Praxis (Stellungnahme der Dienstleisterin, Einbringung, Leistungsbeginn vor Genehmigung); Sonderfälle Erprobung (Schnupperscheck) und Kurzzeitunterbringung
 - `references/finanzierung.md` – Kostenbeiträge und Abrechnung; Anzeigen der Dienstleisterin zu Einzelgenehmigungen
 - `references/betriebsbewilligung.md` – Betriebsbewilligung (§ 41 TTHG) aus Sicht der Dienstleisterin: Unterlagen, Zeitpunkte, Änderungsanträge, Lokalaugenschein, Parteiengehör (vereinbarte Praxis Abteilung – argeSODiT)
 - `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
@@ -146,6 +147,51 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 ---
 
 > **Hinweis zu dieser Gesamtdatei:** Alle Referenzdateien folgen unten als eigene Abschnitte. Verweise wie `references/glossar.md` meinen den Abschnitt mit diesem Dateinamen. Die Quelltexte (Gesetz, Verordnungen, Richtlinien, Pläne) sind in `references/quellen.md` verlinkt.
+
+
+---
+
+## Antragstellung: Leistungen und Zuschüsse nach dem TTHG (`references/antragstellung.md`)
+
+Stand: 10.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachbereichs Behindertenhilfe (Website des Landes Tirol, abgerufen 10.12.2026) · Wissensstand LHT (sts), 10.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Betriebsbewilligung (Antrag der Dienstleisterin) → `references/betriebsbewilligung.md`.
+
+### Rechtlicher Rahmen (TTHG)
+
+- **Antragspflicht (§ 2 Abs. 1 lit. h):** Leistungen und Zuschüsse werden nur auf Antrag gewährt. Ohne Antrag keine Leistung.
+- **Antragstellerin (§ 27 Abs. 1):** der Mensch mit Behinderungen, dem die Leistung zugutekommen soll, oder seine gesetzliche Vertreterin. Ausnahmen: Arbeitsplatzzuschuss → Dienstgeberin (Abs. 2); Zuschuss Schulassistenz → Schulerhalter im Einvernehmen mit den Obsorgeberechtigten (Abs. 3); Zuschuss Integrationsgruppen → Erhalter der Kinderbetreuungseinrichtung (Abs. 4). Die Dienstleisterin ist nie Antragstellerin.
+- **Form (§ 27 Abs. 1):** schriftlich, mit den notwendigen Unterlagen (§ 28), bei der sachlich und örtlich zuständigen Stelle (§ 26). Die beantragte Leistung bzw. der Zuschuss ist konkret zu bezeichnen.
+- **Unterlagen (§ 28):** Angaben und Nachweise zu Anspruchsvoraussetzungen und zur Beurteilung der beantragten Leistung. Was der Stelle aus einem früheren Antrag schon vorliegt, muss nicht neu vorgelegt werden, außer bei geänderten Umständen oder ausdrücklichem Auftrag (Abs. 2).
+- **Beurteilung (§§ 29, 30):** Behinderungen durch die Amtsärztin (frühere Beurteilung kann genügen); Erforderlichkeit, Zweckmäßigkeit und Ausmaß der Leistung durch eine Sachverständige (v. a. psycho-soziale Ausbildung), bei Therapien durch die Amtsärztin.
+- **Mitwirkung (§ 31):** Antragstellerin und Kostenbeitragspflichtige machen die nötigen Angaben und legen Unterlagen vor; sie wirken an der Beurteilung mit.
+- **Zuständigkeit (§ 26):** Bezirksverwaltungsbehörde. Örtlich nach dem Hauptwohnsitz, sonst dauernder Aufenthalt; bei Hauptwohnsitz in einer Einrichtung der letzte Hauptwohnsitz außerhalb einer Einrichtung (Abs. 5).
+- **Bescheid oder Genehmigung (§ 26 Abs. 1, 2):**
+    - Hoheitsverwaltung → **Bescheid**: Pädagogische Förderung, Tagesstruktur–Wohnen für Kinder und Jugendliche, Arbeit–Tagesstruktur, Wohnen (§ 5 Abs. 1 lit. d–g), Zuschüsse nach § 15 Abs. 1 lit. a, b, Kostenbeitrag (§ 23).
+    - Privatwirtschaftsverwaltung → **schriftliche Entscheidung (Genehmigung)**: Mobile Unterstützungsleistungen, Leistungen der Kommunikation und Orientierung, Therapien, Personenbeförderung (§ 5 Abs. 1 lit. a, b, c, h), Zuschüsse nach § 15 Abs. 1 lit. e, f, Kostenbeitrag an die Dienstleisterin (§ 24).
+    - Zuordnung je Leistungscode → `references/leistungskatalog.md`.
+    - Hoheitsverwaltung: Ein Bescheid muss nur ergehen, wenn nicht (vollständig) gewährt wird oder die Antragstellerin ihn verlangt; sonst kann die Behörde davon absehen, der Bescheid kann dann binnen einem Jahr verlangt werden (§ 26 Abs. 6). Begründung, wenn dem Antrag nicht vollständig entsprochen wird (Abs. 7).
+- **Beginn (§ 33 Abs. 1):** ab Vorliegen der Voraussetzungen, frühestens ab dem 1. des Monats, in dem der Antrag bei einer Einbringungsstelle eingelangt ist.
+- **Befristung (§ 33 Abs. 2):** höchstens fünf Jahre; danach neuer Antrag (Verlängerung).
+- **Rechtsschutz (nur Hinweis):** gegen einen Bescheid Beschwerde an das Landesverwaltungsgericht Tirol (allgemeines Verfahrensrecht, nicht im TTHG geregelt); gegen eine Genehmigung bzw. Ablehnung bei Leistungen nach § 5 Abs. 1 lit. a, b, c, h und Zuschüssen nach § 15 Abs. 1 lit. f Antrag an die Schlichtungsstelle, deren Verfahren Voraussetzung für den Weg zu den ordentlichen Gerichten ist (§§ 36, 37). Umgangssprachlich oft „Einspruch“. Formular „Antrag auf Schlichtungs-Verfahren“ auf der Formularseite (siehe Praxis).
+
+### Praxis (Wissensstand LHT (sts), 10.12.2026)
+
+- **Einbringung:** per Post, per Mail oder online. Die Einbringung übernimmt öfters die Dienstleisterin (Antragstellerin bleibt die Nutzerin bzw. ihre gesetzliche Vertreterin). Antragsformulare (PDF und Online-Formular) auf der Formularseite des Fachbereichs Behindertenhilfe: https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/formulare/ – u. a. Antrag auf Gewährung einer Leistung (ohne Therapien), Therapieleistung, Leistung in einem sozialpädiatrischen Zentrum, Zuschüsse, Dolmetschleistungen, Sucht-Richtlinie, Kurzzeitpflege. Anmeldung für die Online-Einbringung über Digital Service Tirol (https://anmeldung.tirol.gv.at). Das Formular ist nicht gesetzlich vorgeschrieben; die Anforderungen des § 27 gelten jedenfalls.
+- **Stellungnahme der Dienstleisterin:** in der Praxis bei Leistungen der traditionellen Behindertenhilfe in der Regel beizulegen bzw. von der Bezirksverwaltungsbehörde eingefordert; gesetzlich nicht vorgeschrieben. Bezeichnungen je nach Anlass:
+    - Erstantrag: Begleitkonzept
+    - Verlängerung: Verlaufsbericht
+    - Mobile Begleitung (BMB): Unterstützungsbedarfserhebung
+    - Überbegriff im Skill: „Stellungnahme der Dienstleisterin“.
+- **Sozialpsychiatrie:** in der Regel ärztliche Stellungnahme bzw. Befürwortung der Leistung erforderlich. Ob zusätzlich ein Begleitkonzept der Dienstleisterin üblich ist, ist nicht bekannt.
+- **Bindung an eine Dienstleisterin:** Rechtlich ist ein Antrag ohne Nennung einer Dienstleisterin möglich. Faktisch werden solche Anträge kaum gestellt; die Behörde weist darauf hin, dass sie ohne Dienstleisterin keinen Sinn haben. Folge: Bedarf, den keine Dienstleisterin decken kann, wird über Anträge nicht sichtbar. Eine systematische Sammlung aktueller Bedarfe gibt es derzeit nicht.
+- **Zustellung:** Bescheid bzw. Genehmigung geht an die Nutzerin (bzw. die gesetzliche Vertreterin) und enthält auch die Angaben zum Kostenbeitrag. Die Dienstleisterin erhält ein eigenes Schreiben, in dem die Genehmigung vermerkt ist, ohne Angaben zum Kostenbeitrag (für sie nicht notwendig).
+- **Sprachgebrauch:** Umgangssprachlich wird meist nur von „Bescheid“ gesprochen, auch wenn es sich um eine Genehmigung handelt. In Texten richtig unterscheiden oder „Bescheid bzw. Genehmigung“ schreiben.
+- **Leistungsbeginn vor der Genehmigung:** bei manchen Leistungen und Dienstleisterinnen üblich, in der Regel nach mündlicher Absprache mit der Bezirksverwaltungsbehörde; schriftliche Bestätigungen sind sehr selten. Risiko (Ablehnung, späterer Beginn, geringeres Ausmaß) trägt in der Regel die Dienstleisterin. Rückwirkend frühestens ab dem 1. des Antragsmonats (§ 33 Abs. 1).
+- **Rolle der Dienstleisterin:** unterstützt in der Regel bei der Antragstellung und erinnert an auslaufende Bescheide bzw. Genehmigungen (rechtzeitige Verlängerung). Keine Rechtsberatung im Einzelfall. Aufnahme- und Beendigungsanzeigen → `references/finanzierung.md`.
+
+### Sonderfälle
+
+- **Erprobung (Schnupperscheck):** Die Nutzerin, ihre Erwachsenenvertreterin oder Angehörige fordern den Schnupperscheck in der Regel formlos bei der zuständigen Sozialarbeiterin der Bezirksverwaltungsbehörde an, oft verbunden mit einem Gespräch, v. a. wenn die Person der Behörde noch nicht bekannt ist. Der Scheck wird auch ohne Nennung einer Dienstleisterin und ohne genaues Datum ausgestellt und bei der Dienstleisterin vorgelegt. Bescheid bzw. Genehmigung werden rückwirkend nach der Leistungserbringung ausgestellt. Umfang und Kostenbeitrag → `references/finanzierung.md`; Begriff → `references/glossar.md` (Wissensstand LHT (sts), 10.12.2026).
+- **Kurzzeitunterbringung (Kurzzeitaufnahme):** Antrag nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (Voraussetzungen und Verfahren → `references/finanzierung.md`). Nach dem Antrag stellt die Bezirksverwaltungsbehörde zuerst ein Genehmigungsschreiben aus; die abschließende Entscheidung (umgangssprachlich „Bescheid“) ergeht rückwirkend (Wissensstand LHT (sts), 10.12.2026).
 
 
 ---
@@ -394,7 +440,7 @@ Ohne Leistungszuordnung in der Quelle: Autistenhilfe, Emmaus, Johanniter, lebens
 
 ## Finanzierung: Kostenbeiträge und Abrechnung (`references/finanzierung.md`)
 
-Stand: 08.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
+Stand: 10.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ### Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -477,6 +523,8 @@ EB zur Stammfassung 2018: Auslegungshilfe, der Wortlaut der geltenden Fassung ge
 - **Erprobung:** kein Kostenbeitrag. Genehmigungspraxis je Jahr: Tagesstruktur (BATH/BATI) 20 Tage, Wohnen exklusive Tagesstruktur (BWH/BWHI) bis 28 Tage (jeweils 4 Wochen); bei anderen Leistungen vermutlich ähnlich; für die Leistungen der Sozialpsychiatrie offen (Wissensstand LHT (sts), 20.11.2026)
 - Keine Platzhaltegebühr bei Erprobung oder Kurzzeitunterbringung (§ 3 Tarif- und Abrechnungs-Verordnung); Schnuppern in anderen Einrichtungen zählt bei TS, BV und TS in Wohnhäusern als Abwesenheit für die Platzhaltegebühr (§ 5 Abs. 1)
 ### Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+
+Antrag, Bescheid bzw. Genehmigung und Schreiben an die Dienstleisterin → `references/antragstellung.md`.
 Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20.03.2026 (Punkt 5; keine Rechtsnorm; Quelltext → `references/quellen.md`). Davon zu unterscheiden: die gesetzliche Anzeigepflicht nach § 34 TTHG trifft die zur Mitwirkung Verpflichteten (§ 31 Abs. 1), nicht die Dienstleisterin.
 - **Aufnahmeanzeige:** sinnvoll, wenn das tatsächliche Aufnahmedatum dazu führt, dass Bescheid bzw. Genehmigung mit einem späteren Beginndatum ausgestellt werden; dann muss auch die Verlängerung später beantragt werden.
 - **Beendigungsanzeige:** jedenfalls bei Beendigung innerhalb eines Genehmigungszeitraums; nicht nötig, wenn die Leistung mit Ende von Bescheid bzw. Genehmigung ausläuft.
@@ -552,7 +600,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 10.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -577,6 +625,9 @@ Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
 - Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
+- Bescheid ≠ Genehmigung: Bescheid in der Hoheitsverwaltung (§ 26 Abs. 1), Genehmigung (schriftliche Entscheidung) in der Privatwirtschaftsverwaltung (§ 26 Abs. 2); umgangssprachlich meist nur „Bescheid“, in Texten richtig unterscheiden oder „Bescheid bzw. Genehmigung“ (Wissensstand LHT (sts), 10.12.2026). Das TTHG selbst spricht von „gewähren“ bzw. „schriftlicher Entscheidung“ (§ 26 Abs. 2); „Genehmigung“ ist der eingeführte Praxisbegriff (Einzelgenehmigung, Genehmigungszeitraum). „Bewilligung“ ist verständlich, im Skill aber der Betriebsbewilligung (§ 41) vorbehalten, um Verwechslungen zu vermeiden → `references/antragstellung.md`
+- Antrag (§§ 27, 28): schriftlich, Leistung konkret bezeichnet, durch die Nutzerin bzw. ihre gesetzliche Vertreterin; Beginn frühestens ab dem 1. des Antragsmonats (§ 33 Abs. 1) → `references/antragstellung.md`
+- Stellungnahme der Dienstleisterin: Überbegriff für die dem Antrag in der Praxis beigelegte Unterlage der Dienstleisterin – Begleitkonzept (Erstantrag), Verlaufsbericht (Verlängerung), Unterstützungsbedarfserhebung (Mobile Begleitung); gesetzlich nicht vorgeschrieben, bei Leistungen der traditionellen Behindertenhilfe in der Regel eingefordert; in der Sozialpsychiatrie in der Regel ärztliche Stellungnahme (Wissensstand LHT (sts), 10.12.2026)
 - Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41; für jede Einrichtung mit ambulanten oder stationären Leistungen, Bescheid der Landesregierung; Verfahren → `references/betriebsbewilligung.md`)
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
@@ -592,8 +643,8 @@ Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - facheinschlägig, Matrix (facheinschlägige Ausbildungen): Ausbildungs-/Qualifikationsmatrix, legt je Leistung die leistungsbezogen facheinschlägige Qualifizierung (100 %, 75 %, 50 %) und die Leitungsbefugnis (LB) fest → qualifikationen.md
 - Sozialpsychiatrische Zusatzqualifikation (100 h)
 - Rahmenbegleitzeiten, Rahmenöffnungszeiten, Einzel-/Gruppensetting
-- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026)
-- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026). Keine Änderung des Hauptwohnsitzes (Wissensstand LHT (sts), 09.12.2026)
+- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026). Schnupperscheck: formlos bei der Sozialarbeiterin der Bezirksverwaltungsbehörde anzufordern, ohne Dienstleisterin und Datum ausgestellt, Bescheid bzw. Genehmigung rückwirkend → `references/antragstellung.md`
+- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026). Keine Änderung des Hauptwohnsitzes (Wissensstand LHT (sts), 09.12.2026). Ablauf: zuerst Genehmigungsschreiben, abschließende Entscheidung rückwirkend → `references/antragstellung.md`
 - Dislozierte Arbeitsplätze: dauerhafte Außenstandorte ambulanter Leistungen (z. B. in Unternehmen)
 - Zusatzleistung: nur gemeinsam mit Hauptleistung (Intensivbegleitung)
 - Co-Trainerschaft der Erziehungsberechtigten (ASS-Förderung)
@@ -1597,7 +1648,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 09.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 10.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ### Staatsvertrag
 - UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008) – kein Quelltext, Kenntnis vorausgesetzt – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
@@ -1646,6 +1697,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - ArGe ANiT, https://argeanit.ev.at/
 - AMB (Angehörige von Menschen mit Behinderungen), https://amb.ev.at/ (Vereinsregisterauszug 2022, Beiträge und Termine), abgerufen 09.12.2026
 - VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung); Meldepflicht fbM: Wissensstand LHT (sts), 08.12.2026
+- Land Tirol, Formulare des Fachbereichs Behindertenhilfe, https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/formulare/ (Antragsformulare), abgerufen 10.12.2026 → antragstellung.md
 - Volksanwaltschaft, Kommission 1 (OPCAT), https://volksanwaltschaft.gv.at/ (Folder „Nationaler Präventionsmechanismus“, Kommissionen)
 
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
@@ -1654,6 +1706,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 - Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
 - Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge); Angaben des BEP psychosoziale Versorgung zu PN bestätigt, TAFIE (kleines PN-Angebot, Projekt IST, https://www.tafie.at/angebote/training) und Chwatal (Einpersonenunternehmen, Menschen mit Autismus) → leistungskatalog.md, leistungsangebot.md, dienstleisterinnen.md, bep-psychosozial.md
+- Wissensstand LHT (sts), 10.12.2026: Antragstellung in der Praxis – Einbringung, Stellungnahme der Dienstleisterin (Begleitkonzept, Verlaufsbericht, Unterstützungsbedarfserhebung; Sozialpsychiatrie: ärztliche Stellungnahme), Bindung an eine Dienstleisterin, Zustellung und Schreiben an die Dienstleisterin, Sprachgebrauch Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung durch Dienstleisterin, Hinweis Rechtsschutz → antragstellung.md, glossar.md
 
 ### Nicht im Skill berücksichtigt
 Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bzw. Land Tirol) verweisen. Wo ein Quelltext verlinkt ist, kann er gelesen werden; seine Inhalte sind im Skill aber nicht ausgewertet.

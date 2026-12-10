@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 08.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
+Stand: 10.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -83,6 +83,8 @@ EB zur Stammfassung 2018: Auslegungshilfe, der Wortlaut der geltenden Fassung ge
 - **Erprobung:** kein Kostenbeitrag. Genehmigungspraxis je Jahr: Tagesstruktur (BATH/BATI) 20 Tage, Wohnen exklusive Tagesstruktur (BWH/BWHI) bis 28 Tage (jeweils 4 Wochen); bei anderen Leistungen vermutlich ähnlich; für die Leistungen der Sozialpsychiatrie offen (Wissensstand LHT (sts), 20.11.2026)
 - Keine Platzhaltegebühr bei Erprobung oder Kurzzeitunterbringung (§ 3 Tarif- und Abrechnungs-Verordnung); Schnuppern in anderen Einrichtungen zählt bei TS, BV und TS in Wohnhäusern als Abwesenheit für die Platzhaltegebühr (§ 5 Abs. 1)
 ## Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+
+Antrag, Bescheid bzw. Genehmigung und Schreiben an die Dienstleisterin → `references/antragstellung.md`.
 Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20.03.2026 (Punkt 5; keine Rechtsnorm; Quelltext → `references/quellen.md`). Davon zu unterscheiden: die gesetzliche Anzeigepflicht nach § 34 TTHG trifft die zur Mitwirkung Verpflichteten (§ 31 Abs. 1), nicht die Dienstleisterin.
 - **Aufnahmeanzeige:** sinnvoll, wenn das tatsächliche Aufnahmedatum dazu führt, dass Bescheid bzw. Genehmigung mit einem späteren Beginndatum ausgestellt werden; dann muss auch die Verlängerung später beantragt werden.
 - **Beendigungsanzeige:** jedenfalls bei Beendigung innerhalb eines Genehmigungszeitraums; nicht nötig, wenn die Leistung mit Ende von Bescheid bzw. Genehmigung ausläuft.

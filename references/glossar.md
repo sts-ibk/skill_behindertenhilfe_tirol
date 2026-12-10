@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 10.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -25,6 +25,9 @@ Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
 - Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
+- Bescheid ≠ Genehmigung: Bescheid in der Hoheitsverwaltung (§ 26 Abs. 1), Genehmigung (schriftliche Entscheidung) in der Privatwirtschaftsverwaltung (§ 26 Abs. 2); umgangssprachlich meist nur „Bescheid“, in Texten richtig unterscheiden oder „Bescheid bzw. Genehmigung“ (Wissensstand LHT (sts), 10.12.2026). Das TTHG selbst spricht von „gewähren“ bzw. „schriftlicher Entscheidung“ (§ 26 Abs. 2); „Genehmigung“ ist der eingeführte Praxisbegriff (Einzelgenehmigung, Genehmigungszeitraum). „Bewilligung“ ist verständlich, im Skill aber der Betriebsbewilligung (§ 41) vorbehalten, um Verwechslungen zu vermeiden → `references/antragstellung.md`
+- Antrag (§§ 27, 28): schriftlich, Leistung konkret bezeichnet, durch die Nutzerin bzw. ihre gesetzliche Vertreterin; Beginn frühestens ab dem 1. des Antragsmonats (§ 33 Abs. 1) → `references/antragstellung.md`
+- Stellungnahme der Dienstleisterin: Überbegriff für die dem Antrag in der Praxis beigelegte Unterlage der Dienstleisterin – Begleitkonzept (Erstantrag), Verlaufsbericht (Verlängerung), Unterstützungsbedarfserhebung (Mobile Begleitung); gesetzlich nicht vorgeschrieben, bei Leistungen der traditionellen Behindertenhilfe in der Regel eingefordert; in der Sozialpsychiatrie in der Regel ärztliche Stellungnahme (Wissensstand LHT (sts), 10.12.2026)
 - Rahmenvereinbarung (§ 42), Betriebsbewilligung (§ 41; für jede Einrichtung mit ambulanten oder stationären Leistungen, Bescheid der Landesregierung; Verfahren → `references/betriebsbewilligung.md`)
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
@@ -40,8 +43,8 @@ Stand: 09.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - facheinschlägig, Matrix (facheinschlägige Ausbildungen): Ausbildungs-/Qualifikationsmatrix, legt je Leistung die leistungsbezogen facheinschlägige Qualifizierung (100 %, 75 %, 50 %) und die Leitungsbefugnis (LB) fest → qualifikationen.md
 - Sozialpsychiatrische Zusatzqualifikation (100 h)
 - Rahmenbegleitzeiten, Rahmenöffnungszeiten, Einzel-/Gruppensetting
-- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026)
-- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026). Keine Änderung des Hauptwohnsitzes (Wissensstand LHT (sts), 09.12.2026)
+- Erprobung: in den Leistungsbeschreibungen „probeweise Inanspruchnahme der Leistung (Schnuppern)“; gebräuchlich „Schnuppern“ (z. B. „Schnupperscheck“), korrekter „Erprobung“. Zu unterscheiden: Erprobung der Leistung ≠ Erprobung eines konkreten Platzes; Letztere dient der Entscheidung über die Aufnahme, die Nutzerin und Dienstleisterin treffen (Wissensstand LHT (sts), 20.11.2026). Schnupperscheck: formlos bei der Sozialarbeiterin der Bezirksverwaltungsbehörde anzufordern, ohne Dienstleisterin und Datum ausgestellt, Bescheid bzw. Genehmigung rückwirkend → `references/antragstellung.md`
+- Kurzzeitunterbringung (auch Kurzzeitaufnahme): Förderung nach der Richtlinie Kurzzeitpflege und Kurzzeitbetreuung (→ finanzierung.md). Grenze zur Erprobung inhaltlich fließend; oft die erste Situation, in der ein junger Mensch mit Behinderungen längere Zeit außerhalb des Elternhauses wohnt (Wissensstand LHT (sts), 20.11.2026). Keine Änderung des Hauptwohnsitzes (Wissensstand LHT (sts), 09.12.2026). Ablauf: zuerst Genehmigungsschreiben, abschließende Entscheidung rückwirkend → `references/antragstellung.md`
 - Dislozierte Arbeitsplätze: dauerhafte Außenstandorte ambulanter Leistungen (z. B. in Unternehmen)
 - Zusatzleistung: nur gemeinsam mit Hauptleistung (Intensivbegleitung)
 - Co-Trainerschaft der Erziehungsberechtigten (ASS-Förderung)

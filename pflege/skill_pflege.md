@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 10.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -86,6 +86,7 @@ Stand: 09.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Wissensstand LHT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
 - ✔ Wissensstand LHT (sts), 08.12.2026: PABI/PATH = zwei Tarife derselben Leistung mit verschiedener Zielgruppe (PATH ab 15 Jahren mit Autismus), getrennte Einrichtungen; PABI = Psychiatrie, Arbeit, Beschäftigungsinitiativen; Zielgruppensatz Anlage 11 (erster Teil PABI, zweiter Teil PATH); Zuordnung der Dienstleisterinnen laut BEP psychosoziale Versorgung bestätigt (leistungskatalog.md Fn. 5, finanzierung.md Fn. 2, leistungsangebot.md, bep-psychosozial.md)
 - ✔ Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge (leistungskatalog.md Legende); MOHI bietet PN seit der Zeit nach 2023 an, genauer Beginn öffentlich nicht dokumentiert (leistungsangebot.md, bep-psychosozial.md); BEP-Angaben zu PN bestätigt: TAFIE (Projekt IST) und Chwatal (Einpersonenunternehmen, Autismus) in leistungsangebot.md und dienstleisterinnen.md ergänzt
+- ✔ Wissensstand LHT (sts), 10.12.2026: Antragstellung (Einbringung, Stellungnahme der Dienstleisterin, Bindung an Dienstleisterin, Zustellung, Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung oft durch Dienstleisterin, Hinweis Rechtsschutz) → neue Datei references/antragstellung.md, glossar.md, finanzierung.md (Querverweis), SKILL.md (Referenzliste; Zitat Antragstellerin auf § 27 Abs. 1 korrigiert), quellen.md (inkl. Formularseite Land Tirol)
 
 ## Aktualisierung der RIS-Quellen
 
