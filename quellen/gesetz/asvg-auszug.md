@@ -1,10 +1,10 @@
 > Quelltext zum Skill „Fachsprache Behindertenhilfe Tirol“ · aus dem RIS übernommen am 11.12.2026 · Fassung: siehe Dokumentkopf und [references/quellen.md](../../references/quellen.md) · Maßgeblich ist die Originalquelle; konsolidierte RIS-Texte sind informativ, verbindlich ist das Bundesgesetzblatt.
 
-**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 252**
+**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273**
 
-StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
+StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024); § 255 i. d. F. BGBl. I Nr. 162/2015 (in Kraft seit 01.01.2016); § 273 i. d. F. BGBl. I Nr. 122/2011 (in Kraft seit 01.01.2011) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
 
-Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3). Kontext: references/einkommen.md.
+Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3), Begriff der Invalidität und der Berufsunfähigkeit als Maßstab der Arbeitsfähigkeit nach § 8 Abs. 1 AlVG und der Ausnahme nach § 6a Abs. 2 Z 7 SH-GG (§§ 255, 273). Kontext: references/einkommen.md.
 
 ### § 8. Sonstige Teilversicherung. (Auszug)
 
@@ -105,3 +105,42 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 3. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z 1 oder des in Z 2 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 (3) Die Kindeseigenschaft nach Abs. 2 Z 3, die wegen Ausübung einer die Pflichtversicherung begründenden Erwerbstätigkeit weggefallen ist, lebt mit Beendigung dieser Erwerbstätigkeit wieder auf, wenn Erwerbsunfähigkeit infolge Krankheit oder Gebrechens weiterhin vorliegt.
+
+### § 255. Begriff der Invalidität.
+
+War der Versicherte überwiegend in erlernten (angelernten) Berufen tätig, gilt er als invalid, wenn seine Arbeitsfähigkeit infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
+
+(2) Ein angelernter Beruf im Sinne des Abs. 1 liegt vor, wenn die versicherte Person eine Tätigkeit ausübt, für die es erforderlich ist, durch praktische Arbeit qualifizierte Kenntnisse oder Fähigkeiten zu erwerben, die jenen in einem erlernten Beruf gleichzuhalten sind. Eine überwiegende Tätigkeit im Sinne des Abs. 1 liegt vor, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r ausgeübt wurde. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag weniger als 15 Jahre, so muss zumindest in der Hälfte der Kalendermonate, jedenfalls aber für zwölf Pflichtversicherungsmonate, eine Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r vorliegen. Liegen zwischen dem Ende der Ausbildung (Abs. 2a) und dem Stichtag mehr als 15 Jahre, so verlängert sich der im zweiten Satz genannte Rahmenzeitraum um Versicherungsmonate nach § 8 Abs. 1 Z 2 lit. a, d, e und g, um Monate des Bezuges von Übergangsgeld nach § 306 sowie um höchstens 60 Monate des Bezuges von Rehabilitationsgeld nach § 143a und von Umschulungsgeld nach § 39b AlVG.
+
+(2a) Als Ende der Ausbildung nach Abs. 2 gelten der Abschluss eines Lehrberufes, der Abschluss einer mittleren oder höheren Schulausbildung oder Hochschulausbildung sowie der Abschluss einer dem Schul- oder Lehrabschluss vergleichbaren Ausbildung, jedenfalls aber der Beginn einer Erwerbstätigkeit nach Abs. 1 oder als Angestellte/r.
+
+(3) War der Versicherte nicht überwiegend in erlernten (angelernten) Berufen im Sinne der Abs. 1 und 2 tätig, gilt er als invalid, wenn er infolge seines körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihm unter billiger Berücksichtigung der von ihm ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das ein körperlich und geistig gesunder Versicherter regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+
+(3a) War die versicherte Person nicht überwiegend in erlernten oder angelernten Berufen im Sinne der Abs. 1 und 2 tätig, so gilt sie auch dann als invalid, wenn sie
+
+- 1. das 50. Lebensjahr vollendet hat,
+- 2. mindestens zwölf Monate unmittelbar vor dem Stichtag (§ 223 Abs. 2) als arbeitslos im Sinne des § 12 AlVG gemeldet war,
+- 3. mindestens 360 Versicherungsmonate, davon mindestens 240 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, erworben hat und
+- 4. nur mehr Tätigkeiten mit geringstem Anforderungsprofil, die auf dem Arbeitsmarkt noch bewertet sind, ausüben kann und zu erwarten ist, dass ein Arbeitsplatz in einer der physischen und psychischen Beeinträchtigung entsprechenden Entfernung von ihrem Wohnort innerhalb eines Jahres nicht erlangt werden kann.
+
+(3b) Tätigkeiten nach Abs. 3a Z 4 sind leichte Tätigkeiten, die bei durchschnittlichem Zeitdruck und vorwiegend in sitzender Haltung ausgeübt werden. Tätigkeiten gelten auch dann als vorwiegend in sitzender Haltung ausgeübt, wenn sie durch zwischenzeitliche Haltungswechsel unterbrochen werden.
+
+(4) Als invalid gilt auch der (die) Versicherte, der (die) das 60. Lebensjahr vollendet hat, wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande ist, einer Tätigkeit, die er (sie) in den letzten 180 Kalendermonaten vor dem Stichtag mindestens 120 Kalendermonate hindurch ausgeübt hat, nachzugehen. Dabei sind zumutbare Änderungen dieser Tätigkeit zu berücksichtigen. Fallen in den Zeitraum der letzten 180 Kalendermonate vor dem Stichtag
+
+- 1. neutrale Monate nach § 234 Abs. 1 Z 2 lit. a oder Monate des Bezuges von Übergangsgeld nach § 306, so verlängert sich der genannte Zeitraum um diese Monate;
+- 1a. Monate des Bezuges von Rehabilitationsgeld nach § 143a oder von Umschulungsgeld nach § 39b AlVG, so verlängert sich der genannte Zeitraum um höchstens 60 dieser Monate;
+- 2. Monate des Bezuges von Krankengeld nach § 138, so sind diese im Höchstausmaß von 24 Monaten auf die im ersten Satz genannten 120 Kalendermonate anzurechnen.
+
+(5) Abweichend von Abs. 1 und 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
+
+(6) Wurden dem Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 300 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er auch als invalid, wenn seine Arbeitsfähigkeit in den Berufen, zu denen ihn die Rehabilitation befähigt hat, infolge seines körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen eines körperlich und geistig gesunden Versicherten von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten in jedem dieser Berufe herabgesunken ist.
+
+(7) Als invalid im Sinne der Abs. 1 bis 4 gilt der (die) Versicherte auch dann, wenn er (sie) bereits vor der erstmaligen Aufnahme einer die Pflichtversicherung begründenden Beschäftigung infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außer Stande war, einem regelmäßigen Erwerb nachzugehen, dennoch aber mindestens 120 Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit nach diesem oder einem anderen Bundesgesetz erworben hat.
+
+### § 273. Begriff der Berufsunfähigkeit.
+
+(1) Als berufsunfähig gilt die versicherte Person, deren Arbeitsfähigkeit infolge ihres körperlichen oder geistigen Zustandes auf weniger als die Hälfte derjenigen einer körperlich und geistig gesunden versicherten Person von ähnlicher Ausbildung und gleichwertigen Kenntnissen und Fähigkeiten herabgesunken ist, wenn innerhalb der letzten 15 Jahre vor dem Stichtag (§ 223 Abs. 2) in zumindest 90 Pflichtversicherungsmonaten eine Erwerbstätigkeit als Angestellte/r oder nach § 255 Abs. 1 ausgeübt wurde. § 255 Abs. 2 dritter und vierter Satz sowie Abs. 2a sind anzuwenden.
+
+(2) Liegen die Voraussetzungen nach Abs. 1 nicht vor, so gilt die versicherte Person auch dann als berufsunfähig, wenn sie infolge ihres körperlichen oder geistigen Zustandes nicht mehr imstande ist, durch eine Tätigkeit, die auf dem Arbeitsmarkt noch bewertet wird und die ihr unter billiger Berücksichtigung der von ihr ausgeübten Tätigkeiten zugemutet werden kann, wenigstens die Hälfte des Entgeltes zu erwerben, das eine körperlich und geistig gesunde versicherte Person regelmäßig durch eine solche Tätigkeit zu erzielen pflegt.
+
+(3) § 255 Abs. 3a und 3b sowie Abs. 4 bis 7 gilt entsprechend.
