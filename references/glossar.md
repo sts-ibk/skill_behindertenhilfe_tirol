@@ -61,6 +61,14 @@ Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Kostenbeitrag aus Einkommen / aus Unterhalt / aus Pflegegeld
 - Kindesunterhalt (Prozentwertmethode), Ehegattinnenunterhalt, Regelbedarf, Existenzminimum
 
+## Begriffe zu Einkommen und sozialer Absicherung (→ `references/einkommen.md`)
+
+- Selbsterhaltungsfähigkeit (§ 231 Abs. 3 ABGB) – „voraussichtlich dauernd außerstande, sich selbst den Unterhalt zu verschaffen“ (§ 2 Abs. 1 lit. c FLAG; in der Beratung „dauernde Selbsterhaltungsunfähigkeit“; Eintritt vor dem 21. bzw. 25. Lebensjahr; Feststellung durch das Sozialministeriumservice) ≠ „infolge Krankheit oder Gebrechen erwerbsunfähig“ (§§ 123, 252 ASVG; seit dem 18. Lebensjahr bzw. Ende der Ausbildung; Krankenversicherung bzw. Pensionsversicherung) ≠ Arbeitsfähigkeit (AlVG; AMS)
+- „Kindstatus“: Bild aus der Praxis, kein Rechtsbegriff – nicht selbsterhaltungsfähige Menschen mit Behinderungen behalten lebenslang Unterhaltsanspruch gegen die Eltern, Familienbeihilfe, Mitversicherung und ggf. Waisenpension
+- Erhöhte Familienbeihilfe: Familienbeihilfe samt Erhöhungsbetrag für erheblich behinderte Kinder (§ 8 Abs. 4, 5 FLAG); gilt bei vielen Anträgen als Nachweis einer Behinderung; kein Einkommen
+- Mitversicherung (Angehörigeneigenschaft, § 123 ASVG), Waisenpension (§ 252 ASVG)
+- Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz; Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
+
 ## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
 
 - Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)

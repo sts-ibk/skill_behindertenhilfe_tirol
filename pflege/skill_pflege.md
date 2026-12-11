@@ -39,6 +39,12 @@ Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 - ✔ GuKG, Auszug §§ 3a, 3c, 5, 14, 15, 83, 83a (Quelltext: gesetz/gukg-auszug.md, aus dem RIS am 11.12.2026; pflege.md, glossar.md, qualifikationen.md, quellen.md). Anlass: Positionspapier Fachpflege
 - ✔ ÄrzteG 1998, Auszug §§ 3, 49 Abs. 3, 50a, 50b (Quelltext: gesetz/aerzteg-auszug.md, aus dem RIS am 11.12.2026; pflege.md, quellen.md)
+- ✔ FLAG, Auszug §§ 2, 6, 8, 10, 12a, 14 (Quelltext: gesetz/flag-auszug.md, aus dem RIS am 11.12.2026; einkommen.md, glossar.md, quellen.md). Anlass: Thema Einkommen
+- ✔ ASVG, Auszug § 8 Abs. 1 Z 3 lit. m, §§ 123, 252 (Quelltext: gesetz/asvg-auszug.md, aus dem RIS am 11.12.2026; § 8 nur als Auszug mit […]; einkommen.md, glossar.md, quellen.md)
+- ✔ ABGB, Auszug § 231 (Quelltext: gesetz/abgb-auszug.md, aus dem RIS am 11.12.2026; einkommen.md). Unterhaltsdetails bewusst nicht aufgenommen (Entscheidung Stefan, 11.12.2026)
+- ✔ TMSG, Auszug §§ 2, 5a–5e, 15, 17, 18, 23 (Quelltext: gesetz/tmsg-auszug.md, aus dem RIS am 11.12.2026; einkommen.md, glossar.md, quellen.md, SKILL.md)
+- ✖ Reform Sozialhilfe-Grundsatzgesetz 2026 (RV 734 d. B. XXVIII. GP, NR-Beschluss Dezember 2026): nur Eckpunkte laut Berichterstattung in einkommen.md; nach Kundmachung Text im BGBl. prüfen und einarbeiten; nach Umsetzung im TMSG Auszug und einkommen.md aktualisieren
+- ✖ AlVG / Arbeitsfähigkeit / „Arbeitsfähig bis 25“: offen, später behandeln (Stefan, 11.12.2026)
 - ✖ Tiroler Sozialbetreuungsberufegesetz (TSBBG) und Art.-15a-Vereinbarung Sozialbetreuungsberufe: bewusst nur Verweis in quellen.md (Entscheidung Stefan, 11.12.2026)
 
 ### Verordnungen
@@ -47,6 +53,8 @@ Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ◐ TTHG-Leistungs-Verordnung: Stammtext ✔ (Quelltext: verordnungen/leistungs-vo.md; lb-eckdaten.md, quellen.md) · Anlagen 1–5, 7–21 ✔ (lb-eckdaten.md, lb-mustertext.md) · Anlage 6 ✖ (Quelltext vorhanden: verordnungen/leistungs-vo-anlage-06-eltern-kind-gruppe.md)
 - ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (kein Quelltext; Original beim Land, Link in quellen.md seit 09.12.2026)
 - ✖ Arbeitsplatzzuschuss-Verordnung, Aufwertungszahl-Verordnung 2026, Schlichtungsstelle-Verordnung (nicht vorhanden)
+- ✔ Verordnung nach § 15 Abs. 2 TMSG (nicht anrechenbare Leistungen), LGBl. Nr. 21/2025 i. d. F. LGBl. Nr. 44/2026, §§ 1–6 (Quelltext: verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md, aus dem RIS am 11.12.2026; einkommen.md)
+- ✖ Erläuterungen zur TMSG-Novelle LGBl. Nr. 38/2026 (nicht gefunden; Frage: Zuschlag § 5d beim stationären Satz § 5b Abs. 2)
 - ✖ Heimaufenthaltsgesetz (HeimAufG, Bundesrecht; fbM, Meldepflicht) – nicht vorhanden, in quellen.md als fehlend vermerkt (08.12.2026)
 
 ### Richtlinien
@@ -97,6 +105,7 @@ Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Wissensstand LHT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
 - ✔ Wissensstand LHT (sts), 08.12.2026: PABI/PATH = zwei Tarife derselben Leistung mit verschiedener Zielgruppe (PATH ab 15 Jahren mit Autismus), getrennte Einrichtungen; PABI = Psychiatrie, Arbeit, Beschäftigungsinitiativen; Zielgruppensatz Anlage 11 (erster Teil PABI, zweiter Teil PATH); Zuordnung der Dienstleisterinnen laut BEP psychosoziale Versorgung bestätigt (leistungskatalog.md Fn. 5, finanzierung.md Fn. 2, leistungsangebot.md, bep-psychosozial.md)
 - ✔ Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge (leistungskatalog.md Legende); MOHI bietet PN seit der Zeit nach 2023 an, genauer Beginn öffentlich nicht dokumentiert (leistungsangebot.md, bep-psychosozial.md); BEP-Angaben zu PN bestätigt: TAFIE (Projekt IST) und Chwatal (Einpersonenunternehmen, Autismus) in leistungsangebot.md und dienstleisterinnen.md ergänzt
+- ✔ Wissensstand LHT (sts), 11.12.2026: Einkommen – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Pflichtpunkt, auch in SKILL.md), ÖGK informiert vor 18, Waisenpension bei Mitversicherung, Behörde legt Unterhaltshöhe fest, stationärer Satz ohne Zuschlag, Gründe für Nichtinanspruchnahme, SH-GG-Reform (einkommen.md, finanzierung.md)
 - ✔ Wissensstand LHT (sts), 10.12.2026: Antragstellung (Einbringung, Stellungnahme der Dienstleisterin, Bindung an Dienstleisterin, Zustellung, Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung oft durch Dienstleisterin, Hinweis Rechtsschutz) → neue Datei references/antragstellung.md, glossar.md, finanzierung.md (Querverweis), SKILL.md (Referenzliste; Zitat Antragstellerin auf § 27 Abs. 1 korrigiert), quellen.md (inkl. Formularseite Land Tirol)
 
 ## Aktualisierung der RIS-Quellen
@@ -132,9 +141,16 @@ Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-
 | Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 23.11.2026 |
 | TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 23.11.2026 |
 | GuKG (Bundesrecht; nur §§ 3a, 3c, 5, 14, 15, 83, 83a je Paragraph prüfen) | 10011026 | §§ 3a, 5, 15, 83, 83a: BGBl. I Nr. 109/2024; § 3c: BGBl. I Nr. 59/2018; § 14: BGBl. I Nr. 75/2016 | gesetz/gukg-auszug.md | 11.12.2026 |
+| FLAG (Bundesrecht; nur §§ 2, 6, 8, 10, 12a, 14 je Paragraph prüfen; Beträge in § 8 jährlich) | 10008220 | § 2: BGBl. I Nr. 84/2026; §§ 6, 8: BGBl. I Nr. 25/2025; § 10: BGBl. I Nr. 50/2015; § 12a: BGBl. I Nr. 152/2002; § 14: BGBl. I Nr. 135/2022 | gesetz/flag-auszug.md | 11.12.2026 |
+| ASVG (Bundesrecht; nur § 8 Abs. 1 Z 3 lit. m, §§ 123, 252 je Paragraph prüfen) | 10008147 | § 8: BGBl. I Nr. 14/2026; § 123: BGBl. I Nr. 105/2025; § 252: BGBl. I Nr. 106/2024 | gesetz/asvg-auszug.md | 11.12.2026 |
+| ABGB (Bundesrecht; nur § 231) | 10001622 | BGBl. I Nr. 15/2013 | gesetz/abgb-auszug.md | 11.12.2026 |
+| TMSG (nur §§ 2, 5a–5e, 15, 17, 18, 23 je Paragraph prüfen; SH-GG-Umsetzung beachten) | 20000455 | überwiegend LGBl. Nr. 38/2026; § 17: LGBl. Nr. 16/2025; § 23: LGBl. Nr. 205/2021 | gesetz/tmsg-auszug.md | 11.12.2026 |
+| Verordnung nach § 15 Abs. 2 TMSG | 20001009 | § 1: LGBl. Nr. 44/2026; §§ 2–6: Stammfassung LGBl. Nr. 21/2025 | verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md | 11.12.2026 |
 | ÄrzteG 1998 (Bundesrecht; nur §§ 3, 49 [Abs. 3], 50a, 50b je Paragraph prüfen) | 10011138 | § 3: BGBl. I Nr. 21/2024; § 49: BGBl. I Nr. 65/2026; § 50a: BGBl. I Nr. 75/2016; § 50b: BGBl. I Nr. 108/2023 | gesetz/aerzteg-auszug.md | 11.12.2026 |
 
 Weitere Verordnungen erst aufnehmen, wenn sie im Skill berücksichtigt sind.
+
+Umwandlung der RIS-Paragraphen: `pflege/ris2md.py datei.html` (RIS-OGD-HTML eines Paragraphen → Markdown ohne Vorleseteile, mit Listenebenen; gibt JSON mit meta, md und raw für die Vollständigkeitsprüfung aus).
 
 ### Anlagen zur TTHG-Leistungs-Verordnung (Abgleich)
 
@@ -178,6 +194,7 @@ Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quellt
 ## Offene Aufgaben
 - BEP Behindertenhilfe 2027–2031: Original-Link nachtragen, sobald das Land ihn veröffentlicht
 - Fassungen beim Land prüfen (09.12.2026 aufgefallen): Dateien mit 2025er-Präfix „db…“ (Kostenbeitrags-RL db080725, Kurzzeit-RL db270825, Sozialpädiatrie db270525, Persönliches Budget db280525, Therapien db220525, Schulassistenz db080725) – nur neu hochgeladen oder neuere Fassung als im Skill angegeben? Sucht-Richtlinie liegt in zwei Dateien vor (Seite Behindertenhilfe: db170725_Sucht-Richtlinie.pdf; Seite Psychosoziale Versorgung: Suchtrichtlinie07072020.pdf) – Unterschied prüfen
+- Einkommen: Arbeitsfähigkeit (AlVG, „Arbeitsfähig bis 25“), Waisenpension (eigene Krankenversicherung, Ausgleichszulage), Erläuterungen TMSG-Novelle LGBl. Nr. 38/2026, SH-GG-Novelle nach Kundmachung (Text, Inkrafttreten, Umsetzungsfrist für das TMSG)
 - Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Förder, Sucht)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)

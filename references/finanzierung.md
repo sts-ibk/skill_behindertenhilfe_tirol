@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 10.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen).
+Stand: 11.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -33,6 +33,8 @@ Nicht kostenbeitragspflichtig nach § 23 u. a.: Tagesstruktur – Sozialpsychiat
 - **Tagesbetreuung/BV/TS + Internat oder Wohnen (b, f, g, h):** nur Kostenbeitrag für Wohn- bzw. Internatsleistung
 - **Einkommen über Existenzminimum** als Bemessungsgrundlage auch bei g, i, j
 - Taschen- oder Ausbildungsgelder in TS/BV ohne Sozialversicherung zählen nicht als Einkommen
+- Familienbeihilfe und Pflegegeld zählen nicht als Einkommen (§ 3 lit. i TTHG; EB zu § 3); eine Waisenpension schon (→ `references/einkommen.md`)
+- **Vorschreibung mit Bescheid** der Bezirksverwaltungsbehörde (§ 26 Abs. 1 TTHG), auch gegenüber Unterhaltspflichtigen; in der Praxis legt die Behörde dabei auch die Höhe der Unterhaltspflicht fest (Wissensstand LHT (sts), 11.12.2026). Rechtsschutz → `references/antragstellung.md`
 
 ## Kostenbeitrag an die Dienstleisterin (§ 24 TTHG)
 

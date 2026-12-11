@@ -1,6 +1,6 @@
 # Antragstellung: Leistungen und Zuschüsse nach dem TTHG
 
-Stand: 10.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachbereichs Behindertenhilfe (Website des Landes Tirol, abgerufen 10.12.2026) · Wissensstand LHT (sts), 10.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Betriebsbewilligung (Antrag der Dienstleisterin) → `references/betriebsbewilligung.md`.
+Stand: 11.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachbereichs Behindertenhilfe (Website des Landes Tirol, abgerufen 10.12.2026) · Wissensstand LHT (sts), 10.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Betriebsbewilligung (Antrag der Dienstleisterin) → `references/betriebsbewilligung.md`.
 
 ## Rechtlicher Rahmen (TTHG)
 
@@ -18,7 +18,7 @@ Stand: 10.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachber
     - Hoheitsverwaltung: Ein Bescheid muss nur ergehen, wenn nicht (vollständig) gewährt wird oder die Antragstellerin ihn verlangt; sonst kann die Behörde davon absehen, der Bescheid kann dann binnen einem Jahr verlangt werden (§ 26 Abs. 6). Begründung, wenn dem Antrag nicht vollständig entsprochen wird (Abs. 7).
 - **Beginn (§ 33 Abs. 1):** ab Vorliegen der Voraussetzungen, frühestens ab dem 1. des Monats, in dem der Antrag bei einer Einbringungsstelle eingelangt ist.
 - **Befristung (§ 33 Abs. 2):** höchstens fünf Jahre; danach neuer Antrag (Verlängerung).
-- **Rechtsschutz (nur Hinweis):** gegen einen Bescheid Beschwerde an das Landesverwaltungsgericht Tirol (allgemeines Verfahrensrecht, nicht im TTHG geregelt); gegen eine Genehmigung bzw. Ablehnung bei Leistungen nach § 5 Abs. 1 lit. a, b, c, h und Zuschüssen nach § 15 Abs. 1 lit. f Antrag an die Schlichtungsstelle, deren Verfahren Voraussetzung für den Weg zu den ordentlichen Gerichten ist (§§ 36, 37). Umgangssprachlich oft „Einspruch“. Formular „Antrag auf Schlichtungs-Verfahren“ auf der Formularseite (siehe Praxis).
+- **Rechtsschutz (nur Hinweis):** gegen einen Bescheid Beschwerde an das Landesverwaltungsgericht Tirol (allgemeines Verfahrensrecht, nicht im TTHG geregelt) – das gilt auch für den Bescheid über den Kostenbeitrag nach § 23 (§ 26 Abs. 1), z. B. wenn Unterhaltspflichtige mit der von der Behörde festgelegten Höhe nicht einverstanden sind (Rechtsweg zum Verwaltungsgericht, nicht zum Bezirksgericht als Unterhaltsgericht); gegen eine Genehmigung bzw. Ablehnung bei Leistungen nach § 5 Abs. 1 lit. a, b, c, h und Zuschüssen nach § 15 Abs. 1 lit. f Antrag an die Schlichtungsstelle, deren Verfahren Voraussetzung für den Weg zu den ordentlichen Gerichten ist (§§ 36, 37). Umgangssprachlich oft „Einspruch“. Formular „Antrag auf Schlichtungs-Verfahren“ auf der Formularseite (siehe Praxis).
 
 ## Praxis (Wissensstand LHT (sts), 10.12.2026)
 
