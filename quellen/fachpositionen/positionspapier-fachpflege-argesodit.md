@@ -1,8 +1,8 @@
 > Quelltext zum Skill „Fachsprache Behindertenhilfe Tirol“ · aus Word umgewandelt am 11.12.2026 · Maßgeblich ist das Original.
-> **Original:** argeSODiT, „Versorgung und Fachpflege in der Behindertenhilfe Tirol – Position der argeSODiT für die Umsetzung der Fachpflege für Anbieter von Teilhabe-Leistungen“, Version 3.0, Stand 07.12.2023 (Word-Datei „Positionspapier_Umsetzung_der_Fachpflege_-_Leitlinie_V_3.0_20231212.docx“). Öffentliches Positionspapier der argeSODiT; im Web nicht abgelegt (Stand 11.12.2026). PDF-Fassung im Repo: siehe references/quellen.md.
+> **Original:** argeSODiT, „Versorgung und Fachpflege in der Behindertenhilfe Tirol – Position der argeSODiT für die Umsetzung der Fachpflege für Anbieter von Teilhabe-Leistungen“, Version 3.0, Stand 07.12.2023 (Fußzeile der PDF-Fassung: „Version 3 12.12.2023“). Öffentliches Positionspapier der argeSODiT; im Web nicht abgelegt (Stand 11.12.2026). **Original (PDF):** https://github.com/sts-ibk/skill_behindertenhilfe_tirol/blob/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.pdf (26 Seiten; maßgeblich bei Abweichungen). Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT): Word-Datei und PDF am 11.12.2026.
 > **Status:** Fachposition der argeSODiT, keine Rechtsnorm. Version 2.0 wurde mit dem Land Tirol besprochen (27.09.2021); Version 3.0 wurde dem Land zur Kenntnis gebracht, eine formelle Rückmeldung des Landes liegt nicht vor.
 > **Rechtslage geändert:** Das Papier gibt die Rechtslage vom Dezember 2023 wieder. §§ 3a, 83 und 83a GuKG wurden durch BGBl. I Nr. 109/2024 (in Kraft 20.07.2024) geändert (z. B. § 3a Abs. 3 GuKG: „in einer kleinen Gruppe“ statt der im Papier genannten Höchstzahl von zwölf). Paragraphenangaben und Tätigkeitslisten daher am geltenden Gesetz prüfen (→ references/quellen.md, Abschnitt „Bekannte Fehler und Ungenauigkeiten“).
-> **Bearbeitung:** Bilder und Inhaltsverzeichnis entfernt; sonst Wortlaut und Schreibweise des Originals (inkl. Namen). Tabellen der Tätigkeitslisten als HTML-Tabellen.
+> **Bearbeitung:** Aus der Word-Datei umgewandelt; Bilder und Inhaltsverzeichnis entfernt; Kapitelnummern „4. Notfall“, „5. Tätigkeitslisten“ und „5.1.“ aus der PDF-Fassung ergänzt (in Word automatisch nummeriert); sonst Wortlaut und Schreibweise des Originals (inkl. Namen). Tabellen der Tätigkeitslisten als HTML-Tabellen.
 
 Versorgung und Fachpflege
 
@@ -379,7 +379,7 @@ Des Weiteren ist die Verabreichung von Bedarfsmedikation durch Pflegelaien bzw. 
 
 Die Notfallmedikation wird im nächsten Kapitel ausgeführt.
 
-# Notfall
+# 4. Notfall
 
 Zum Umgang mit Notfällen hat das Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz 2020 klar Stellung bezogen. Dort heißt es wörtlich:
 
@@ -405,7 +405,7 @@ Notfallmedikation ist die Medikamentengabe <u>ohne ärztliche Verschreibung</u> 
 
 Die Verabreichung von Notfallmedikation ist im Rahmen der Behindertenhilfe unwahrscheinlich, da in der Regel keine Notfallmedikamente verfügbar sind. Prinzipiell gelten jedoch auch hier die soeben ausgeführten Regelungen zu den Notfällen.
 
-# Tätigkeitslisten
+# 5. Tätigkeitslisten
 
 Sowohl in der Ausbildung als auch in der Praxis des Vollzugs sind Tätigkeitslisten, welche pflegerischen bzw. ärztlichen Tätigkeiten in welchen Kompetenzbereich fallen, weit verbreitet. Die Listen geben den Mitarbeiter\*innen des gehobenen Dienstes Orientierung, was sie in der Regel an wen delegieren können. In Organisationen sind sie geeignet einen ‚roten Faden‘ in die Delegation zu bringen.
 
@@ -415,7 +415,7 @@ Die Listen ersetzen daher keinesfalls eine dokumentierte Beurteilung im Einzelfa
 
 Wenn der Arzt\*die Ärztin bei der Durchführung einer Tätigkeit, die ursprünglich eine pflegerische ist, eine ärztliche Maßnahme sieht (z.B. engmaschige Durchführung oder Kontrolle erforderlich), dann ist diese Tätigkeit jedenfalls als ärztliche Verordnung und Tätigkeit zu werten, die dann dem entsprechenden Delegationspfad unterliegt.
 
-## Tätigkeiten laut Ausbildungsmodul UBV
+## 5.1. Tätigkeiten laut Ausbildungsmodul UBV
 
 Eine weit verbreitete Tätigkeitsliste hat der ÖGKV in Form des Pocketguide „Wer darf was“ veröffentlicht. Diese Liste ist hilfreich, umfasst allerdings nur Pflege- und Pflegefachassistent\*innen sowie Mitarbeiter\*innen des gehobenen Dienstes. Die nachfolgende Liste gibt auch einen Überblick über die Kompetenzen von Mitarbeiter\*innen mit UBV und Pflegelaien nach Delegation und unter Aufsicht von Mitarbeiter\*innen des gehobenen Diensts.
 
