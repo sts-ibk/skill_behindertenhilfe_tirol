@@ -1,10 +1,10 @@
 > Quelltext zum Skill „Fachsprache Behindertenhilfe Tirol“ · aus dem RIS übernommen am 11.12.2026 · Fassung: siehe Dokumentkopf und [references/quellen.md](../../references/quellen.md) · Maßgeblich ist die Originalquelle; konsolidierte RIS-Texte sind informativ, verbindlich ist das Landesgesetzblatt für Tirol.
 
-**Tiroler Mindestsicherungsgesetz (TMSG) – Auszug: §§ 2, 5a, 5b, 5c, 5d, 5e, 15, 17, 18, 23**
+**Tiroler Mindestsicherungsgesetz (TMSG) – Auszug: §§ 2, 5a, 5b, 5c, 5d, 5e, 15, 16, 17, 18, 23**
 
-StF: LGBl. Nr. 99/2010 · Fassung: § 2 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5a i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5b i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5c i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5d i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5e i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 15 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 17 i. d. F. LGBl.Nr. 16/2025 (in Kraft seit 01.04.2025); § 18 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 23 i. d. F. LGBl.Nr. 205/2021 (in Kraft seit 01.01.2022) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000455
+StF: LGBl. Nr. 99/2010 · Fassung: § 2 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5a i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5b i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5c i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5d i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 5e i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 15 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 16 i. d. F. LGBl.Nr. 52/2017 (in Kraft seit 01.07.2017); § 17 i. d. F. LGBl.Nr. 16/2025 (in Kraft seit 01.04.2025); § 18 i. d. F. LGBl.Nr. 38/2026 (in Kraft seit 01.07.2026); § 23 i. d. F. LGBl.Nr. 205/2021 (in Kraft seit 01.01.2022) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000455
 
-Bezug zur Behindertenhilfe: Begriff Person mit Behinderungen und keine Haushaltsgemeinschaft in Wohngemeinschaften von Einrichtungen der Teilhabe (§ 2 Abs. 4, 8), Bemessungsgrundlage und Grundleistungen samt Satz bei Aufenthalt in einer stationären Einrichtung der Teilhabe (§§ 5a–5c), Zuschlag für Menschen mit Behinderungen (§ 5d), Deckelung (§ 5e), Einsatz der eigenen Mittel und Freibetrag mit Behindertenpass (§ 15), Verfolgung von Ansprüchen gegen Dritte, auch Unterhalt (§ 17), Anrechnung des Einkommens unterhaltspflichtiger Angehöriger im gemeinsamen Haushalt (§ 18), Kostenersatz durch Dritte, Ausnahme der Eltern volljähriger Bezieherinnen (§ 23). Kontext: references/einkommen.md.
+Bezug zur Behindertenhilfe: Begriff Person mit Behinderungen und keine Haushaltsgemeinschaft in Wohngemeinschaften von Einrichtungen der Teilhabe (§ 2 Abs. 4, 8), Bemessungsgrundlage und Grundleistungen samt Satz bei Aufenthalt in einer stationären Einrichtung der Teilhabe (§§ 5a–5c), Zuschlag für Menschen mit Behinderungen (§ 5d), Deckelung (§ 5e), Einsatz der eigenen Mittel und Freibetrag mit Behindertenpass (§ 15), Einsatz der Arbeitskraft mit Arbeitsfähigkeit nach den Kriterien der Notstandshilfe und Ausnahmen (§ 16), Verfolgung von Ansprüchen gegen Dritte, auch Unterhalt (§ 17), Anrechnung des Einkommens unterhaltspflichtiger Angehöriger im gemeinsamen Haushalt (§ 18), Kostenersatz durch Dritte, Ausnahme der Eltern volljähriger Bezieherinnen (§ 23). Kontext: references/einkommen.md.
 
 ### § 2 Begriffsbestimmungen
 
@@ -138,6 +138,23 @@ Die Summe der Bemessungsgrundlagen, die nach § 5a Abs. 1 volljährigen Hilfesuc
 (7) Von der Verpflichtung zur Verwertung von unbeweglichem Vermögen ist vorerst abzusehen, wenn dieses der Deckung des unmittelbaren Wohnbedarfes des Mindestsicherungsbeziehers und der mit ihm in einer Haushaltsgemeinschaft lebenden Personen dient. Wird im Fall der Unzulässigkeit der Verwertung von unbeweglichem Vermögen länger als sechs unmittelbar aufeinander folgende Monate Mindestsicherung bezogen, so hat sich der Mindestsicherungsbezieher zum Ersatz der für ihn aufgewendeten Kosten nach Beseitigung der Notlage zu verpflichten und dafür eine Sicherstellung anzubieten.
 
 (8) Bei der Berechnung der Sechsmonatsfrist nach den Abs. 6 und 7 sind auch frühere ununterbrochene Bezugszeiten von jeweils mindestens zwei Monaten zu berücksichtigen, wenn sie nicht länger als zwei Jahre vor dem neuerlichen Bezugsbeginn liegen.
+
+### § 16 Einsatz der Arbeitskraft
+
+(1) Vor der Gewährung von Mindestsicherung ist der arbeitsfähige Hilfesuchende verpflichtet, die Bereitschaft zum Einsatz seiner Arbeitskraft zu zeigen oder sich um eine ihm zumutbare Erwerbstätigkeit zu bemühen.
+
+(2) Dabei ist hinsichtlich der Arbeitsfähigkeit und der Zumutbarkeit einer Beschäftigung von denselben Kriterien wie bei der Notstandshilfe oder, sofern ein solches bezogen wird, wie beim Arbeitslosengeld auszugehen.
+
+(3) Der Einsatz der Arbeitskraft darf aus Rücksicht auf die persönliche und familiäre Situation des Hilfesuchenden insbesondere nicht verlangt werden, wenn er
+
+- a) das Regelpensionsalter nach dem ASVG erreicht hat,
+- b) Betreuungspflichten gegenüber Kindern hat, die das dritte Lebensjahr noch nicht vollendet haben, und keiner Beschäftigung nachgehen kann, weil keine geeigneten Betreuungsmöglichkeiten bestehen, wobei diese Betreuungspflichten nur jeweils ein Elternteil haben kann,
+- c) Angehörige im Sinn des § 123 ASVG, die ein Pflegegeld mindestens der Stufe drei beziehen, überwiegend betreut,
+- d) Sterbebegleitung im Sinn des § 14a AVRAG oder Begleitung von schwersterkrankten Kindern im Sinn des § 14b AVRAG leistet,
+- e) in einer bereits vor Vollendung seines 18. Lebensjahres begonnenen und zielstrebig verfolgten Erwerbs- oder Schulausbildung steht,
+- f) in einer nach Vollendung des 18. Lebensjahres begonnenen und zielstrebig verfolgten Ausbildung steht, die den Pflichtschulabschluss oder darauf aufbauend den erstmaligen Abschluss einer Lehre zum Ziel hat,
+- g) an einer ihm vom Arbeitsmarktservice oder von einer Behörde vorgeschriebenen Fortbildungs- Ausbildungs- oder Qualifizierungsmaßnahme teilnimmt oder
+- h) an einer ihm vom Arbeitsmarktservice oder von einer Behörde vorgeschriebenen Integrationsmaßnahme, wie einem Deutsch-, Orientierungs- oder Wertekurs, teilnimmt.
 
 ### § 17 Verfolgung von Ansprüchen gegenüber Dritten
 

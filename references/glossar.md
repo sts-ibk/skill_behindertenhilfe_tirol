@@ -23,7 +23,7 @@ Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Persönliches Budget (§ 5 Abs. 2): Leistung in Form eines Zuschusses
 - Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB)
 - Rechtsanspruch (§ 2 Abs. 3): auf Leistung, nicht auf Ausmaß, bestimmte Dienstleisterin oder Ort
-- Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2)
+- Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2 lit. b; Planungsgrundsatz für den BEP Behindertenhilfe, kein Zugangskriterium im Einzelfall)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
 - Privatwirtschaftsverwaltung (§ 26 Abs. 2): schriftliche Entscheidung; Konkretisierung per Richtlinie; Schlichtungsverfahren vor Gerichtsweg (§ 37)
 - Bescheid ≠ Genehmigung: Bescheid in der Hoheitsverwaltung (§ 26 Abs. 1), Genehmigung (schriftliche Entscheidung) in der Privatwirtschaftsverwaltung (§ 26 Abs. 2); umgangssprachlich meist nur „Bescheid“, in Texten richtig unterscheiden oder „Bescheid bzw. Genehmigung“ (Wissensstand LHT (sts), 10.12.2026). Das TTHG selbst spricht von „gewähren“ bzw. „schriftlicher Entscheidung“ (§ 26 Abs. 2); „Genehmigung“ ist der eingeführte Praxisbegriff (Einzelgenehmigung, Genehmigungszeitraum). „Bewilligung“ ist verständlich, im Skill aber der Betriebsbewilligung (§ 41) vorbehalten, um Verwechslungen zu vermeiden → `references/antragstellung.md`
@@ -64,11 +64,14 @@ Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 
 ## Begriffe zu Einkommen und sozialer Absicherung (→ `references/einkommen.md`)
 
-- Selbsterhaltungsfähigkeit (§ 231 Abs. 3 ABGB) – „voraussichtlich dauernd außerstande, sich selbst den Unterhalt zu verschaffen“ (§ 2 Abs. 1 lit. c FLAG; in der Beratung „dauernde Selbsterhaltungsunfähigkeit“; Eintritt vor dem 21. bzw. 25. Lebensjahr; Feststellung durch das Sozialministeriumservice) ≠ „infolge Krankheit oder Gebrechen erwerbsunfähig“ (§§ 123, 252 ASVG; seit dem 18. Lebensjahr bzw. Ende der Ausbildung; Krankenversicherung bzw. Pensionsversicherung) ≠ Arbeitsfähigkeit (AlVG; AMS)
+- Selbsterhaltungsfähigkeit (§ 231 Abs. 3 ABGB) – „voraussichtlich dauernd außerstande, sich selbst den Unterhalt zu verschaffen“ (§ 2 Abs. 1 lit. c FLAG; in der Beratung „dauernde Selbsterhaltungsunfähigkeit“; Eintritt vor dem 21. bzw. 25. Lebensjahr; Feststellung durch das Sozialministeriumservice) ≠ „infolge Krankheit oder Gebrechen erwerbsunfähig“ (§§ 123, 252 ASVG; seit dem 18. Lebensjahr bzw. Ende der Ausbildung; Krankenversicherung bzw. Pensionsversicherung) ≠ Arbeitsfähigkeit (§ 8 Abs. 1 AlVG: „nicht invalid und nicht berufsunfähig im Sinne des ASVG“; Feststellung durch das AMS, bis 25 keine Untersuchung; maßgeblich auch für die Mindestsicherung, § 16 Abs. 2 TMSG)
+- Kompetenzzentrum Begutachtung der Pensionsversicherungsanstalt: legt die Stelle fest, an der die Arbeitsfähigkeit untersucht wird; das AMS legt dessen Gutachten zugrunde (§ 8 Abs. 2, 3 AlVG)
+- „Arbeitsfähig bis 25“ (AF25): Initiative von AMS, Sozialministeriumservice und Ländern seit 01.01.2024; bis 25 keine Untersuchung der Arbeitsfähigkeit, Teilnahme freiwillig; Perspektivenplan: Empfehlung des Jugendcoachings (Angebot von AMS bzw. Sozialministeriumservice, Tagesstruktur oder therapeutische Maßnahme)
 - „Kindstatus“: Bild aus der Praxis, kein Rechtsbegriff – nicht selbsterhaltungsfähige Menschen mit Behinderungen behalten lebenslang Unterhaltsanspruch gegen die Eltern, Familienbeihilfe, Mitversicherung und ggf. Waisenpension
 - Erhöhte Familienbeihilfe: Familienbeihilfe samt Erhöhungsbetrag für erheblich behinderte Kinder (§ 8 Abs. 4, 5 FLAG); gilt bei vielen Anträgen als Nachweis einer Behinderung; kein Einkommen
 - Mitversicherung (Angehörigeneigenschaft, § 123 ASVG), Waisenpension (§ 252 ASVG)
 - Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz; Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
+- Grundleistung – Integration: Leistungsart nach der Reform des Sozialhilfe-Grundsatzgesetzes (§ 5a i. d. F. der Regierungsvorlage) für Arbeitsfähige, die nicht ins Erwerbsleben integriert und nicht ausgenommen sind; noch nicht geltendes Recht in Tirol
 
 ## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
 
@@ -96,7 +99,7 @@ Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen 
 
 ## Abkürzungen
 
-- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS (Arbeitsmarktservice) · AMSG (Arbeitsmarktservicegesetz) · AlVG (Arbeitslosenversicherungsgesetz 1977) · PVA (Pensionsversicherungsanstalt) · AF25 („Arbeitsfähig bis 25“) · SH-GG (Sozialhilfe-Grundsatzgesetz) · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
 
 ## Organisation
 
