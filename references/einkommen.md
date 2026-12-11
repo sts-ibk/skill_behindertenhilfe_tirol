@@ -67,7 +67,8 @@ Antragstellerin bzw. Entscheidung: der Mensch mit Behinderungen bzw. seine geset
 
 ## Sozialversicherung in der Tagesstruktur
 
-- In Tagesstruktur (BATH/BATI) bzw. Beschäftigungstherapie besteht kein Arbeitsverhältnis; es wird Taschengeld bezahlt.
+- In Tagesstruktur (BATH/BATI) bzw. Beschäftigungstherapie besteht kein Arbeitsverhältnis; Menschen mit Behinderungen erhalten dort nur ein sogenanntes Taschengeld, keinen Lohn. Das ist geltende Rechtslage.
+- **Politische Bestrebungen (keine Rechtslage):** Eine Umstellung auf Entlohnung mit Sozialversicherung wird seit Längerem gefordert, insbesondere von der Lebenshilfe Österreich unter dem Titel „Gehalt statt Taschengeld“ (Forderungspapier, März 2026, Webquelle). Eine Gesetzesänderung gibt es dazu nicht (Wissensstand LHT (sts), 11.12.2026).
 - Versichert sind Menschen mit Behinderungen dort **nur in der Unfallversicherung**: „die in den von den Ländern anerkannten Einrichtungen der Beschäftigungstherapie tätigen Personen mit Behinderung“ (§ 8 Abs. 1 Z 3 lit. m ASVG). Keine Kranken- und Pensionsversicherung, daher keine eigene Pension. Wer schon vor der ersten versicherungspflichtigen Beschäftigung außerstande war, einem regelmäßigen Erwerb nachzugehen, gilt für eine eigene Invaliditätspension nur als invalid, wenn mindestens 120 Beitragsmonate der Pflichtversicherung aus einer Erwerbstätigkeit vorliegen (§ 255 Abs. 7 ASVG; in der Praxis „eingebrachte Invalidität“). Krankenversicherung über Mitversicherung, Waisenpension oder Mindestsicherung.
 - Taschengeld in Tagesstruktur bzw. Berufsvorbereitung ohne Sozialversicherung zählt beim TTHG-Kostenbeitrag nicht als Einkommen (→ `references/finanzierung.md`). In der Verordnung nach § 15 Abs. 2 TMSG ist es nicht als anrechnungsfrei genannt (Stand 11.12.2026; zur geplanten Änderung → Reform des Sozialhilfe-Grundsatzgesetzes).
 
@@ -123,7 +124,7 @@ Mit der Feststellung der Erwerbsunfähigkeit (erhöhte Familienbeihilfe) sollen 
 ## Offene Punkte (im Skill nicht ausgeführt)
 
 - Arbeitsübereinkommen „Arbeitsfähig bis 25“ Tirol (Land, Sozialministeriumservice, AMS, Dezember 2024) als Dokument
-- Taschengeld in der Tagesstruktur gegenüber Lohn: keine aktuelle Quelle
+- „Gehalt statt Taschengeld“: Forderungen und Studien im Einzelnen
 - Waisenpension: eigene Krankenversicherung, Ausgleichszulage
 - Erläuterungen zur TMSG-Novelle LGBl. Nr. 38/2026
 - SH-GG-Novelle: Abänderungsantrag (Sozialausschuss 02.12.2026), Text nach Kundmachung im BGBl., Tiroler Ausführungsgesetz

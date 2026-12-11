@@ -518,7 +518,8 @@ Antragstellerin bzw. Entscheidung: der Mensch mit Behinderungen bzw. seine geset
 
 ### Sozialversicherung in der Tagesstruktur
 
-- In Tagesstruktur (BATH/BATI) bzw. Beschäftigungstherapie besteht kein Arbeitsverhältnis; es wird Taschengeld bezahlt.
+- In Tagesstruktur (BATH/BATI) bzw. Beschäftigungstherapie besteht kein Arbeitsverhältnis; Menschen mit Behinderungen erhalten dort nur ein sogenanntes Taschengeld, keinen Lohn. Das ist geltende Rechtslage.
+- **Politische Bestrebungen (keine Rechtslage):** Eine Umstellung auf Entlohnung mit Sozialversicherung wird seit Längerem gefordert, insbesondere von der Lebenshilfe Österreich unter dem Titel „Gehalt statt Taschengeld“ (Forderungspapier, März 2026, Webquelle). Eine Gesetzesänderung gibt es dazu nicht (Wissensstand LHT (sts), 11.12.2026).
 - Versichert sind Menschen mit Behinderungen dort **nur in der Unfallversicherung**: „die in den von den Ländern anerkannten Einrichtungen der Beschäftigungstherapie tätigen Personen mit Behinderung“ (§ 8 Abs. 1 Z 3 lit. m ASVG). Keine Kranken- und Pensionsversicherung, daher keine eigene Pension. Wer schon vor der ersten versicherungspflichtigen Beschäftigung außerstande war, einem regelmäßigen Erwerb nachzugehen, gilt für eine eigene Invaliditätspension nur als invalid, wenn mindestens 120 Beitragsmonate der Pflichtversicherung aus einer Erwerbstätigkeit vorliegen (§ 255 Abs. 7 ASVG; in der Praxis „eingebrachte Invalidität“). Krankenversicherung über Mitversicherung, Waisenpension oder Mindestsicherung.
 - Taschengeld in Tagesstruktur bzw. Berufsvorbereitung ohne Sozialversicherung zählt beim TTHG-Kostenbeitrag nicht als Einkommen (→ `references/finanzierung.md`). In der Verordnung nach § 15 Abs. 2 TMSG ist es nicht als anrechnungsfrei genannt (Stand 11.12.2026; zur geplanten Änderung → Reform des Sozialhilfe-Grundsatzgesetzes).
 
@@ -574,7 +575,7 @@ Mit der Feststellung der Erwerbsunfähigkeit (erhöhte Familienbeihilfe) sollen 
 ### Offene Punkte (im Skill nicht ausgeführt)
 
 - Arbeitsübereinkommen „Arbeitsfähig bis 25“ Tirol (Land, Sozialministeriumservice, AMS, Dezember 2024) als Dokument
-- Taschengeld in der Tagesstruktur gegenüber Lohn: keine aktuelle Quelle
+- „Gehalt statt Taschengeld“: Forderungen und Studien im Einzelnen
 - Waisenpension: eigene Krankenversicherung, Ausgleichszulage
 - Erläuterungen zur TMSG-Novelle LGBl. Nr. 38/2026
 - SH-GG-Novelle: Abänderungsantrag (Sozialausschuss 02.12.2026), Text nach Kundmachung im BGBl., Tiroler Ausführungsgesetz
@@ -1987,6 +1988,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - Stellungnahmen der Antidiskriminierungsbeauftragten (27.03.2026) und des Tiroler Monitoring-Ausschusses (2025, 2026) zur TMSG-Novelle, Website des Landes Tirol, abgerufen 11.12.2026 → einkommen.md
 - Reform des Sozialhilfe-Grundsatzgesetzes 2026: Regierungsvorlage 734 der Beilagen XXVIII. GP (https://www.parlament.gv.at/dokument/XXVIII/I/734/fname_1790325.pdf) und Berichterstattung (ORF, Tiroler Tageszeitung, oesterreich.gv.at), abgerufen 11.12.2026 → einkommen.md
 - Sozialministerium (BMASGPK), „Arbeitsfähig bis 25“: Themenseite (https://www.sozialministerium.gv.at/Themen/Arbeit/Arbeitsmarkt/Arbeitsmarktfoerderungen/Arbeitsfaehig-bis-25.html) und FAQs zur Initiative „Arbeitsfähig bis 25“, Stand Februar 2026 (https://www.sozialministerium.gv.at/dam/jcr:a2df388b-70c9-4f82-aac1-10653491f3fe/260224_FAQ_AF25_PDF_Stand%20Feber_pdfUA.pdf), abgerufen 11.12.2026 → einkommen.md, glossar.md
+- Lebenshilfe Österreich, Forderungspapier „Gehalt statt Taschengeld! Existenz, Chancen und Teilhabe von Menschen mit intellektuellen Behinderungen sichern“, März 2026 (https://lebenshilfe.at/wp-content/uploads/2026/03/Forderungspapier_GehaltStattTaschengeld.pdf; einfache Sprache: https://lebenshilfe.at/wp-content/uploads/2026/03/Forderungs-Papier_GehaltStattTaschengeld_EinfacheSprache.pdf), abgerufen 11.12.2026; nur als Hinweis auf politische Bestrebungen, Inhalt nicht ausgewertet → einkommen.md
 - AMS Tirol, Meldung „Arbeitsfähigkeit bis 25: Land Tirol, Sozialministeriumservice und AMS Tirol unterzeichnen Arbeitsübereinkommen“, 03.12.2024 (https://www.ams.at/regionen/tirol/news/2024/12/arbeitsfaehigkeit-bis-25--land-tirol--sozialministeriumservice-u), abgerufen 11.12.2026 → einkommen.md
 
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
@@ -1998,6 +2000,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 10.12.2026: Antragstellung in der Praxis – Einbringung, Stellungnahme der Dienstleisterin (Begleitkonzept, Verlaufsbericht, Unterstützungsbedarfserhebung; Sozialpsychiatrie: ärztliche Stellungnahme), Bindung an eine Dienstleisterin, Zustellung und Schreiben an die Dienstleisterin, Sprachgebrauch Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung durch Dienstleisterin, Hinweis Rechtsschutz → antragstellung.md, glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Praxisbegriffe Wohnhaus, Werkstätte/Werkstatt, Assistenzeinheit, Rufsystem → glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Einkommen und soziale Absicherung – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Feststellung beim Sozialministeriumservice, Weiterleitung an die Krankenkasse), Waisenpension bei Mitversicherung, Festlegung der Unterhaltshöhe durch die Behörde, Mindestsicherung bei stationärem Wohnen (kein Zuschlag, Gründe für Nichtinanspruchnahme), Auswirkung der SH-GG-Reform (betrifft nur die Mindestsicherung, nicht den TTHG-Kostenbeitrag) → einkommen.md, finanzierung.md
+- Wissensstand LHT (sts), 11.12.2026: Tagesstruktur – Taschengeld ist geltende Rechtslage, „Gehalt statt Taschengeld“ nur politische Bestrebung ohne Gesetzesänderung → einkommen.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
 ### Nicht im Skill berücksichtigt
