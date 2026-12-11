@@ -1,6 +1,6 @@
 # Qualifikationen: Ausbildungs-/Qualifikationsmatrix
 
-Stand: 27.11.2026. Generisches Femininum.
+Stand: 11.12.2026. Generisches Femininum.
 
 ## Status
 
@@ -15,6 +15,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 - Die Matrix ist die Grundlage für den Qualifizierungsgrad (QG) in den Leistungsbeschreibungen (→ lb-mustertext.md, Abschnitt Qualifizierungsgrad).
 - Die Anerkennung betrifft nur die Behindertenhilfe des Landes Tirol. Sie ist **keine Berufsberechtigung und keine Nostrifizierung**.
 - Ist eine Kombination aus Ausbildung und Leistung nicht genannt, ist die Ausbildung dort nicht facheinschlägig.
+- Die Anerkennung einer Pflegeausbildung (z. B. Pflegeassistenz, Pflegefachassistenz, DGKP) als facheinschlägig sagt nichts darüber, welche pflegerischen Tätigkeiten jemand ausüben darf; das regelt das GuKG (→ `references/pflege.md`).
 
 ## Lesehilfe
 

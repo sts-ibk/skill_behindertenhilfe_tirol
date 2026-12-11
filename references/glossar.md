@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 10.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -76,9 +76,18 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 - Auflage: Vorschreibung im Bescheid (§ 41 Abs. 8 TTHG)
 - Aufnahme- und Beendigungsanzeige: Meldung der Dienstleisterin zu Einzelgenehmigungen von Nutzerinnen (→ `references/finanzierung.md`), nicht zu verwechseln mit der Anzeigepflicht der Mitwirkungsverpflichteten nach § 34 TTHG
 
+## Begriffe zur Pflege in Leistungen der Behindertenhilfe (Positionspapier der argeSODiT, keine Rechtsbegriffe)
+
+Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen und Hinweise zur geänderten Rechtslage → `references/pflege.md`.
+- Gesundheits- und Basisversorgung: Unterstützung bei Ernährung, Körperpflege, Hygiene, Aufstehen/zu Bett gehen, An-/Ausziehen (Basisversorgung) sowie bei ärztlichen Verordnungen, Arztterminen, Beobachtung des Gesundheitszustands und gesundem Lebensstil (Gesundheitsversorgung); seit jeher Bestandteil vieler Leistungen
+- Fachpflege: Teil der Unterstützung, der pflegerisch geplant wird und Tätigkeitsvorbehalten für Gesundheitsberufe (inkl. UBV) unterliegt; setzt pflegerisches bzw. medizinisches Fachwissen voraus; festgestellt im Pflegeassessment
+- Pflegelaientätigkeit: Gesundheits- und Basisversorgung ohne Bedarf an pflegerischem bzw. medizinischem Fachwissen (oft aber mit psychosozialem Fachwissen). Hoher Unterstützungsbedarf ist kein Bedarf an Fachpflege
+- Pflegeassessment: systematische Erhebung des Pflegebedarfs durch den gehobenen Dienst für Gesundheits- und Krankenpflege (§ 14 Abs. 1 GuKG); grenzt Fachpflege von sonstiger Unterstützung ab
+- Delegation ≠ Anweisung: Delegation überträgt eine Tätigkeit (Berechtigung), Anweisung ist die dienstrechtliche Weisung (Verpflichtung); Subdelegation = Weiterübertragung
+
 ## Abkürzungen
 
-- TTHG · UN-BRK · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
 
 ## Organisation
 

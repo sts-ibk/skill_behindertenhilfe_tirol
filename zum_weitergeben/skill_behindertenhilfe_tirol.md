@@ -5,7 +5,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 10.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 11.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · GuKG, Auszug (i. d. F. BGBl. I Nr. 109/2024) · ÄrzteG 1998, Auszug (§ 49 i. d. F. BGBl. I Nr. 65/2026) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm) · Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -83,6 +83,10 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 
 **Erläuternde Bemerkungen (EB) zum TTHG:** Gesetzesmaterialien zur Stammfassung 2018; keine Ebene im Stufenbau, sondern Auslegungshilfe (Zweck und Bedeutung einer Bestimmung). Der Wortlaut der geltenden Fassung geht vor. Die EB beziehen sich auf die Stammfassung: Paragraphenverweise und Inhalte immer an der geltenden Fassung prüfen (z. B. Therapien seit LGBl. Nr. 17/2022 in der Privatwirtschaftsverwaltung, psychologische Behandlung nicht mehr im TTHG).
 
+**Bundesrecht der Gesundheitsberufe (GuKG, ÄrzteG 1998):** gilt neben dem TTHG, nicht Teil des Tiroler Stufenbaus; im Skill nur als Auszug für Pflege im Rahmen von Leistungen der Behindertenhilfe (→ `references/pflege.md`).
+
+**Positionspapiere der argeSODiT:** Fachpositionen der Dienstleisterinnen, keine Rechtsnorm und keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor. Gibt ein Papier eine überholte Rechtslage wieder, die Paragraphen wie im Papier nennen und auf die geänderte Rechtslage hinweisen.
+
 **Wissensstand von Fachpersonen:** Angaben mit dem Vermerk „(Wissensstand [Organisation] ([Kürzel]), [Datum])“ sind Praxiswissen (z. B. Genehmigungspraxis), keine Rechtsquelle und keine Ebene im Stufenbau. In Antworten als solches kennzeichnen; bei Widerspruch gehen Normen vor.
 **BEP Behindertenhilfe (§ 44 TTHG):** Planungsdokument der Landesregierung für jeweils fünf Jahre; keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Mittelbare Wirkung über § 42 Abs. 5 TTHG (Rahmenvereinbarung nur bei im BEP ausgewiesenem Bedarf für die Zielregion). Empfehlungen im BEP sind keine Festlegungen; Bezeichnungen im BEP sind nicht verbindlich. **BEP psychosoziale Versorgung:** Planungsdokument der Landesregierung für alle Landeszuständigkeiten der psychosozialen Versorgung (2025–2035); keine Grundlage im TTHG, keine Wirkung über § 42 Abs. 5 TTHG, keine Ebene im Stufenbau.
 
@@ -122,6 +126,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 ## Grenzen
 
 - Keine Rechtsberatung im Einzelfall.
+- Pflege nur, soweit sie im Rahmen von Leistungen der Behindertenhilfe erbracht wird (Gesundheits- und Basisversorgung, Fachpflege → `references/pflege.md`). Pflege allgemein (Alten- und Pflegeheime, mobile Pflege, Hauskrankenpflege, Pflegegeldanspruch, Pflegeausbildungen) ist nicht Gegenstand dieses Skills.
 - Betrifft eine Frage eine im Skill nicht berücksichtigte Quelle (→ `references/quellen.md`, Abschnitt „Nicht im Skill berücksichtigt“), darauf hinweisen und auf die Originalquelle verweisen.
 - Bei Unsicherheit Originalquelle nennen und auf Prüfung im RIS verweisen.
 - Änderungen nach dem Stand sind nicht berücksichtigt.
@@ -138,6 +143,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/qualifikationen.md` – Ausbildungs-/Qualifikationsmatrix (Entwurf): Lesehilfe, Status, Link auf den Quelltext
 - `references/antragstellung.md` – Antrag auf Leistungen und Zuschüsse: Antragstellerin, Form, Zuständigkeit, Bescheid bzw. Genehmigung, Beginn; Praxis (Stellungnahme der Dienstleisterin, Einbringung, Leistungsbeginn vor Genehmigung); Sonderfälle Erprobung (Schnupperscheck) und Kurzzeitunterbringung
 - `references/finanzierung.md` – Kostenbeiträge und Abrechnung; Anzeigen der Dienstleisterin zu Einzelgenehmigungen
+- `references/pflege.md` – Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe: Abgrenzung zur Pflege allgemein, Grenzziehung Pflegelaientätigkeit/Fachpflege, Pflegeassessment, Delegation (GuKG, ÄrzteG 1998), Medikation, Notfall (Positionspapier der argeSODiT)
 - `references/betriebsbewilligung.md` – Betriebsbewilligung (§ 41 TTHG) aus Sicht der Dienstleisterin: Unterlagen, Zeitpunkte, Änderungsanträge, Lokalaugenschein, Parteiengehör (vereinbarte Praxis Abteilung – argeSODiT)
 - `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
 - `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
@@ -600,7 +606,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 10.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -676,9 +682,18 @@ Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) 
 - Auflage: Vorschreibung im Bescheid (§ 41 Abs. 8 TTHG)
 - Aufnahme- und Beendigungsanzeige: Meldung der Dienstleisterin zu Einzelgenehmigungen von Nutzerinnen (→ `references/finanzierung.md`), nicht zu verwechseln mit der Anzeigepflicht der Mitwirkungsverpflichteten nach § 34 TTHG
 
+### Begriffe zur Pflege in Leistungen der Behindertenhilfe (Positionspapier der argeSODiT, keine Rechtsbegriffe)
+
+Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen und Hinweise zur geänderten Rechtslage → `references/pflege.md`.
+- Gesundheits- und Basisversorgung: Unterstützung bei Ernährung, Körperpflege, Hygiene, Aufstehen/zu Bett gehen, An-/Ausziehen (Basisversorgung) sowie bei ärztlichen Verordnungen, Arztterminen, Beobachtung des Gesundheitszustands und gesundem Lebensstil (Gesundheitsversorgung); seit jeher Bestandteil vieler Leistungen
+- Fachpflege: Teil der Unterstützung, der pflegerisch geplant wird und Tätigkeitsvorbehalten für Gesundheitsberufe (inkl. UBV) unterliegt; setzt pflegerisches bzw. medizinisches Fachwissen voraus; festgestellt im Pflegeassessment
+- Pflegelaientätigkeit: Gesundheits- und Basisversorgung ohne Bedarf an pflegerischem bzw. medizinischem Fachwissen (oft aber mit psychosozialem Fachwissen). Hoher Unterstützungsbedarf ist kein Bedarf an Fachpflege
+- Pflegeassessment: systematische Erhebung des Pflegebedarfs durch den gehobenen Dienst für Gesundheits- und Krankenpflege (§ 14 Abs. 1 GuKG); grenzt Fachpflege von sonstiger Unterstützung ab
+- Delegation ≠ Anweisung: Delegation überträgt eine Tätigkeit (Berechtigung), Anweisung ist die dienstrechtliche Weisung (Verpflichtung); Subdelegation = Weiterübertragung
+
 ### Abkürzungen
 
-- TTHG · UN-BRK · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS · PVA · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
 
 ### Organisation
 
@@ -1608,9 +1623,91 @@ Leistungen nach § 5 Abs. 1 lit. a bis g TTHG können auch als persönliches Bud
 
 ---
 
+## Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe (`references/pflege.md`)
+
+Stand: 11.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
+
+### Geltungsbereich
+
+- **Nur Unterstützung im Rahmen von Leistungen der Behindertenhilfe** (TTHG-Leistungen, erbracht von Dienstleisterinnen). Nicht Gegenstand: Pflege allgemein, Alten- und Pflegeheime, mobile Pflege und Betreuung, Hauskrankenpflege, 24-Stunden-Betreuung, Pflegegeld und Pflegeausbildungen. Fragen dazu: als außerhalb des Skills kennzeichnen (→ SKILL.md, „Kein Bezug zu einer Quelle“).
+- Pflegegeld nur als Thema der Finanzierung (Kostenbeitrag, Intensivtarif) → `references/finanzierung.md`.
+
+### Einordnung der Quellen
+
+- **Positionspapier der argeSODiT:** Fachposition der Dienstleisterinnen, keine Rechtsnorm und keine Ebene im Stufenbau. Version 2.0 wurde mit dem Land Tirol besprochen (27.09.2021), dessen Rückmeldungen sind in Version 3.0 eingearbeitet; Version 3.0 wurde dem Land zur Kenntnis gebracht, eine formelle Rückmeldung des Landes liegt nicht vor. In Antworten als „Positionspapier der argeSODiT (V 3.0, 2023)“ kennzeichnen.
+- **GuKG und ÄrzteG 1998:** Bundesrecht (Berufsrecht der Gesundheitsberufe). Gilt neben dem TTHG und ist nicht Teil des Tiroler Stufenbaus; bei Widerspruch zum Positionspapier gehen die Gesetze vor.
+- **Rechtslage seit dem Positionspapier geändert:** Das Papier gibt den Stand Dezember 2023 wieder. §§ 3a, 83 und 83a GuKG gelten seit 20.07.2024 in geänderter Fassung (BGBl. I Nr. 109/2024). **Regel:** Wird aus dem Papier zitiert, die Paragraphen so nennen, wie sie im Papier stehen, und auf die geänderte Rechtslage hinweisen, z. B. „laut Positionspapier (2023) § 3a Abs. 3 GuKG: Gruppe von höchstens zwölf behinderten Menschen – Hinweis: geltende Fassung spricht von ‚einer kleinen Gruppe‘ (BGBl. I Nr. 109/2024)“. Bekannte Abweichungen → `references/quellen.md`, „Bekannte Fehler und Ungenauigkeiten“.
+- **Tätigkeitslisten** (Kapitel 4 des Papiers: Tätigkeiten laut UBV-Modul, erweiterte Pflegetätigkeiten, ärztliche Tätigkeiten): nur im Quelltext. Wird darauf Bezug genommen, immer dazusagen: Die Listen dienen der Orientierung und ersetzen die Beurteilung im Einzelfall nicht; Stand 2023, Tätigkeitsbereiche von Pflegeassistenz und Pflegefachassistenz seither geändert (§§ 83, 83a GuKG).
+
+### Bezug in den Leistungsbeschreibungen
+
+- Anlage 18 zur TTHG-Leistungs-Verordnung (Wohnen exklusive Tagesstruktur), Kerntätigkeiten: „professionelle pflegerische Versorgung und Organisation von ambulanter medizinischer Versorgung“ sowie „Unterstützung bei der Förderung und Erhaltung der Gesundheit“.
+- Anlage 13 zur TTHG-Leistungs-Verordnung (Tagesstruktur in Wohnhäusern): „individuelle Basisversorgung bzw. Unterstützung im pflegerischen Bereich“.
+- Anlage 7 zur TTHG-Leistungs-Verordnung (Vollzeitbegleitetes Wohnen für Kinder und Jugendliche – Sozialpsychiatrie): „Verpflegung und gegebenenfalls Pflege“.
+- Alle Leistungsbeschreibungen, Qualifikation Mitarbeiterinnen: Aufnahme von Personen mit „sozialpädagogischen, pflegerischen, behindertenpädagogischen bzw. psychosozialen“ Ausbildungen; welche Pflegeausbildung je Leistung facheinschlägig ist → `references/qualifikationen.md`.
+
+### Begriffe (Positionspapier)
+
+- **Basisversorgung:** Ernährung, Körperpflege, Toilettentraining/persönliche Hygiene, Aufstehen/zu Bett gehen, Baden/Duschen, Anziehen/Ausziehen (nach dem HMB-Verfahren von Metzler).
+- **Gesundheitsversorgung:** Ausführen ärztlicher oder therapeutischer Verordnungen, Absprache und Durchführung von Arztterminen, spezielle pflegerische Erfordernisse, Beobachtung und Überwachung des Gesundheitszustands, Förderung eines gesunden Lebensstils.
+- **Fachpflege:** der Teil der Unterstützung (inkl. Gesundheits- und Basisversorgung), der pflegerisch geplant wird und dessen Umsetzung Tätigkeitsvorbehalten für Gesundheitsberufe (inkl. UBV) unterliegt. Voraussetzung: pflegerisches bzw. medizinisches Fachwissen.
+- **Pflegelaientätigkeit:** Gesundheits- und Basisversorgung ohne Bedarf an medizinischem oder pflegerischem Fachwissen; erfordert oft psychosoziales Fachwissen. Wer sie erbringen darf, bestimmen die Standards der jeweiligen Leistung.
+- **Unterstützungspersonen:** Mitarbeiterinnen in Teilhabe-Leistungen (Begriff des Papiers; „Assistent*innen“ wird dort nicht mehr verwendet).
+- **UBV:** Ausbildungsmodul „Unterstützung bei der Basisversorgung“. **DGKP** = gehobener Dienst für Gesundheits- und Krankenpflege · **PFA** = Pflegefachassistenz · **PA** = Pflegeassistenz · **ÜEÄT** = Übertragung einer einzelnen ärztlichen Tätigkeit im Einzelfall.
+- **Delegation** (Übertragung einer Tätigkeit; die Person ist dann berechtigt) ≠ **Anweisung** (dienstrechtliche Weisung; die Tätigkeit ist durchzuführen). **Subdelegation** = Weiterübertragung.
+
+### Grenzziehung: Pflegelaientätigkeit oder Fachpflege
+
+- **Kriterium:** Die Grenze liegt dort, wo medizinisches oder pflegerisches Fachwissen Voraussetzung für die fachgerechte Durchführung ist bzw. Selbst- und Fremdgefährdung vermeiden hilft (Gesundheitsministerium, BMGF 2016, zitiert im Papier). Dieselbe Tätigkeit kann je nach Einzelfall Laientätigkeit oder vorbehaltene Tätigkeit sein.
+- **Körperbezogene Indikation:** Fachpflege setzt eine Schädigung einer Körperstruktur bzw. Beeinträchtigung einer Körperfunktion (ICF) in direktem Zusammenhang mit der Unterstützung voraus. Beispiel: Hilfe beim Essen wegen motorischer Einschränkung = Unterstützung; bei Schluckstörung mit Aspirationsrisiko = Fachpflege.
+- Kein Fachpflegebedarf entsteht in der Regel aus intellektuellen Beeinträchtigungen, psychischen Erkrankungen oder herausforderndem Verhalten.
+- **Hoher Unterstützungsbedarf ≠ Fachpflege:** Auch die vollständige Übernahme einer Tätigkeit macht sie nicht zur Fachpflege.
+- **Grundsatz des Papiers:** Fachpflege ist in der Gesundheits- und Basisversorgung von Menschen mit Behinderungen eher die Ausnahme als die Regel – jedenfalls in stabilen, wenig komplexen Situationen. Immer im Einzelfall zu beurteilen; Ort der Beurteilung ist das Pflegeassessment.
+
+### Pflegeassessment (Empfehlungen des Papiers)
+
+- Erhebung des Pflegebedarfs ist dem gehobenen Dienst vorbehalten (§ 14 Abs. 1 GuKG: eigenverantwortliche Erhebung des Pflegebedarfes; PA und PFA wirken mit, §§ 83 Abs. 2 Z 1, 83a Abs. 2 Z 1 GuKG).
+- In die Unterstützungsbedarfserhebung der Behindertenhilfe einbinden (z. B. Metzler oder ICF); zuerst Gesamtbedarf, dann Anteil Fachpflege. Kein paralleles Pflegemodell.
+- **Verpflichtend empfohlen:** wenn Tätigkeiten mit Vorbehalt für Pflegeberufe (PA oder höher) anfallen · bei stationären Leistungen mit durchgehender Begleitung · bei ambulanten und mobilen Leistungen ab Pflegestufe 4 · immer, wenn Mitarbeiterinnen unsicher sind, ob sie ohne Pflegeausbildung unterstützen dürfen.
+- Bei mobilen Leistungen, Berufsvorbereitung oder Inklusiver Arbeit meist geringer oder kein Pflegebedarf; die Entscheidung über ein Assessment trotzdem bewusst und dokumentiert treffen. Im Zweifel Assessment.
+- Fristen: Erhebung vor Aufnahme; bei Krisenaufnahme binnen 48 Stunden (Fr–So max. 96 Stunden); Erstassessment binnen 14 Tagen, max. einem Monat; bei Pflegebedarf Folgeassessment spätestens nach 12 Monaten.
+- Auch ein Ergebnis „keine Fachpflege nötig“ schriftlich dokumentieren.
+
+### Delegation und Aufsicht
+
+- **Pflegelaientätigkeit:** kann von Leitungen ohne Pflegeausbildung oder von ermächtigten DGKP angeordnet werden; schriftliche Form empfohlen.
+- **Pflegerische Tätigkeiten mit Vorbehalt:** Delegation durch DGKP (§ 14 Abs. 2 Z 9, 10 GuKG); DGKP verantwortet Planung, Aufsicht und Evaluation.
+- **UBV in Einrichtungen der Behindertenbetreuung (§ 3a Abs. 3–6 GuKG, geltende Fassung):** Dienstverhältnis zu einer Trägerin bewilligter bzw. beaufsichtigter Einrichtungen, multiprofessionelles Team, Betreuung „in einer kleinen Gruppe“, UBV-Modul absolviert, Tätigkeiten nicht überwiegend, nur nach schriftlicher Anordnung (DGKP oder Ärztin), Dokumentations- und Informationspflicht. Angehörige von Sozialbetreuungsberufen mit UBV: § 3a Abs. 1 GuKG. Laut Papier gilt § 3a (nicht § 3c GuKG) auch für die Persönliche Assistenz nach TTHG, weil eine Mitarbeiterin meist mehrere Nutzerinnen begleitet (§ 3c Abs. 1 Z 2 GuKG schließt ein Betreuungsverhältnis zu mehr als einer Person aus).
+- **Aufsicht:** direkt oder indirekt (begleitende Kontrolle). Indirekt laut Papier nur mit schriftlicher Anordnung, Einschulung, festgelegten Kontrollintervallen, Rückfragemöglichkeit und zeitnaher Dokumentation; vgl. § 83 Abs. 5 GuKG. PFA führen eigenverantwortlich durch (§ 83a Abs. 1 GuKG). Durchgehende Anwesenheit einer DGKP oder Ärztin ist in der Behindertenhilfe (bis auf Ausnahmen) nicht nötig.
+- **Ärztliche Tätigkeiten:** Schriftliche ärztliche Verordnung = Delegation (einzelfallbezogen, eindeutig, mit Stempel und Unterschrift bzw. Paraphe; mündlich nur dringend, dann vor Dienstende schriftlich nachholen). Rezept allein genügt nicht. Übertragung an Laien in Einrichtungen nach § 3a Abs. 3 GuKG: § 50a ÄrzteG 1998 i. V. m. § 50b Abs. 5–7; laut Papier unabhängig von einer UBV-Ausbildung (BMASGK 2019). Drei Wege laut Papier: Ärztin delegiert direkt an Unterstützungspersonen (empfohlen bei Leistungen mit seltenem Bedarf, z. B. Mobile Begleitung, Familienunterstützung, Frühförderung, Persönliche Assistenz) · direkt mit Einschulung und Aufsicht durch DGKP · an DGKP mit Subdelegation (§ 15 Abs. 4 Z 2, Abs. 5 Z 2 GuKG).
+- **Wiederkehrende Tätigkeiten:** allgemeine Einschulung (z. B. orale Arzneimittel, Salben, Tropfen, Vitalwerte) erleichtert die Subdelegation im Einzelfall; Rückfragemöglichkeit muss bestehen.
+- **Organisation:** Leitungen ohne DGKP-Ausbildung dürfen keine Pflegeassessments durchführen, keine Fachpflege planen und delegieren. Empfohlen: Funktion „Pflegekoordination“ bzw. „Pflegefachkraft“ mit Funktionsbeschreibung; dienstrechtliche Anweisung bleibt bei der Leitung. Eine weisungsbefugte Pflegedienstleitung ist gesetzlich nicht vorgeschrieben. Bei mehreren Leistungen derselben Dienstleisterin personenbezogene, standortübergreifende Pflegeplanung.
+
+### Medikation und Notfall (Positionspapier)
+
+- Für jedes Medikament ist eine schriftliche ärztliche Anordnung nötig, auch für nicht verschreibungspflichtige.
+- **Hilfe bei der Selbstanwendung:** Bei entscheidungsfähigen Nutzerinnen dürfen alle Mitarbeiterinnen unterstützen. Entscheidungsfähigkeit im Einzelfall im Verhältnis zum Risiko beurteilen und in Bedarfserhebung bzw. Pflegeassessment dokumentieren.
+- **Ohne ausreichende Entscheidungsfähigkeit:** Verabreichung nur im Rahmen der Delegation ärztlicher Tätigkeiten; Gabe, Ablehnung und Nichtgabe dokumentieren.
+- **Bedarfsmedikation:** schriftliche, anlassbezogene Indikation (Fall, Dosierung, Tageshöchstdosis). Braucht das Erkennen der Voraussetzungen Fachwissen, entscheidet die Nutzerin selbst (entscheidungsfähig) oder mindestens eine PA; sonst auch Laien. Verabreichung durch Laien bzw. Mitarbeiterinnen mit UBV auch nach konkreter (z. B. telefonischer) Anordnung von Ärztin, DGKP oder Notfalldienst; Anordnung dokumentieren.
+- **Notfall:** Erste Hilfe durchbricht den Arztvorbehalt (§ 3 ÄrzteG 1998) als Notstandshandlung (BMSGPK 2020, zitiert im Papier). Organisationen im psychosozialen Feld können sich aber nur bei außergewöhnlichen, nicht vorhersehbaren Ereignissen darauf berufen; vorhersehbare Situationen sind durch sorgfältige Gesundheits- und Basisversorgung abzudecken. **Notfallmedikation** (ohne ärztliche Verschreibung) ≠ Bedarfsmedikation.
+- **Durchführungsnachweise:** besonders empfohlen bei kritischen Maßnahmen, wichtigem Rhythmus, Gefahr schwerer Schäden schon bei wenigen Versäumnissen, eingeschränkter Bestätigungsmöglichkeit der Nutzerin, ärztlicher Anordnung und Medikation. Mehr Nachweise bedeuten nicht mehr Qualität.
+
+### Personal und Haltung
+
+- Stationär mit durchgehender Begleitung: Mitarbeiterinnen ohne Pflegeausbildung generell mit UBV qualifizieren (auch nachholen lassen). Mobil: UBV nur im Einzelfall nötig. Ambulant: je Leistung und Bedarf beurteilen.
+- **Selbstbestimmung und Fürsorge:** Nutzerinnen dürfen medizinisch-pflegerische Maßnahmen ablehnen (UN-BRK). Mitarbeiterinnen müssen dennoch hinweisen und anbieten; Selbstbestimmung ist kein Grund für Wegschauen. Kein Zwang und keine Maßnahmen gegen den erklärten Willen; Dokumentation hat besondere Bedeutung. Freiheitsbeschränkende Maßnahmen: HeimAufG (im Skill nicht hinterlegt).
+- Pflegedokumentation: § 5 GuKG; laut Papier (nach Arbeitshilfe Pflegedokumentation BMGF 2017) nur die wesentlichen Maßnahmen, jedenfalls Regelwidrigkeiten und Zwischenfälle; keine Pflegediagnosen ohne pflegerisch beeinflussbares Problem.
+
+### Nicht im Skill hinterlegt
+
+Im Papier zitierte Schreiben des Gesundheitsministeriums (2009–2020), die Arbeitshilfe Pflegedokumentation (BMGF 2017), das Tiroler Sozialbetreuungsberufegesetz (UBV-Tätigkeiten) und das HeimAufG → `references/quellen.md`, „Nicht im Skill berücksichtigt“.
+
+
+---
+
 ## Qualifikationen: Ausbildungs-/Qualifikationsmatrix (`references/qualifikationen.md`)
 
-Stand: 27.11.2026. Generisches Femininum.
+Stand: 11.12.2026. Generisches Femininum.
 
 ### Status
 
@@ -1625,6 +1722,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 - Die Matrix ist die Grundlage für den Qualifizierungsgrad (QG) in den Leistungsbeschreibungen (→ lb-mustertext.md, Abschnitt Qualifizierungsgrad).
 - Die Anerkennung betrifft nur die Behindertenhilfe des Landes Tirol. Sie ist **keine Berufsberechtigung und keine Nostrifizierung**.
 - Ist eine Kombination aus Ausbildung und Leistung nicht genannt, ist die Ausbildung dort nicht facheinschlägig.
+- Die Anerkennung einer Pflegeausbildung (z. B. Pflegeassistenz, Pflegefachassistenz, DGKP) als facheinschlägig sagt nichts darüber, welche pflegerischen Tätigkeiten jemand ausüben darf; das regelt das GuKG (→ `references/pflege.md`).
 
 ### Lesehilfe
 
@@ -1648,7 +1746,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 10.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 11.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ### Staatsvertrag
 - UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008) – kein Quelltext, Kenntnis vorausgesetzt – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
@@ -1656,6 +1754,9 @@ Stand: 10.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 ### Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
 - Meldegesetz 1991 (MeldeG), Auszug § 1 (Begriffsbestimmungen, u. a. Wohnsitz und Hauptwohnsitz), zuletzt geändert durch BGBl. I Nr. 173/2022 (§ 1 in Kraft seit 31.10.2023). Bezug: Hauptwohnsitz bzw. dauernder Aufenthalt in § 4 Abs. 1 lit. c und § 26 Abs. 5 TTHG – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/meldegesetz.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005799
+
+- Gesundheits- und Krankenpflegegesetz (GuKG), Bundesgesetz, Auszug §§ 3a, 3c, 5, 14, 15, 83, 83a (§§ 3a, 5, 15, 83, 83a zuletzt geändert durch BGBl. I Nr. 109/2024, in Kraft seit 20.07.2024). Bezug: Unterstützung bei der Basisversorgung (UBV), Delegation und Aufsicht, Pflegeassistenz und Pflegefachassistenz in Leistungen der Behindertenhilfe → pflege.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/gukg-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011026
+- Ärztegesetz 1998 (ÄrzteG 1998), Bundesgesetz, Auszug §§ 3, 49 Abs. 3, 50a, 50b (§ 49 zuletzt geändert durch BGBl. I Nr. 65/2026; § 50a BGBl. I Nr. 75/2016; § 50b BGBl. I Nr. 108/2023). Bezug: Arztvorbehalt, Übertragung ärztlicher Tätigkeiten im Einzelfall, auch an Laien in Einrichtungen nach § 3a Abs. 3 GuKG → pflege.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/aerzteg-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011138
 
 ### Verordnungen
 - Tarif- und Abrechnungs-Verordnung, zuletzt geändert durch VBl. Tirol Nr. 62/2025 (§ 5, in Kraft seit 06.06.2025), samt Anlage Tarife (zuletzt geändert durch VBl. Tirol Nr. 92/2024, gültig ab 01.01.2024; laut RIS keine spätere Tarifanpassung, Stand 20.11.2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarif-vo.md) – [Quelltext Tarife](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/verordnungen/tarife.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000728 – [Original Anlage Tarife](https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/downloads/Inklusion/Gesetze/Richtlinien/Anlagen_zur_TTHG_Verordnung/Anlage_-_Tarif-_und_Abrechnungs-Verordnung__Fassung_vom_27.09.2024.pdf)
@@ -1680,6 +1781,9 @@ Stand: 10.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 
 ### Vereinbarungen mit der Abteilung (keine Rechtsnormen)
 - Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 (Vorprüfung, Einreichung und Unterlagen, Änderungsanträge, Lokalaugenschein, Parteiengehör, Anzeigen zu Einzelgenehmigungen, Auflagen) → betriebsbewilligung.md, finanzierung.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Original: PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“, nicht veröffentlicht; anzufordern bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT.
+
+### Positionspapiere der argeSODiT (keine Rechtsnormen)
+- „Versorgung und Fachpflege in der Behindertenhilfe Tirol – Position der argeSODiT für die Umsetzung der Fachpflege für Anbieter von Teilhabe-Leistungen“, Version 3.0, Stand 07.12.2023. Öffentliches Positionspapier; Version 2.0 mit dem Land Tirol besprochen (27.09.2021), Version 3.0 dem Land zur Kenntnis gebracht, keine formelle Rückmeldung des Landes. Gibt die Rechtslage vom Dezember 2023 wieder (→ Bekannte Fehler und Ungenauigkeiten) → pflege.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.md). Im Web nicht abgelegt; Bezug über die argeSODiT (https://www.argesodit.at/).
 
 ### Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
 - Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md
@@ -1724,6 +1828,9 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - Sucht-Richtlinie (Fassung 07.07.2020) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/richtlinien/rl-sucht.md) – [Original](https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/downloads/Inklusion/Gesetze/Richtlinien/db170725_Sucht-Richtlinie.pdf)
 - Schulassistenz-Richtlinie – [Original](https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/downloads/Inklusion/Gesetze/Richtlinien/db080725_Schulassistenz.pdf)
 - Therapien-Richtlinie (offen, ob noch eigenständig; Ergotherapie, Logopädie und Physiotherapie sind Anlagen 8–10 zur TTHG-Leistungs-Richtlinie) – [Original](https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/downloads/Inklusion/Gesetze/Richtlinien/db220525_Therapien_Richtlinie.pdf)
+- Im Positionspapier zur Fachpflege zitierte Quellen (nicht vorhanden, nur über das Papier erschlossen): Schreiben bzw. Anfragebeantwortungen des Gesundheitsministeriums (BMG 2009, 2011, 2014; BMGF 2016, „Information zur Durchführung pflegerischer Tätigkeiten im Behindertenbereich“ vom 21.12.2016; BMASGK 2018 an die Lebenshilfe Tirol zu Bedarfsmedikation und Erster Hilfe; BMASGK 2019 zu § 50a ÄrzteG, GZ BMASGK-92100/0052-IX/A/3/2019; BMSGPK 2020 „Übertragung einzelner ärztlicher Tätigkeiten im Einzelfall an Laien“) · Arbeitshilfe Pflegedokumentation 2017 (Rappold/Aistleithner, Gesundheit Österreich GmbH im Auftrag des BMGF) · Rappold 2017 (Präsentation) · Diakoniewerk Tirol 2018 (Umsetzungsrichtlinie) · „GuKG-Novelle 2016 – Neuerungen in der Behindertenarbeit“ (Arbeitsgruppe der Trägerorganisationen)
+- Tiroler Sozialbetreuungsberufegesetz (TSBBG, LGBl. Nr. 9/2009; Anlage: unterstützende Aufgaben bei der Basisversorgung) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000398 · Vereinbarung gemäß Art. 15a B-VG über Sozialbetreuungsberufe (BGBl. I Nr. 55/2005; Anlage 2: UBV-Modul) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000333
+- GuKG und ÄrzteG 1998 außerhalb der Auszüge (z. B. § 3b GuKG Personenbetreuung, § 3d GuKG)
 
 Übersicht aller Dokumente: Land Tirol, [Gesetze, Verordnungen und Richtlinien](https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/gesetze-verordnungen-und-richtlinien/) (Behindertenhilfe).
 
@@ -1732,6 +1839,8 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - BEP Behindertenhilfe 2027–2031, Empfehlungsteil: Überschrift „Persönliches Budget (§ 15 Abs. 2)“ ungenau – § 15 Abs. 2 ist die Ermächtigung für die Persönliches Budget-Richtlinie; Grundlage des persönlichen Budgets ist § 5 Abs. 2 TTHG (Zuschussart § 15 Abs. 1 lit. f) → in eigenen Texten § 5 Abs. 2 TTHG zitieren
 - BEP psychosoziale Versorgung 2025–2035: TTHG in der Fassung LGBl. Nr. 102/2023 zitiert (veraltet); Zielgruppe Tagesstruktur – Sozialpsychiatrie (S. 63) verkürzt dargestellt, maßgeblich ist Anlage 11 zur TTHG-Leistungs-Verordnung
 - Kurzzeit-Richtlinie (Fassung 15.01.2019): verwendet die veraltete Abkürzung „THG“ (= TTHG), im Titel „Menschen mit Behinderung“ (Singular) und „Privatrechtsverwaltung“ (Präambel) neben „Privatwirtschaftsverwaltung“ (§ 5) → in eigenen Texten TTHG, „Menschen mit Behinderungen“, „Privatwirtschaftsverwaltung“; Titel der Richtlinie im Original zitieren
+- Positionspapier der argeSODiT zur Fachpflege (V 3.0, 07.12.2023), Rechtslage überholt: § 3a Abs. 3 GuKG nennt seit BGBl. I Nr. 109/2024 „eine kleine Gruppe“ statt einer Gruppe von höchstens zwölf behinderten Menschen; §§ 83 und 83a GuKG (Tätigkeitsbereiche Pflegeassistenz und Pflegefachassistenz) wurden durch dieselbe Novelle geändert → Tätigkeitslisten (Kapitel 4) nur zur Orientierung, am geltenden GuKG prüfen. Bei Zitaten aus dem Papier dessen Paragraphen nennen und auf die geänderte Rechtslage hinweisen
+- Positionspapier der argeSODiT zur Fachpflege: interne Verweise teils falsch nummeriert (in 3.2.3 „Punkt 4.3.2“ gemeint 3.2.2; Abschnitte 3.3.5.3/3.3.5.4 gemeint 3.2.5.3/3.2.5.4; Kapitel „Notfall“ ohne Nummer, Unterabschnitt 4.1); verwendet die Abkürzung „THG“ (= TTHG)
 
 
 ---

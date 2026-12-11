@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 10.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -18,9 +18,11 @@ Stand: 10.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 3. Status in dieser Datei aktualisieren; references/quellen.md (inkl. Link auf den Quelltext) und Stand-Datum in allen geänderten Skill-Dateien aktualisieren.
 
 ## Quelltexte (`quellen/`)
-- Ordner: `gesetz/`, `verordnungen/`, `richtlinien/`, `plaene/`, `qualifikationen/`, `vereinbarungen/` (Protokolle und Vereinbarungen mit der Abteilung).
+- Ordner: `gesetz/` (auch Auszüge aus Bundesgesetzen), `verordnungen/`, `richtlinien/`, `plaene/`, `qualifikationen/`, `vereinbarungen/` (Protokolle und Vereinbarungen mit der Abteilung), `fachpositionen/` (Positionspapiere der argeSODiT u. Ä.).
 - Einmalige Dokumente (z. B. Besprechungsprotokolle) tragen das Datum im Namen (`protokoll-…-JJJJ-MM-TT.md`), weil das Datum das Dokument bezeichnet und keine Fassung.
 - Nicht veröffentlichte Dokumente: nur als Markdown ohne Personennamen, kein PDF im Repo; im Dokumentkopf Originalname und Bezugsquelle angeben.
+- Öffentliche Dokumente ohne eigene Web-Ablage (seit 11.12.2026; z. B. Positionspapiere der argeSODiT, deren Verteilung Stefan freigibt): zusätzlich zum Markdown-Quelltext das Original als PDF im selben Ordner ablegen, gleicher Dateiname mit Endung `.pdf` (z. B. `fachpositionen/positionspapier-fachpflege-argesodit.pdf`). Namen bleiben im Quelltext. In references/quellen.md als „Original (PDF)“ verlinken: `https://github.com/sts-ibk/skill_behindertenhilfe_tirol/blob/main/quellen/…pdf`. Neue Fassung: PDF und Markdown ersetzen (Dateinamen bleiben). Wird das Dokument später im Web veröffentlicht, zusätzlich dorthin verlinken.
+- Gesetzesauszüge (nur einzelne Paragraphen, z. B. GuKG, ÄrzteG): nur die für den Skill relevanten Bestimmungen; im Dokumentkopf Auszug, Fassung je Paragraph und RIS-Link. Erzeugt aus den RIS-OGD-HTML-Dateien (Textblock ohne Vorleseteile `sr-only`), danach Vollständigkeitsprüfung (alle Wörter des RIS-Texts im Quelltext).
 - Dateinamen klein, ohne Umlaute und Leerzeichen, ohne Fassungsangabe (z. B. `leistungs-vo-anlage-09-tagesstruktur.md`); Fassung und Abrufdatum stehen im Dokumentkopf. So bleiben die Links stabil.
 - Neue Fassung: Inhalt derselben Datei ersetzen, nie eine neue Datei anlegen. Frühere Fassungen bleiben in der Git-Historie abrufbar; kein Archivordner nötig.
 - Erste Zeile jeder Datei: Hinweis „Quelltext zum Skill … · aus Word umgewandelt am … · Maßgeblich ist die Originalquelle“.
@@ -33,6 +35,10 @@ Stand: 10.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 ### Gesetz
 - ✔ TTHG (Quelltext: gesetz/tthg.md; alle Skill-Dateien)
 - ✔ Meldegesetz 1991, nur § 1 (Quelltext: gesetz/meldegesetz.md, aus dem RIS am 30.11.2026; quellen.md, Stand-Zeile SKILL.md). Glossar „Hauptwohnsitz, dauernder Aufenthalt“ ✔ (09.12.2026: § 1 Abs. 7, 8 MeldeG, § 4 Abs. 1 lit. c, § 26 Abs. 5, § 28 Abs. 3 TTHG, EB, Praxiswissen sts inkl. Kurzzeitunterbringung). Bezug zu §§ 34, 35 TTHG und häuslichem Umfeld (§ 3 lit. d) geprüft, bewusst nicht aufgenommen (09.12.2026). Hauptwohnsitz-Regeln der Richtlinien (Sucht, sozialpädiatrische Versorgung, Förderung) mit deren Einarbeitung
+
+- ✔ GuKG, Auszug §§ 3a, 3c, 5, 14, 15, 83, 83a (Quelltext: gesetz/gukg-auszug.md, aus dem RIS am 11.12.2026; pflege.md, glossar.md, qualifikationen.md, quellen.md). Anlass: Positionspapier Fachpflege
+- ✔ ÄrzteG 1998, Auszug §§ 3, 49 Abs. 3, 50a, 50b (Quelltext: gesetz/aerzteg-auszug.md, aus dem RIS am 11.12.2026; pflege.md, quellen.md)
+- ✖ Tiroler Sozialbetreuungsberufegesetz (TSBBG) und Art.-15a-Vereinbarung Sozialbetreuungsberufe: bewusst nur Verweis in quellen.md (Entscheidung Stefan, 11.12.2026)
 
 ### Verordnungen
 - ✔ Tarif- und Abrechnungs-Verordnung samt Anlage Tarife (Quelltext: verordnungen/tarif-vo.md, verordnungen/tarife.md; finanzierung.md, leistungskatalog.md). VBl. Tirol Nr. 62/2025 ändert nur § 5 (in Kraft 06.06.2025, im Quelltext enthalten); Anlage Tarife zuletzt VBl. Tirol Nr. 92/2024 = Stand verordnungen/tarife.md
@@ -55,6 +61,10 @@ Stand: 10.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ### Vereinbarungen mit der Abteilung
 - ✔ Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT, 20.03.2026 (Quelltext: vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md, aus PDF am 04.12.2026, Namen entfernt; betriebsbewilligung.md, finanzierung.md, glossar.md, SKILL.md). PDF nicht im Repo (nicht veröffentlicht). Offene Punkte laut Protokoll: Formulierung „planmäßig“ bei der Auflage zu unqualifiziertem Personal; Datenauswertung der Lebenshilfe Tirol zu Aufnahme-/Beendigungsanzeigen – bei Ergebnis nachtragen.
+
+### Positionspapiere (fachpositionen/)
+- ✔ Positionspapier argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“, V 3.0, 07.12.2023 (Quelltext: fachpositionen/positionspapier-fachpflege-argesodit.md, aus Word am 11.12.2026, mit Namen; neue Datei references/pflege.md, SKILL.md, glossar.md, qualifikationen.md, quellen.md). Öffentlich (Freigabe sts 11.12.2026), im Web nicht abgelegt (Suche 11.12.2026: argesodit.at/positionen, tirol.gv.at). V 3.0 dem Land zur Kenntnis gebracht, keine formelle Rückmeldung. Vorgaben sts: Abgrenzung nur Pflege im Rahmen der Behindertenhilfe; Tätigkeitslisten nur im Quelltext, bei Bezug Hinweis „Orientierung, ersetzt nicht die Beurteilung im Einzelfall“; Zitate mit den §§ des Papiers plus Hinweis auf geänderte Rechtslage (GuKG-Novelle BGBl. I Nr. 109/2024). PDF ◐ (wird nachgereicht)
+- ✖ Im Papier zitierte Ministeriumsschreiben (BMG 2009–BMSGPK 2020) und Arbeitshilfe Pflegedokumentation 2017: nicht vorhanden, in quellen.md als nicht berücksichtigt vermerkt
 
 ### Planungsdokumente
 - ✔ BEP Behindertenhilfe 2027–2031 (Quelltext: plaene/bep-behindertenhilfe-2027-2031.md; bep.md). Offizielle, vom Land versandte Fassung; Stand 09.12.2026 noch nicht im Web → Original-Link in quellen.md nachtragen, sobald veröffentlicht
@@ -120,6 +130,8 @@ Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-
 | Tarif- und Abrechnungs-Verordnung (nur Paragraphen; Anlage 1 Tarife nicht im RIS) | 20000728 | VBl. Tirol Nr. 62/2025 | verordnungen/tarif-vo.md | 23.11.2026 |
 | Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 23.11.2026 |
 | TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 23.11.2026 |
+| GuKG (Bundesrecht; nur §§ 3a, 3c, 5, 14, 15, 83, 83a je Paragraph prüfen) | 10011026 | §§ 3a, 5, 15, 83, 83a: BGBl. I Nr. 109/2024; § 3c: BGBl. I Nr. 59/2018; § 14: BGBl. I Nr. 75/2016 | gesetz/gukg-auszug.md | 11.12.2026 |
+| ÄrzteG 1998 (Bundesrecht; nur §§ 3, 49 [Abs. 3], 50a, 50b je Paragraph prüfen) | 10011138 | § 3: BGBl. I Nr. 21/2024; § 49: BGBl. I Nr. 65/2026; § 50a: BGBl. I Nr. 75/2016; § 50b: BGBl. I Nr. 108/2023 | gesetz/aerzteg-auszug.md | 11.12.2026 |
 
 Weitere Verordnungen erst aufnehmen, wenn sie im Skill berücksichtigt sind.
 
@@ -168,6 +180,8 @@ Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quellt
 - Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Förder, Sucht)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
+- PDF des Positionspapiers Fachpflege ablegen (fachpositionen/positionspapier-fachpflege-argesodit.pdf) und in quellen.md als „Original (PDF)“ verlinken
+- Ministeriumsschreiben zur Pflege im Behindertenbereich (v. a. BMGF 2016, BMSGPK 2020) – falls vorhanden, als Quelltexte aufnehmen
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Rückmeldungs-Mails (tthg.skill@gmail.com) prüfen und einarbeiten; Empfindlichkeit nach Erfahrung anpassen
 - Qualifikationsmatrix: Fn. 5 („PABI bei Aurea Next“) ist falsch, richtig PATH; korrigierte Fassung kommt (Stand 08.12.2026) → Quelltext neu erzeugen, qualifikationen.md prüfen
