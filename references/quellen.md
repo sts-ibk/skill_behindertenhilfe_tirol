@@ -70,6 +70,8 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 - Nutzer:innen-Vertretung Tirol, Seite des Landes Tirol (https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/nutzerinnen-vertretung-tirol/) und Pressemeldung des Landes zur Wahl 2024
 - ArGe ANiT, https://argeanit.ev.at/
 - AMB (Angehörige von Menschen mit Behinderungen), https://amb.ev.at/ (Vereinsregisterauszug 2022, Beiträge und Termine), abgerufen 09.12.2026
+- TIPSI (Tiroler Interessenverband für psychosoziale Inklusion), https://www.tipsi.at/ (Startseite), abgerufen 12.12.2026; Land Tirol, Presseaussendung zur Trialogischen Beratung, https://www.tirol.gv.at/presse/meldungen/meldung/trialogische-beratung-neue-und-einzigartige-form-der-psychosozialen-beratung/, abgerufen 12.12.2026; Beschreibung von TIPSI und HPE Tirol auch im BEP psychosoziale Versorgung → glossar.md
+- HPE Tirol (Hilfe für Angehörige psychisch Erkrankter), https://www.hpe.at/ → glossar.md
 - VertretungsNetz, https://www.vertretungsnetz.at/ (Erwachsenenvertretung; Angaben für Tirol laut Website der Landesvolksanwältin, „Wer hilft wie“) und https://vertretungsnetz.at/bewohnervertretung/ueber-uns/ (Bewohnervertretung); Meldepflicht fbM: Wissensstand LHT (sts), 08.12.2026
 - Land Tirol, Formulare des Fachbereichs Behindertenhilfe, https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/formulare/ (Antragsformulare), abgerufen 10.12.2026 → antragstellung.md
 - Volksanwaltschaft, Kommission 1 (OPCAT), https://volksanwaltschaft.gv.at/ (Folder „Nationaler Präventionsmechanismus“, Kommissionen)
