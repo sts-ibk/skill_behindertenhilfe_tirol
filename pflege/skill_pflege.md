@@ -125,6 +125,8 @@ Stand: 12.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ Wissensstand LHT (sts), 11.12.2026: Mindestsicherung zum stationären Satz nach SH-GG-Reform – TTHG-Kostenbeitrag aus Unterhalt bleibt, da Unterhaltsanspruch ohne gemeinsamen Haushalt Einkommen ist (§ 3 lit. i Z 3 TTHG); offen: Mindestsicherung als Einkommen nach TTHG, Minderung des Unterhalts (einkommen.md)
 - ✔ Wissensstand LHT (sts), 10.12.2026: Antragstellung (Einbringung, Stellungnahme der Dienstleisterin, Bindung an Dienstleisterin, Zustellung, Bescheid/Genehmigung, Leistungsbeginn vor Genehmigung, Schnupperscheck, Ablauf Kurzzeitunterbringung, Einbringung oft durch Dienstleisterin, Hinweis Rechtsschutz) → neue Datei references/antragstellung.md, glossar.md, finanzierung.md (Querverweis), SKILL.md (Referenzliste; Zitat Antragstellerin auf § 27 Abs. 1 korrigiert), quellen.md (inkl. Formularseite Land Tirol)
 
+- ✔ Wissensstand LHT (sts), 12.12.2026: Entschließung 83/24 von allen Landtagsparteien mitgetragen; Wortlaut aus dem BEP Behindertenhilfe reicht als Quelle (Entscheidung sts, amtliche Fundstelle im Landtagsportal nicht nötig) → un-brk.md, quellen.md
+
 ## Aktualisierung der RIS-Quellen
 
 Teil der Pflege. Betrifft nur Rechtsvorschriften im RIS (TTHG und Verordnungen, nur Paragraphen). Bei Verordnungen kann die Änderung auch im Boten für Tirol bzw. Verordnungsblatt (VBl. Tirol) statt im LGBl. kundgemacht sein. Anlagen zur TTHG-Leistungs-Verordnung, Richtlinien und BEP sind im RIS nicht als Text verfügbar und werden manuell gepflegt (erst nach Aufforderung); für die Anlagen zur Verordnung gibt es einen Fassungsabgleich (siehe unten).

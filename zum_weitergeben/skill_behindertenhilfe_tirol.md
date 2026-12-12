@@ -2026,6 +2026,7 @@ Abgerufen 08.12.2026, jeweils → glossar.md (Abschnitt Organisation):
 ### Wissensstand von Fachpersonen (keine Rechtsquellen)
 Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand [Organisation] ([Kürzel]), [Datum])“. Keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor.
 - Wissensstand LHT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung → glossar.md, finanzierung.md
+- Wissensstand LHT (sts), 12.12.2026: Entschließung des Tiroler Landtags 83/24 (BEP nach UN-BRK und UN-Leitlinien zur Deinstitutionalisierung) von allen Landtagsparteien mitgetragen; Persönliche Assistenz – vier Bedeutungsebenen unterscheiden → un-brk.md, glossar.md, SKILL.md
 - Wissensstand LHT (sts), 04.12.2026: Organisation der Abteilung (Fachbereich Behindertenhilfe) und der Bezirksverwaltungsbehörden, Rollen im Antrags- und Betriebsbewilligungsverfahren, argeSODiT als Interessenvertretung → glossar.md, betriebsbewilligung.md
 - Wissensstand LHT (sts), 08.12.2026: Leistungscodes – Ausnahme PABI/PATH (verschiedene Zielgruppen, getrennte Einrichtungen, Auflösung PABI), Auslegung des Zielgruppensatzes in Anlage 11, Zuordnung der Dienstleisterinnen zu PABI bzw. PATH → leistungskatalog.md, finanzierung.md, leistungsangebot.md, bep-psychosozial.md
 - Wissensstand LHT (sts), 08.12.2026: PN = Psychiatrische Nachsorge; MOHI bietet PN seit der Zeit nach 2023 an (Angebot auch auf https://www.mohi-tirol.at/de/unser-angebot/psychiatrische-nachsorge); Angaben des BEP psychosoziale Versorgung zu PN bestätigt, TAFIE (kleines PN-Angebot, Projekt IST, https://www.tafie.at/angebote/training) und Chwatal (Einpersonenunternehmen, Menschen mit Autismus) → leistungskatalog.md, leistungsangebot.md, dienstleisterinnen.md, bep-psychosozial.md
@@ -2130,7 +2131,11 @@ Stand: 12.12.2026. Quellen: UN-BRK Art. 3 und 19 (BGBl. III Nr. 155/2008 i. d. F
 - **Allgemeine Bemerkungen und Leitlinien des UN-Ausschusses:** maßgebliche Auslegung der UN-BRK durch das Vertragsorgan; keine Rechtsnorm, keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Deutsche Fassungen sind nichtamtlich.
 - **Abschließende Bemerkungen (Staatenprüfung):** Empfehlungen des UN-Ausschusses an Österreich; nicht verbindlich.
 - **Verhältnis zum TTHG:** Die UN-BRK ist Vorgabe und Herausforderung zugleich. Zwischen der Auslegung durch den UN-Ausschuss und der geltenden Rechtslage nach TTHG besteht ein Spannungsfeld (siehe unten). In Antworten beides getrennt darstellen: was das TTHG regelt (geltendes Recht) und was der UN-Ausschuss fordert (Auslegung, Zielrichtung). Keine eigene Bewertung, wer „recht hat“.
-- **Bezug im Land Tirol:** Entschließung des Tiroler Landtags vom 21.03.2024 (83/24): BEP Behindertenhilfe nach den Prinzipien der UN-BRK und unter besonderer Berücksichtigung der UN-Leitlinien zur Deinstitutionalisierung erstellen; eigene Expertise-Gruppe Deinstitutionalisierung (→ `references/bep.md`).
+- **Bezug im Land Tirol:** Entschließung des Tiroler Landtags vom 21.03.2024 (83/24) auf Antrag „Bedarfs- und Entwicklungsplan für die Behindertenhilfe des Landes Tirol deinstitutionalisieren“:
+
+  > Die Tiroler Landesregierung wird aufgefordert, den im Tiroler Teilhabegesetz verankerten Bedarfs- und Entwicklungsplan gemäß den Prinzipien der UN-Behindertenrechtskonvention und unter besonderer Berücksichtigung der UN-Leitlinien für Deinstitutionalisierung zu erstellen. Den Vorgaben der UN-Behindertenrechtskonvention entsprechend werden bei Planentwicklung und -erstellung Menschen mit Behinderungen bzw. deren Selbstvertretungsorganisationen einbezogen. Der Tiroler Monitoringausschuss zur Überwachung der Umsetzung der UN-Behindertenrechtskonvention soll den Prozess seiner Funktion gemäß begleiten.
+
+  Wortlaut nach dem BEP Behindertenhilfe (Einleitung); der Antrag wurde von allen Landtagsparteien mitgetragen (Wissensstand LHT (sts), 12.12.2026). Daraufhin eigene Expertise-Gruppe Deinstitutionalisierung im BEP (→ `references/bep.md`).
 
 ### Wortlaut (österreichische Fassung)
 
