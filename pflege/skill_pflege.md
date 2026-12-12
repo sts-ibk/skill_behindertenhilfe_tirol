@@ -106,6 +106,7 @@ Stand: 12.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ AMB – Angehörige von Menschen mit Behinderungen (amb.ev.at, abgerufen 09.12.2026; Hinweis auf AMB von sts) → glossar.md, Abschnitt Organisation; nur Kurzinfo. Offen: Verhältnis AMB – ArGe ANiT (Mitgliedschaft) bestätigen lassen; argeanit.ev.at war am 09.12.2026 nicht abrufbar
 - ✔ TIPSI und HPE Tirol (Hinweis auf TIPSI von sts, 12.12.2026; tipsi.at abgerufen 12.12.2026, Unterseite „Über uns“ nicht abrufbar; Beschreibung beider im BEP psychosoziale Versorgung, Kap. Angebote; Presseaussendung Land Tirol zur Trialogischen Beratung) → glossar.md, Abschnitt Organisation; nur Kurzinfo. Rechtsform und Sitz von TIPSI offen
 - ✔ Tiroler Monitoringausschuss (Hinweis sts, 12.12.2026: wichtige Institution, Website mit vielen rechtlichen Stellungnahmen) → glossar.md, quellen.md; Rechtsgrundlage §§ 79, 80 TGADG aus dem RIS (nur Metadaten/Wortlaut gelesen, kein Quelltext). Veröffentlichungsseite für Abrufe gesperrt (robots); Stellungnahmen nicht ausgewertet – bei Bedarf einzelne Stellungnahmen als Quelle aufnehmen
+- ✔ Öffentliche Sitzungen des Monitoringausschusses 2017 (Wohnen) und 2023 (UN-Leitlinien) nur verlinkt (Entscheidung sts, 12.12.2026); Wissensstand sts: Monitoringausschuss hat Deinstitutionalisierung nach Tirol gebracht → un-brk.md, quellen.md
 
 ### Erhebungen
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
