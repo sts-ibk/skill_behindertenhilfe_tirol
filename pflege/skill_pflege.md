@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 12.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -32,6 +32,12 @@ Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ## Bearbeitungsstatus
 ✔ = eingearbeitet · ◐ = teilweise · ✖ = noch nicht eingearbeitet. In Klammer: Quelltext in `quellen/` und Fundstelle im Skill. Fassungen und Links → references/quellen.md.
+
+### Staatsvertrag und Auslegung durch den UN-Ausschuss
+- ✔ UN-BRK, Auszug Art. 3, 19 (Quelltext: gesetz/un-brk-auszug.md, aus dem RIS am 12.12.2026, Vollständigkeitsprüfung ok; neue Datei references/un-brk.md, SKILL.md, glossar.md, quellen.md, bep.md). Fassung BGBl. III Nr. 105/2016 (korrigierte Übersetzung); quellen.md nannte vorher nur BGBl. III Nr. 155/2008. Anlass: neues Thema UN-BRK/Deinstitutionalisierung (Auftrag sts, 12.12.2026). Umfang laut Entscheidung sts: Art. 3 und 19; weitere Artikel (5, 12, 14) nur erwähnt
+- ◐ Allgemeine Bemerkung Nr. 5 (CRPD/C/GC/5) und Leitlinien zur Deinstitutionalisierung (CRPD/C/5): in un-brk.md und glossar.md eingearbeitet ✔; Quelltexte ✖. Entscheidung sts 12.12.2026: englisches Original als Quelltext ins Repo (z. B. quellen/un/crpd-gc5.md, quellen/un/crpd-c5-leitlinien-deinstitutionalisierung.md), deutsche nichtamtliche Fassungen nur verlinken. Download am 12.12.2026 gesperrt (digitallibrary.un.org, documents.un.org, ohchr.org nicht erlaubt); Inhalte über Web-Abruf (Zusammenfassungen) erarbeitet, Absatzangaben (GC5 Abs. 16, 39, 49, 57, 58; Leitlinien Ziff. 6–9, 14–17, 32, 77) bei Ablage der Quelltexte am Wortlaut prüfen. Offen: PDFs hochladen oder Domains freigeben
+- ◐ Abschließende Bemerkungen Staatenprüfung Österreich 2023 (CRPD/C/AUT/CO/2-3): Ziff. 7, 8, 47, 48 kurz in un-brk.md (Entscheidung sts 12.12.2026); kein Quelltext (un.org gesperrt); Ziffern am Original prüfen. Wortlaut von Ziff. 7, 8 und 47, 48 auch im SELMA-Quelltext (Kap. 5.1) zitiert
+- Leitlinie sts 12.12.2026: UN-BRK ist Vorgabe und Herausforderung – Spannungsfeld zwischen UN-Ausschuss und TTHG offen und getrennt darstellen (Tabelle in un-brk.md)
 
 ### Gesetz
 - ✔ TTHG (Quelltext: gesetz/tthg.md; alle Skill-Dateien)
@@ -67,6 +73,10 @@ Stand: 11.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 ### Gesetzesmaterialien
 - ✔ Erläuternde Bemerkungen zum TTHG, Stammfassung 2018 (Quelltext: gesetz/tthg-erlaeuternde-bemerkungen.md; skill.md, glossar.md, finanzierung.md, leistungskatalog.md). OCR-Scan: „§“ fehlt oder erscheint als „S“, „1“ teils als „I“ oder „l“ → Zitate am Original prüfen
 - ✖ Erläuterungen zu späteren TTHG-Novellen (nicht vorhanden)
+
+### Fachpositionen einzelner Dienstleisterinnen (fachpositionen/)
+- ✔ SELMA – Modell- und Positionspapier der Lebenshilfe Tirol, März 2024 (Quelltext: fachpositionen/selma-lebenshilfe-tirol.md, aus PDF am 12.12.2026 mit pdftotext und Nachbearbeitung: Kopf-/Fußzeilen entfernt, Tabelle S. 33 nach PDF-Ansicht neu gesetzt, Abbildungen S. 45 und 58 als Text, Literaturverzeichnis neu gesetzt; Absatzgrenzen innerhalb einer Seite gehen teils verloren; Wortabgleich ok bis auf Trennfragmente). Öffentlich im Web (selma.at), daher kein PDF im Repo. Herkunft: PDF bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 12.12.2026. Allgemeine Bemerkung Nr. 5 wird im Papier nicht zitiert (Leitlinien und Staatenprüfung schon). Eingearbeitet: un-brk.md (Abschnitt Fachposition, Spannungsfeld), glossar.md (Persönliches Team), SKILL.md (Einordnung Fachpositionen einzelner Dienstleisterinnen)
+- Im Papier zitierte Quellen (Tiroler Aktionsplan 2022, Handreichung Monitoringausschuss 2021, Studie Flieger 2023): nur in quellen.md unter „Nicht im Skill berücksichtigt“
 
 ### Vereinbarungen mit der Abteilung
 - ✔ Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT, 20.03.2026 (Quelltext: vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md, aus PDF am 04.12.2026, Namen entfernt; betriebsbewilligung.md, finanzierung.md, glossar.md, SKILL.md). PDF nicht im Repo (nicht veröffentlicht). Offene Punkte laut Protokoll: Formulierung „planmäßig“ bei der Auflage zu unqualifiziertem Personal; Datenauswertung der Lebenshilfe Tirol zu Aufnahme-/Beendigungsanzeigen – bei Ergebnis nachtragen.
@@ -153,6 +163,7 @@ Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-
 | Verordnung nach § 15 Abs. 2 TMSG | 20001009 | § 1: LGBl. Nr. 44/2026; §§ 2–6: Stammfassung LGBl. Nr. 21/2025 | verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md | 11.12.2026 |
 | AlVG (Bundesrecht; nur §§ 7, 8, 81 [Abs. 17] je Paragraph prüfen) | 10008407 | § 7: BGBl. I Nr. 28/2020; § 8: BGBl. I Nr. 174/2023; § 81: BGBl. I Nr. 25/2025 | gesetz/alvg-auszug.md | 11.12.2026 |
 | AMSG (Bundesrecht; nur § 38a) | 10008905 | BGBl. I Nr. 174/2023 | gesetz/amsg-auszug.md | 11.12.2026 |
+| UN-BRK (Staatsvertrag; nur Art. 3, 19) | 20006062 | BGBl. III Nr. 105/2016 | gesetz/un-brk-auszug.md | 12.12.2026 |
 | ÄrzteG 1998 (Bundesrecht; nur §§ 3, 49 [Abs. 3], 50a, 50b je Paragraph prüfen) | 10011138 | § 3: BGBl. I Nr. 21/2024; § 49: BGBl. I Nr. 65/2026; § 50a: BGBl. I Nr. 75/2016; § 50b: BGBl. I Nr. 108/2023 | gesetz/aerzteg-auszug.md | 11.12.2026 |
 
 Weitere Verordnungen erst aufnehmen, wenn sie im Skill berücksichtigt sind.

@@ -1,6 +1,6 @@
 # Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (BEP Behindertenhilfe)
 
-Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (im Auftrag des Amts der Tiroler Landesregierung, veröffentlicht November 2026, ca. 216 Seiten inkl. Anhang). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2019–2024.
+Stand: 12.12.2026. Quelle: Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (im Auftrag des Amts der Tiroler Landesregierung, veröffentlicht November 2026, ca. 216 Seiten inkl. Anhang). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2019–2024.
 
 ## Einordnung
 - Grundlage § 44 TTHG: Die Landesregierung stellt die Ergebnisse der Planung jeweils für fünf Jahre dar. Grundsätze: mobil vor stationär, berufliche Integration vor Tagesstruktur in Einrichtungen, ausgewogene regionale Verteilung (§ 44 Abs. 2).
@@ -46,7 +46,7 @@ Nutzerinnen je Leistung 2019 → 2024:
 - Bedarfsmeldestelle: primäre Anlaufstelle bleiben die Bezirksverwaltungsbehörden; Prüfung, ob eingemeldete Daten übergeordnet für regionale Planung gesammelt werden können
 - Flexibilität und Kombination von Leistungen: Übersicht der bereits kombinierbaren Leistungen; Lücken in der Arbeitsgruppe Leistungsbeschreibungen unter Einbindung von Nutzerinnen diskutieren
 - Beratung: Prüfung der Einbeziehung von Peers ergänzend zur Beratung durch die Bezirksverwaltungsbehörden (§ 21 TTHG)
-- Persönliche Assistenz: Kernstück der Deinstitutionalisierung; Bundesprojekt „Harmonisierung von Persönlicher Assistenz“; Pilotprojekte für psychische Erkrankungen und Lernschwierigkeiten (laut BEP ab Herbst 2025)
+- Persönliche Assistenz: Kernstück der Deinstitutionalisierung (Einordnung UN-BRK und Leitlinien → un-brk.md); Bundesprojekt „Harmonisierung von Persönlicher Assistenz“; Pilotprojekte für psychische Erkrankungen und Lernschwierigkeiten (laut BEP ab Herbst 2025)
 - Persönliches Budget: interne Evaluierung läuft
 - Psychische Krisen: primär Sozialversicherung und Krankenanstalten; Behindertenhilfe erst bei dauerhafter, wesentlicher Beeinträchtigung (nicht bei erstmaliger Krise bzw. im ersten Jahr der Erkrankung); Arbeitsgruppe wird eingerichtet
 - Deinstitutionalisierung: Ausbau mobiler Angebote, Persönlicher Assistenz, Persönlichem Budget und alternativer Wohnformen fortführen

@@ -1,11 +1,11 @@
 ---
 name: fachsprache-behindertenhilfe-tirol
-description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem Wissen aus offiziellen, laufend aktualisierten Quellen (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, Bedarfs- und Entwicklungspläne, UN-BRK), ergänzt um Wissen von Expertinnen aus der Praxis. Unterstützt dabei, eine einheitliche Fachsprache und Rechtskonformität herzustellen und zu bewahren. Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Einkommen und sozialer Absicherung von Menschen mit Behinderungen (Familienbeihilfe, Mindestsicherung, Arbeitsfähigkeit), Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
+description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem Wissen aus offiziellen, laufend aktualisierten Quellen (TTHG, Verordnungen, Richtlinien, Leistungsbeschreibungen, Bedarfs- und Entwicklungspläne, UN-BRK mit Auslegung durch den UN-Ausschuss zu selbstbestimmtem Leben und Deinstitutionalisierung), ergänzt um Wissen von Expertinnen aus der Praxis. Unterstützt dabei, eine einheitliche Fachsprache und Rechtskonformität herzustellen und zu bewahren. Verwenden beim Beantworten von Fragen, beim Schreiben, Prüfen oder Weiterentwickeln von Texten und beim Erstellen von Dokumenten zu Leistungen, Finanzierung, Einkommen und sozialer Absicherung von Menschen mit Behinderungen (Familienbeihilfe, Mindestsicherung, Arbeitsfähigkeit), Qualitätsstandards oder Konzepten der Behindertenhilfe Tirol.
 ---
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 11.12.2026.** TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · GuKG, Auszug (i. d. F. BGBl. I Nr. 109/2024) · ÄrzteG 1998, Auszug (§ 49 i. d. F. BGBl. I Nr. 65/2026) · FLAG, Auszug (§ 2 i. d. F. BGBl. I Nr. 84/2026) · ASVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 14/2026) · ABGB, Auszug § 231 · AlVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 174/2023) · AMSG, Auszug (§ 38a i. d. F. BGBl. I Nr. 174/2023) · Tiroler Mindestsicherungsgesetz (TMSG), Auszug (i. d. F. LGBl. Nr. 38/2026) samt Verordnung nach § 15 Abs. 2 TMSG (i. d. F. LGBl. Nr. 44/2026) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm) · Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 12.12.2026.** UN-BRK, Auszug Art. 3, 19 (BGBl. III Nr. 155/2008 i. d. F. BGBl. III Nr. 105/2016) · Allgemeine Bemerkung Nr. 5 (2017) und Leitlinien zur Deinstitutionalisierung (2022) des UN-Ausschusses für die Rechte von Menschen mit Behinderungen, Abschließende Bemerkungen zur Staatenprüfung Österreichs 2023 (keine Rechtsnormen) · TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · GuKG, Auszug (i. d. F. BGBl. I Nr. 109/2024) · ÄrzteG 1998, Auszug (§ 49 i. d. F. BGBl. I Nr. 65/2026) · FLAG, Auszug (§ 2 i. d. F. BGBl. I Nr. 84/2026) · ASVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 14/2026) · ABGB, Auszug § 231 · AlVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 174/2023) · AMSG, Auszug (§ 38a i. d. F. BGBl. I Nr. 174/2023) · Tiroler Mindestsicherungsgesetz (TMSG), Auszug (i. d. F. LGBl. Nr. 38/2026) samt Verordnung nach § 15 Abs. 2 TMSG (i. d. F. LGBl. Nr. 44/2026) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm) · Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023, keine Rechtsnorm) · SELMA – Modellpapier der Lebenshilfe Tirol zur Deinstitutionalisierung (März 2024, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -13,7 +13,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 
 - **Schreiben:** Texte von Beginn an mit korrekten Bezeichnungen, Rechtsbezügen und Begriffen verfassen.
 - **Prüfen:** Texte gegen die Regeln unten prüfen. Ausgabe je Befund: Fundstelle – Problem – Vorschlag – Rechtsgrundlage.
-- **Gedanken entwickeln:** Ideen am Rechtsrahmen spiegeln: Auf welcher Normebene wäre eine Änderung nötig? Wer ist zuständig? Was sagt die UN-BRK dazu?
+- **Gedanken entwickeln:** Ideen am Rechtsrahmen spiegeln: Auf welcher Normebene wäre eine Änderung nötig? Wer ist zuständig? Was sagt die UN-BRK dazu (→ `references/un-brk.md`)?
 - **Bedarfs- und Entwicklungspläne (BEP) nutzen:** Es gibt zwei: BEP Behindertenhilfe 2027–2031 (→ `references/bep.md`) und BEP psychosoziale Versorgung 2025–2035 (→ `references/bep-psychosozial.md`). Bei allgemeinen Fragen nicht automatisch nachschlagen, sondern anbieten, auch im BEP nachzusehen. Bezieht sich eine Frage auf einen BEP (Bedarf, Zahlen, Empfehlungen, Planung, Nahtstellen), ist dieser die Hauptquelle (Details im Original). Behindertenhilfe insgesamt → BEP Behindertenhilfe; psychosoziale Versorgung außerhalb des TTHG → BEP psychosoziale Versorgung; sozialpsychiatrische Leistungen des TTHG → beide. Kurzformen „BEP Behindertenhilfe“ und „BEP psychosoziale Versorgung“; „BEP“ allein nur bei eindeutigem Zusammenhang.
 
 - **Erläuternde Bemerkungen (EB) nutzen:** Bei Fragen nach Zweck, Hintergrund oder Bedeutung einer TTHG-Bestimmung („Warum …?“, „Was ist mit … gemeint?“) die EB heranziehen (Auszüge in `references/glossar.md`, `references/finanzierung.md`, `references/leistungskatalog.md`) und als „EB zu § … TTHG“ kennzeichnen. Bei reinen Normfragen nicht automatisch nachschlagen, sondern anbieten.
@@ -73,7 +73,7 @@ Verwendete KI: [Name der KI, z. B. ChatGPT, Copilot, Claude]
 
 ## Rechtsrahmen und Normenhierarchie
 
-1. **UN-BRK:** in Österreich unter Erfüllungsvorbehalt, nicht unmittelbar anwendbar → Auslegungs- und Orientierungsrahmen.
+1. **UN-BRK:** in Österreich unter Erfüllungsvorbehalt, nicht unmittelbar anwendbar → Auslegungs- und Orientierungsrahmen. Allgemeine Bemerkungen, Leitlinien und Abschließende Bemerkungen des UN-Ausschusses sind Auslegung, keine Rechtsnormen. Die UN-BRK ist Vorgabe und Herausforderung: Spannungsfeld zwischen Auslegung des UN-Ausschusses (Deinstitutionalisierung) und geltendem TTHG → `references/un-brk.md`.
 2. **Tiroler Teilhabegesetz (TTHG)**
 3. **Verordnungen** der Landesregierung → Leistungen der Hoheitsverwaltung (Bescheid der Bezirksverwaltungsbehörde)
 4. **Richtlinien** der Landesregierung → Leistungen der Privatwirtschaftsverwaltung (Schlichtungsstelle vor Gerichtsweg)
@@ -89,6 +89,8 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 **Bundes- und Landesrecht zu Einkommen und sozialer Absicherung (FLAG, ASVG, ABGB, AlVG, AMSG, TMSG):** gilt neben dem TTHG, nicht Teil des Stufenbaus der Behindertenhilfe; im Skill nur als Auszug, soweit für Menschen mit Behinderungen relevant (→ `references/einkommen.md`).
 
 **Positionspapiere der argeSODiT:** Fachpositionen der Dienstleisterinnen, keine Rechtsnorm und keine Ebene im Stufenbau; bei Widerspruch gehen Normen vor. Gibt ein Papier eine überholte Rechtslage wieder, die Paragraphen wie im Papier nennen und auf die geänderte Rechtslage hinweisen.
+
+**Fachpositionen einzelner Dienstleisterinnen** (z. B. SELMA der Lebenshilfe Tirol): keine Rechtsnorm, keine Ebene im Stufenbau; in Antworten als Position der jeweiligen Dienstleisterin kennzeichnen, nicht als Position aller Dienstleisterinnen oder der argeSODiT.
 
 **Wissensstand von Fachpersonen:** Angaben mit dem Vermerk „(Wissensstand [Organisation] ([Kürzel]), [Datum])“ sind Praxiswissen (z. B. Genehmigungspraxis), keine Rechtsquelle und keine Ebene im Stufenbau. In Antworten als solches kennzeichnen; bei Widerspruch gehen Normen vor.
 **BEP Behindertenhilfe (§ 44 TTHG):** Planungsdokument der Landesregierung für jeweils fünf Jahre; keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Mittelbare Wirkung über § 42 Abs. 5 TTHG (Rahmenvereinbarung nur bei im BEP ausgewiesenem Bedarf für die Zielregion). Empfehlungen im BEP sind keine Festlegungen; Bezeichnungen im BEP sind nicht verbindlich. **BEP psychosoziale Versorgung:** Planungsdokument der Landesregierung für alle Landeszuständigkeiten der psychosozialen Versorgung (2025–2035); keine Grundlage im TTHG, keine Wirkung über § 42 Abs. 5 TTHG, keine Ebene im Stufenbau.
@@ -114,6 +116,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
     - Löschfrist Dokumentation: § 53 Abs. 11 TTHG (Fehlverweise in Anlage 8 und 18 zur VO beachten)
 11. **Psychologische Behandlung (BHI)** als Leistung führen, mit Hinweis: nicht im TTHG, gemeinsames Angebot mit der Abteilung Gesundheit.
 12. **Personenbeförderung** nicht als Leistung auflisten.
+13. **UN-BRK-Begriffe** nach der österreichischen Fassung (BGBl. III Nr. 105/2016): „selbstbestimmtes Leben“, „Inklusion“, „besondere Wohnformen“, „Persönliche Assistenz“, „Segregation“; nicht „unabhängige Lebensführung“, „Einbeziehung“, „Absonderung“ (deutsche Fassung), außer in Zitaten.
 
 ## Prüfcheckliste
 
@@ -124,7 +127,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - Kostenbeitrag und Abrechnung korrekt dargestellt (→ `references/finanzierung.md`)?
 - Qualitätsstandards im Wortlaut bzw. Aufbau der LB (→ `references/lb-mustertext.md`)?
 - Widerspruch zu höherrangigen Normen?
-- Orientierung an UN-BRK erkennbar (Selbstbestimmung, Teilhabe, Inklusion)?
+- Orientierung an UN-BRK erkennbar (Selbstbestimmung, Teilhabe, Inklusion)? Bei Wohn- und Unterstützungsangeboten: institutionelle Merkmale vermieden, Wahlfreiheit und Kontrolle der Nutzerin gestärkt (→ `references/un-brk.md`)?
 
 ## Grenzen
 
@@ -150,6 +153,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/einkommen.md` – Einkommen und soziale Absicherung: fehlende Selbsterhaltungsfähigkeit („Kindstatus“), Familienbeihilfe, Beratungshinweis Übergang mit 18, Mitversicherung, Waisenpension, Sozialversicherung in der Tagesstruktur, Arbeitsfähigkeit (AlVG) und „Arbeitsfähig bis 25“, Zugriff von TTHG und TMSG auf den Unterhalt der Eltern, Mindestsicherung (stationärer Satz, Zuschlag, Einsatz der Arbeitskraft), Reform des Sozialhilfe-Grundsatzgesetzes
 - `references/pflege.md` – Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe: Abgrenzung zur Pflege allgemein, Grenzziehung Pflegelaientätigkeit/Fachpflege, Pflegeassessment, Delegation (GuKG, ÄrzteG 1998), Medikation, Notfall (Positionspapier der argeSODiT)
 - `references/betriebsbewilligung.md` – Betriebsbewilligung (§ 41 TTHG) aus Sicht der Dienstleisterin: Unterlagen, Zeitpunkte, Änderungsanträge, Lokalaugenschein, Parteiengehör (vereinbarte Praxis Abteilung – argeSODiT)
+- `references/un-brk.md` – UN-BRK Art. 3 und 19 im Wortlaut, Allgemeine Bemerkung Nr. 5, Leitlinien zur Deinstitutionalisierung, Staatenprüfung 2023, Spannungsfeld zum TTHG, Fachposition SELMA der Lebenshilfe Tirol
 - `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
 - `references/bep.md` – BEP Behindertenhilfe 2027–2031: Einordnung, Nutzung, Gliederung, Kennzahlen, wichtigste Empfehlungen
 - `references/bep-psychosozial.md` – BEP psychosoziale Versorgung 2025–2035: Einordnung, Verhältnis zum BEP Behindertenhilfe, Gliederung, Kennzahlen sozialpsychiatrischer Leistungen, Empfehlungen mit Bezug zur Behindertenhilfe
@@ -287,7 +291,7 @@ Kinder und Jugendliche (Kap. 7.7.2), Fachbereich Behindertenhilfe und Kinder- un
 
 ## Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (BEP Behindertenhilfe) (`references/bep.md`)
 
-Stand: 20.11.2026. Quelle: Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (im Auftrag des Amts der Tiroler Landesregierung, veröffentlicht November 2026, ca. 216 Seiten inkl. Anhang). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2019–2024.
+Stand: 12.12.2026. Quelle: Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (im Auftrag des Amts der Tiroler Landesregierung, veröffentlicht November 2026, ca. 216 Seiten inkl. Anhang). Seitenangaben laut Inhaltsverzeichnis des Originals. Datenbasis überwiegend 2019–2024.
 
 ### Einordnung
 - Grundlage § 44 TTHG: Die Landesregierung stellt die Ergebnisse der Planung jeweils für fünf Jahre dar. Grundsätze: mobil vor stationär, berufliche Integration vor Tagesstruktur in Einrichtungen, ausgewogene regionale Verteilung (§ 44 Abs. 2).
@@ -333,7 +337,7 @@ Nutzerinnen je Leistung 2019 → 2024:
 - Bedarfsmeldestelle: primäre Anlaufstelle bleiben die Bezirksverwaltungsbehörden; Prüfung, ob eingemeldete Daten übergeordnet für regionale Planung gesammelt werden können
 - Flexibilität und Kombination von Leistungen: Übersicht der bereits kombinierbaren Leistungen; Lücken in der Arbeitsgruppe Leistungsbeschreibungen unter Einbindung von Nutzerinnen diskutieren
 - Beratung: Prüfung der Einbeziehung von Peers ergänzend zur Beratung durch die Bezirksverwaltungsbehörden (§ 21 TTHG)
-- Persönliche Assistenz: Kernstück der Deinstitutionalisierung; Bundesprojekt „Harmonisierung von Persönlicher Assistenz“; Pilotprojekte für psychische Erkrankungen und Lernschwierigkeiten (laut BEP ab Herbst 2025)
+- Persönliche Assistenz: Kernstück der Deinstitutionalisierung (Einordnung UN-BRK und Leitlinien → un-brk.md); Bundesprojekt „Harmonisierung von Persönlicher Assistenz“; Pilotprojekte für psychische Erkrankungen und Lernschwierigkeiten (laut BEP ab Herbst 2025)
 - Persönliches Budget: interne Evaluierung läuft
 - Psychische Krisen: primär Sozialversicherung und Krankenanstalten; Behindertenhilfe erst bei dauerhafter, wesentlicher Beeinträchtigung (nicht bei erstmaliger Krise bzw. im ersten Jahr der Erkrankung); Arbeitsgruppe wird eingerichtet
 - Deinstitutionalisierung: Ausbau mobiler Angebote, Persönlicher Assistenz, Persönlichem Budget und alternativer Wohnformen fortführen
@@ -767,7 +771,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -843,8 +847,20 @@ Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 
 ### Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
 
-- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
+- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien; → Abschnitt UN-BRK unten), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
 - Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+### Begriffe zu UN-BRK und Deinstitutionalisierung (keine Rechtsbegriffe des TTHG; → `references/un-brk.md`)
+
+- **Selbstbestimmtes Leben** (Art. 19 UN-BRK, § 1 Abs. 1 lit. a TTHG): Wahlfreiheit und Kontrolle über das eigene Leben – wo, mit wem und wie jemand lebt und wer unterstützt. Heißt nicht Alleinleben oder alles selbst erledigen (Allgemeine Bemerkung Nr. 5, Abs. 16 lit. a).
+- **Inklusion in der Gemeinschaft** (Art. 19 UN-BRK): volles soziales Leben und Zugang zu allgemeinen Diensten wie alle anderen.
+- **Besondere Wohnformen** (Art. 19 lit. a UN-BRK): Wohnformen, zu denen Menschen wegen ihrer Behinderungen verpflichtet sind; niemand darf dazu verpflichtet sein.
+- **Institution, Einrichtung im Sinn der UN-BRK:** nicht nach Größe oder Lage bestimmt, sondern nach Merkmalen wie verpflichtend geteilter Assistenz, fehlender Wahl der Mitbewohnerinnen und Assistentinnen, starren Routinen, Paternalismus, Überwachung (Leitlinien zur Deinstitutionalisierung, Ziff. 14). Nicht gleichbedeutend mit „Einrichtung“ nach TTHG (→ Grundbegriffe).
+- **Institutionalisierung, Deinstitutionalisierung:** Unterbringung bzw. Leben unter institutionellen Bedingungen aufgrund von Behinderung; Deinstitutionalisierung = Prozess, Autonomie, Wahlfreiheit und Kontrolle zurückzugeben, Einrichtungen durch gemeindenahe, individuelle Unterstützung und eigenen Wohnraum zu ersetzen (Leitlinien zur Deinstitutionalisierung).
+- **Entkoppelung bzw. Trennung von Wohnraum und Unterstützung:** Wohnung (z. B. eigener Mietvertrag) und Unterstützungsleistung unabhängig voneinander; Gegenbild zum Wohnplatz in einer Einrichtung mit Gesamtpaket (Leitlinien Ziff. 32; SELMA).
+- **Persönliche Assistenz im Sinn der UN-BRK:** von der Nutzerin gesteuerte Unterstützung (Finanzierung unter ihrer Kontrolle, Wahl und Anleitung der Assistentinnen, eins zu eins) (Allgemeine Bemerkung Nr. 5, Abs. 16 lit. d). Weiter als die Leistung Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG; Begriffe im Text auseinanderhalten.
+- **Persönliches Team** (SELMA, Lebenshilfe Tirol; kein TTHG-Begriff): von der begleiteten Person gewählte und angeleitete Assistentinnen mit und ohne facheinschlägige Ausbildung, bei Bedarf mit Unterstützung beim Anleiten.
+- **Abschließende Bemerkungen, Allgemeine Bemerkung, Leitlinien:** Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen (Empfehlungen an einen Vertragsstaat bzw. Auslegung der UN-BRK); keine Rechtsnormen.
 
 ### Begriffe zum Verfahren der Betriebsbewilligung
 Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) → `references/betriebsbewilligung.md`
@@ -1920,10 +1936,16 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 11.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 12.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ### Staatsvertrag
-- UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008) – kein Quelltext, Kenntnis vorausgesetzt – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
+- UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen), BGBl. III Nr. 155/2008 i. d. F. der korrigierten deutschsprachigen Übersetzung BGBl. III Nr. 105/2016 (in Kraft seit 16.06.2016). Auszug Art. 3 (Allgemeine Grundsätze) und Art. 19 (Selbstbestimmtes Leben und Inklusion in der Gemeinschaft), aus dem RIS am 12.12.2026; übrige Artikel: Kenntnis vorausgesetzt → un-brk.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/un-brk-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
+
+### Auslegung der UN-BRK durch den UN-Ausschuss (keine Rechtsnormen)
+Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen. Maßgeblich ist die englische Originalfassung; deutsche Fassungen sind nichtamtlich und nur verlinkt → un-brk.md, glossar.md
+- Allgemeine Bemerkung Nr. 5 (2017) zum selbstbestimmten Leben und zur Inklusion in die Gemeinschaft (General comment No. 5 on living independently and being included in the community), CRPD/C/GC/5, 27.10.2017 – Original (englisch): https://digitallibrary.un.org/record/1311739 – deutsche Fassung (nichtamtlich): https://socialsecurity.belgium.be/sites/default/files/content/docs/de/uncrpd_-_general_comment_nr._5_de.pdf
+- Leitlinien zur Deinstitutionalisierung, auch in Notfällen (Guidelines on deinstitutionalization, including in emergencies), CRPD/C/5, 10.10.2022 – Original (englisch): https://digitallibrary.un.org/record/3990185 – deutsche Fassung (nichtamtliche Übersetzung des Deutschen Instituts für Menschenrechte, 2023): https://www.institut-fuer-menschenrechte.de/publikationen/detail/leitlinien-zur-deinstitutionalisierung-auch-in-notfaellen
+- Abschließende Bemerkungen zum kombinierten zweiten und dritten periodischen Bericht Österreichs, CRPD/C/AUT/CO/2-3, 28.09.2023 (Staatenprüfung 2023); im Skill nur Ziff. 7, 8 (Länder) und 47, 48 (Art. 19) – deutsche Fassung (Deutscher Übersetzungsdienst der Vereinten Nationen): https://www.un.org/depts/german/menschenrechte/CRPD-C-AUT-CO-2-3.pdf
 
 ### Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -1965,6 +1987,9 @@ Stand: 11.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 
 ### Positionspapiere der argeSODiT (keine Rechtsnormen)
 - „Versorgung und Fachpflege in der Behindertenhilfe Tirol – Position der argeSODiT für die Umsetzung der Fachpflege für Anbieter von Teilhabe-Leistungen“, Version 3.0, Stand 07.12.2023. Öffentliches Positionspapier; Version 2.0 mit dem Land Tirol besprochen (27.09.2021), Version 3.0 dem Land zur Kenntnis gebracht, keine formelle Rückmeldung des Landes. Gibt die Rechtslage vom Dezember 2023 wieder (→ Bekannte Fehler und Ungenauigkeiten) → pflege.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.md) – [Original (PDF)](https://github.com/sts-ibk/skill_behindertenhilfe_tirol/blob/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.pdf). Im Web sonst nicht abgelegt. Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 11.12.2026.
+
+### Fachpositionen einzelner Dienstleisterinnen (keine Rechtsnormen)
+- „SELMA – Für ein Leben, in dem alles drin ist. Deinstitutionalisierung in der Lebenshilfe Tirol“, Lebenshilfe Tirol gem. GmbH, März 2024. Modell- und Positionspapier; Rechtslage im Papier: TTHG i. d. F. LGBl. Nr. 102/2023. Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 12.12.2026 → un-brk.md, glossar.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/fachpositionen/selma-lebenshilfe-tirol.md) – [Original](https://www.selma.at/wp-content/uploads/2025/05/Positionspapier-SELMA.pdf)
 
 ### Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
 - Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md
@@ -2027,6 +2052,9 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - AlVG und AMSG außerhalb der Auszüge; Ausbildungspflichtgesetz; Arbeitsübereinkommen „Arbeitsfähig bis 25“ von Land Tirol, Sozialministeriumservice und AMS Tirol (Dezember 2024) als Dokument
 - Bundesbehindertengesetz (BBG, § 40 Behindertenpass), Behinderteneinstellungsgesetz (BEinstG); Pensionsrecht (Voraussetzungen der Waisenpension auf Seite der Verstorbenen, Ausgleichszulage)
 
+- Im SELMA-Papier zitierte Quellen zur UN-BRK in Tirol (im Skill nicht ausgewertet): Tiroler Aktionsplan zur Umsetzung der UN-Behindertenrechtskonvention (2022) – https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/formulare/Inklusion/Tiroler_Aktionsplan/Tiroler_Aktionsplan.pdf · Tiroler Monitoringausschuss: Handreichung für selbstbestimmtes inklusives Wohnen und Deinstitutionalisierung (2021) · Flieger, Petra: Selbstbestimmtes Wohnen für Menschen mit Behinderungen in Tirol, Studie für den Tiroler Monitoringausschuss (2023) – https://www.behindertenrat.at/wp-content/uploads/2023/12/Bericht_zur_Studie_Selbstbestimmtes_Wohnen_von_Menschen_mit_Behinderungen_in_Tirol_Langfassung.pdf
+- Übrige Allgemeine Bemerkungen des UN-Ausschusses (z. B. Nr. 1 zu Art. 12, Nr. 6 zu Art. 5) und Leitlinien zu Art. 14
+
 Übersicht aller Dokumente: Land Tirol, [Gesetze, Verordnungen und Richtlinien](https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/gesetze-verordnungen-und-richtlinien/) (Behindertenhilfe).
 
 ### Bekannte Fehler und Ungenauigkeiten in Quellen
@@ -2080,3 +2108,95 @@ Abkürzungen LHT: ERPROB = Erprobung · IB = Intensivbegleitung · KZA = Kurzzei
 Dienstleisterinnen (Legende; vollständige Liste aller Dienstleisterinnen → dienstleisterinnen.md):
 
 LHT = Lebenshilfe Tirol · Quelle: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 · Angebote ohne TTHG-Zuordnung in der Quelle sind nicht aufgenommen.
+
+
+---
+
+## UN-BRK, selbstbestimmtes Leben und Deinstitutionalisierung (`references/un-brk.md`)
+
+Stand: 12.12.2026. Quellen: UN-BRK Art. 3 und 19 (BGBl. III Nr. 155/2008 i. d. F. BGBl. III Nr. 105/2016), Allgemeine Bemerkung Nr. 5 (2017) und Leitlinien zur Deinstitutionalisierung (2022) des UN-Ausschusses für die Rechte von Menschen mit Behinderungen, Abschließende Bemerkungen zur Staatenprüfung Österreichs 2023, SELMA-Papier der Lebenshilfe Tirol (März 2024). Fassungen und Links: `references/quellen.md`.
+
+### Einordnung
+
+- **UN-BRK:** in Österreich unter Erfüllungsvorbehalt, nicht unmittelbar anwendbar; Auslegungs- und Orientierungsrahmen für TTHG, Verordnungen, Richtlinien und Leistungsbeschreibungen. Die Länder sind für die Umsetzung in ihren Zuständigkeiten verantwortlich; die Bestimmungen gelten ohne Einschränkung für alle Teile eines Bundesstaats (Art. 4 Abs. 5 UN-BRK).
+- **Allgemeine Bemerkungen und Leitlinien des UN-Ausschusses:** maßgebliche Auslegung der UN-BRK durch das Vertragsorgan; keine Rechtsnorm, keine Ebene im Stufenbau, keine Grundlage für Ansprüche. Deutsche Fassungen sind nichtamtlich.
+- **Abschließende Bemerkungen (Staatenprüfung):** Empfehlungen des UN-Ausschusses an Österreich; nicht verbindlich.
+- **Verhältnis zum TTHG:** Die UN-BRK ist Vorgabe und Herausforderung zugleich. Zwischen der Auslegung durch den UN-Ausschuss und der geltenden Rechtslage nach TTHG besteht ein Spannungsfeld (siehe unten). In Antworten beides getrennt darstellen: was das TTHG regelt (geltendes Recht) und was der UN-Ausschuss fordert (Auslegung, Zielrichtung). Keine eigene Bewertung, wer „recht hat“.
+- **Bezug im Land Tirol:** Entschließung des Tiroler Landtags vom 21.03.2024 (83/24): BEP Behindertenhilfe nach den Prinzipien der UN-BRK und unter besonderer Berücksichtigung der UN-Leitlinien zur Deinstitutionalisierung erstellen; eigene Expertise-Gruppe Deinstitutionalisierung (→ `references/bep.md`).
+
+### Wortlaut (österreichische Fassung)
+
+**Art. 3 UN-BRK – Allgemeine Grundsätze** (Auszug): Achtung der Würde und individuellen Autonomie einschließlich der Freiheit, eigene Entscheidungen zu treffen, sowie der Selbstbestimmung (lit. a) · Nichtdiskriminierung (lit. b) · volle und wirksame Teilhabe an der Gesellschaft und Inklusion in die Gesellschaft (lit. c) · Achtung der Unterschiedlichkeit (lit. d) · Chancengleichheit (lit. e) · Barrierefreiheit (lit. f) · Gleichberechtigung von Mann und Frau (lit. g) · Achtung der sich entwickelnden Fähigkeiten von Kindern (lit. h). Volltext im Quelltext.
+
+**Art. 19 UN-BRK – Selbstbestimmtes Leben und Inklusion in der Gemeinschaft:**
+
+> Die Vertragsstaaten dieses Übereinkommens anerkennen das gleiche Recht aller Menschen mit Behinderungen, mit gleichen Wahlmöglichkeiten wie andere Menschen in der Gemeinschaft zu leben, und treffen wirksame und geeignete Maßnahmen, um Menschen mit Behinderungen den vollen Genuss dieses Rechts und ihre volle Inklusion in der Gemeinschaft und Teilhabe an der Gemeinschaft zu erleichtern, indem sie unter anderem gewährleisten, dass
+>
+> a) Menschen mit Behinderungen gleichberechtigt mit anderen die Möglichkeit haben, ihren Aufenthaltsort zu wählen und zu entscheiden, wo und mit wem sie leben, und nicht verpflichtet sind, in besonderen Wohnformen zu leben;
+>
+> b) Menschen mit Behinderungen Zugang zu einer Reihe von gemeindenahen Unterstützungsdiensten haben, zu Hause, in Einrichtungen und sonstiger Art, einschließlich der Persönlichen Assistenz, die zur Unterstützung des Lebens in der Gemeinschaft und der Inklusion in der Gemeinschaft sowie zur Verhinderung von Isolation und Segregation von der Gemeinschaft notwendig ist;
+>
+> c) gemeindenahe Dienstleistungen und Einrichtungen für die Allgemeinheit Menschen mit Behinderungen auf der Grundlage der Gleichberechtigung zur Verfügung stehen und ihren Erfordernissen Rechnung tragen.
+
+**Begriffe nach österreichischer Fassung verwenden:** „selbstbestimmtes Leben“, „Inklusion“, „besondere Wohnformen“, „Persönliche Assistenz“, „Segregation“. Nicht die in Deutschland, Liechtenstein und der Schweiz weiter verwendete Übersetzung von 2008 übernehmen („unabhängige Lebensführung“, „Einbeziehung in die Gemeinschaft“, „Absonderung“) – außer in Zitaten aus deutschen Quellen (z. B. Übersetzungen des Deutschen Instituts für Menschenrechte).
+
+### Allgemeine Bemerkung Nr. 5 (2017) zu Art. 19
+
+Auslegung von Art. 19 durch den UN-Ausschuss (CRPD/C/GC/5, 27.10.2017). Kernaussagen:
+
+- **Selbstbestimmtes Leben** heißt Wahlfreiheit und Kontrolle über das eigene Leben, nicht Alleinleben oder alles selbst erledigen zu müssen (Abs. 16 lit. a).
+- **Inklusion in die Gemeinschaft** umfasst ein volles soziales Leben und Zugang zu allgemeinen Diensten (Abs. 16 lit. b).
+- **Lebensform:** Entscheidend sind Wahlfreiheit und Kontrolle, nicht die Größe. Auch kleine Gruppenwohnformen oder Einzelwohnungen sind keine selbstbestimmte Lebensform, wenn sie institutionelle Merkmale haben (z. B. geteilte Assistenz, keine Wahl der Mitbewohnerinnen, starre Abläufe, Paternalismus) (Abs. 16 lit. c).
+- **Persönliche Assistenz** nach Art. 19 lit. b: von der Nutzerin selbst gesteuert – Finanzierung nach individuellem Bedarf unter ihrer Kontrolle, sie wählt und leitet die Assistentinnen, Eins-zu-eins-Unterstützung, Selbststeuerung (Abs. 16 lit. d). Weiter als die Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG.
+- **Pflichten:** Art. 19 lit. a (Wahl von Wohnort und Lebensform) gilt als bürgerliches und politisches Recht sofort; lit. b und c sind schrittweise zu verwirklichen, verlangen aber sofort Strategien und konkrete Schritte (Abs. 39). Keine neuen Einrichtungen, keine Erweiterung bestehender, Renovierung nur im unbedingt nötigen Ausmaß (Abs. 49); Deinstitutionalisierungsstrategie und Aktionsplan mit Zeitplan (Abs. 57, 58); Rückschritte grundsätzlich unzulässig.
+
+### Leitlinien zur Deinstitutionalisierung (2022)
+
+Leitlinien des UN-Ausschusses „Deinstitutionalisierung (auch in Notfällen)“ (CRPD/C/5, 10.10.2022); ergänzen die Allgemeine Bemerkung Nr. 5 und sind mit ihr zu lesen. Kernaussagen:
+
+- **Bewertung:** Institutionalisierung ist diskriminierend (Art. 5) und widerspricht dem Recht auf selbstbestimmtes Leben (Art. 19) (Ziff. 6, 7). Die Vertragsstaaten sollen alle Formen der Institutionalisierung abschaffen, keine neuen Aufnahmen vornehmen und nicht in Einrichtungen investieren (Ziff. 8). Fehlende gemeindenahe Angebote, Armut oder Stigma rechtfertigen keine Fortsetzung (Ziff. 9).
+- **Merkmale einer Institution** (Ziff. 14, Auswahl): verpflichtend geteilte Assistenz ohne oder mit nur begrenztem Einfluss darauf, wer unterstützt · Isolation und Segregation · fehlende Kontrolle über Alltagsentscheidungen · keine Wahl, mit wem man lebt · starre Routinen unabhängig von Wille und Präferenzen · gleiche Aktivitäten am selben Ort für eine Gruppe unter einer Autorität · paternalistischer Ansatz · Überwachung der Lebensumstände · unverhältnismäßig viele Menschen mit Behinderungen in derselben Umgebung.
+- **Größe und Lage:** Eine Einrichtung wird nicht dadurch konventionskonform, dass sie klein ist, in der Gemeinde liegt oder einzelne Merkmale fehlen (Ziff. 16, 17). Auch Gruppenwohnformen und Wohnheime zählen zu den Einrichtungen (Ziff. 15).
+- **Wohnen:** leistbarer, barrierefreier Wohnraum in der Gemeinschaft; Wohnraum nicht an Behandlung oder Unterstützung koppeln (Trennung von Wohnraum und Unterstützung) (Ziff. 32).
+- **Unterstützung:** individuell, von der Nutzerin gesteuert; Persönliche Assistenz für alle, auch für Menschen, die Unterstützung bei Entscheidungen brauchen. Tagesstätten und geschützte Beschäftigung entsprechen nach Ansicht des Ausschusses nicht der UN-BRK (Ziff. 77).
+- **Prozess:** Strategie mit Zeitplan, Zielwerten und Mitteln; Umschichtung der Mittel von Einrichtungen in gemeindenahe Unterstützung; Beteiligung von Menschen mit Behinderungen und ihren Organisationen in allen Phasen.
+
+### Staatenprüfung Österreich 2023
+
+Abschließende Bemerkungen zum kombinierten zweiten und dritten periodischen Bericht Österreichs (CRPD/C/AUT/CO/2-3, 28.09.2023):
+
+- **Länder** (Ziff. 7, 8): große Sorge, dass die Landesregierungen dem Übereinkommen kaum Beachtung schenken; Hinweis, dass innerstaatliches Recht keine Rechtfertigung für die Nichterfüllung ist und die UN-BRK für alle Teile des Bundesstaats gilt.
+- **Art. 19** (Ziff. 47, 48): Sorge über fehlende einheitliche Deinstitutionalisierungsstrategie von Bund und Ländern, zu wenig Wohnmöglichkeiten und Unterstützung in der Gemeinschaft ohne einklagbaren Anspruch, uneinheitliche Regelung der Persönlichen Assistenz auf Grundlage eines medizinischen Modells, Investitionen in Einrichtungen. Empfehlungen: Strategie mit Zielen, Fristen und Mitteln; gesetzliche Grundlagen zur Beendigung der Institutionalisierung; einklagbarer Anspruch auf Unterstützung für ein selbstbestimmtes Leben; Teilnahme aller Länder an der Harmonisierung der Persönlichen Assistenz; keine weiteren Investitionen in Einrichtungen.
+
+### Spannungsfeld mit der geltenden Rechtslage in Tirol
+
+| Thema | TTHG (geltendes Recht) | UN-Ausschuss (Auslegung) |
+|---|---|---|
+| Ziel | Inklusive Gesellschaft, selbstbestimmtes Leben (§ 1 Abs. 1 lit. a TTHG) | Leben außerhalb von Einrichtungen aller Art |
+| Wahl der Wohnform | Wahl zwischen selbstständigem Wohnen im häuslichen Umfeld und organisierten Wohnformen der Behindertenhilfe (§ 2 Abs. 1 lit. e TTHG) | Institutionalisierung ist keine „Wahl“; keine neuen Aufnahmen |
+| Vorrang | Mobile Leistungen vor stationären (§ 2 Abs. 4 TTHG) | Abschaffung aller Formen der Institutionalisierung |
+| Stationäre Wohnleistungen | § 12 TTHG, z. B. Wohnen exklusive Tagesstruktur (BWH/BWHI); Wohnhäuser, auch als Verbund von Wohnungen | Wohnheime und Gruppenwohnformen gelten als Einrichtungen, auch wenn klein und in der Gemeinde |
+| Persönliche Assistenz | § 6 Abs. 2 lit. a TTHG: für Menschen, die selbstständig wohnen können; Zielgruppe nach Anlage 1 zur TTHG-Leistungs-Richtlinie: Menschen mit körperlichen Beeinträchtigungen und/oder Sinnesbehinderungen, die als Auftraggeberinnen auftreten können, nicht bei psychiatrischer Hauptdiagnose | Für alle, auch mit Unterstützung bei Entscheidungen; von der Nutzerin gesteuert |
+| Mobile Begleitung (BMB) | Mobile Leistung nach § 6 Abs. 2 lit. c TTHG, fachliche Anleitung | Teamorganisation ohne Wahl der Assistentinnen und vorgegebene Dienstpläne können institutionelle Merkmale sein (Ziff. 14) |
+| Tagesstruktur | §§ 10, 11 TTHG | Tagesstätten und geschützte Beschäftigung nicht konventionskonform (Ziff. 77) |
+| Persönliches Budget | § 5 Abs. 2 TTHG, Persönliches Budget-Richtlinie | Individuelle, selbst verwaltete Finanzierung als Kernelement |
+
+Beim Schreiben und Prüfen: TTHG-Bezeichnungen und Rechtslage korrekt wiedergeben; UN-BRK-Bezug als Zielrichtung kennzeichnen, nicht als geltende Anspruchsgrundlage. Bei Konzepten und Leistungsbeschreibungen fragen: Welche institutionellen Merkmale (Ziff. 14 der Leitlinien) hat das Angebot, und wie werden Wahlfreiheit und Kontrolle der Nutzerin gestärkt?
+
+### Fachposition: SELMA der Lebenshilfe Tirol (März 2024)
+
+Modellpapier einer Dienstleisterin, keine Rechtsnorm, keine Ebene im Stufenbau; Rechtslage im Papier: TTHG i. d. F. LGBl. Nr. 102/2023. In Antworten als Position der Lebenshilfe Tirol kennzeichnen.
+
+- **Ziel:** alle eigenen stationären Wohnangebote abschaffen; Tarif Wohnen exklusive Tagesstruktur (bei der Lebenshilfe Tirol „Vollzeitbegleitetes Wohnen“, VBW) nur mehr bis 2028; statt VBW und Mobiler Begleitung ein flexibles mobiles Angebot für alle (Kap. 3, 8.2).
+- **Module:** Existenzsicherung · Entkoppelung von Wohnraum und Unterstützung · Persönliches Team · Fachpflege (organisatorisch unabhängig von der Assistenz) · Sozialpsychiatrische Begleitung · Assistierende Technologien (Kap. 8.2).
+- **Persönliches Team:** Die begleitete Person wählt ihre Assistentinnen, leitet sie an und wird dabei auf Wunsch von einer selbst gewählten Unterstützerin unterstützt; Unterstützung „auf Augenhöhe“ vereinbart (Kap. 8.2.3).
+- **Einschätzung bestehender Leistungen:** Die Mobile Begleitung hat nach Ansicht des Papiers institutionellen Charakter (keine Wahl der Assistentinnen, Team für mehrere Nutzerinnen, wenig Einfluss auf den Dienstplan); nur die Persönliche Assistenz entspreche der UN-BRK. Persönliche Assistenz soll auch Menschen mit Lernschwierigkeiten offenstehen (Kap. 5.5, 7.8–7.10).
+- **Hürden laut Papier:** Kombination mobiler Leistungen funktioniert in der Praxis kaum; Fachpflege und Bereitschaftsdienste fehlen in mobilen Leistungen; Wohnungssuche und Existenzsicherung nicht abgedeckt; höherer Kostenbeitrag der Eltern in der Mobilen Begleitung als im VBW; fehlende Angebote bei hohem Unterstützungsbedarf (Kap. 7).
+- **Vorschläge:** neuer mobiler Leistungstyp für Menschen mit Lernschwierigkeiten mit zwei Tarifen (facheinschlägig bzw. nicht facheinschlägig ausgebildete Assistentinnen); Existenzsicherung als abrechenbare Leistung; integratives Begleitkonzept und Unterstützungskonferenz bei der Antragstellung; Anpassungen in TTHG, Verordnungen und Richtlinien; Erprobung in einem Reallabor mit dem Land Tirol (Kap. 8.3, 9, 10).
+
+### Bezug zu anderen Teilen des Skills
+
+- BEP Behindertenhilfe: Kapitel zu den Leitlinien (S. 11), Empfehlungen zur Deinstitutionalisierung (Kap. 6.11, S. 192) und Einordnung der Empfehlungen nach ihrem Beitrag zur Deinstitutionalisierung → `references/bep.md`.
+- Kostenbeiträge der Eltern in mobilen und stationären Leistungen → `references/finanzierung.md`, `references/einkommen.md`.
+- Fachpflege in Leistungen der Behindertenhilfe → `references/pflege.md`.
+- Trägerspezifische Bezeichnung VBW → `references/traegerbezeichnungen.md`.

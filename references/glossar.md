@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -76,8 +76,20 @@ Stand: 11.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 
 ## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
 
-- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
+- Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien; → Abschnitt UN-BRK unten), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
 - Aus dem BEP psychosoziale Versorgung: Genesungsbegleitung (EX-IN), trialogisches Arbeiten (Betroffene, Angehörige, Fachkräfte), Nahtstellenmanagement, Home-Treatment, Resonanz-Expertise-Gruppe
+
+## Begriffe zu UN-BRK und Deinstitutionalisierung (keine Rechtsbegriffe des TTHG; → `references/un-brk.md`)
+
+- **Selbstbestimmtes Leben** (Art. 19 UN-BRK, § 1 Abs. 1 lit. a TTHG): Wahlfreiheit und Kontrolle über das eigene Leben – wo, mit wem und wie jemand lebt und wer unterstützt. Heißt nicht Alleinleben oder alles selbst erledigen (Allgemeine Bemerkung Nr. 5, Abs. 16 lit. a).
+- **Inklusion in der Gemeinschaft** (Art. 19 UN-BRK): volles soziales Leben und Zugang zu allgemeinen Diensten wie alle anderen.
+- **Besondere Wohnformen** (Art. 19 lit. a UN-BRK): Wohnformen, zu denen Menschen wegen ihrer Behinderungen verpflichtet sind; niemand darf dazu verpflichtet sein.
+- **Institution, Einrichtung im Sinn der UN-BRK:** nicht nach Größe oder Lage bestimmt, sondern nach Merkmalen wie verpflichtend geteilter Assistenz, fehlender Wahl der Mitbewohnerinnen und Assistentinnen, starren Routinen, Paternalismus, Überwachung (Leitlinien zur Deinstitutionalisierung, Ziff. 14). Nicht gleichbedeutend mit „Einrichtung“ nach TTHG (→ Grundbegriffe).
+- **Institutionalisierung, Deinstitutionalisierung:** Unterbringung bzw. Leben unter institutionellen Bedingungen aufgrund von Behinderung; Deinstitutionalisierung = Prozess, Autonomie, Wahlfreiheit und Kontrolle zurückzugeben, Einrichtungen durch gemeindenahe, individuelle Unterstützung und eigenen Wohnraum zu ersetzen (Leitlinien zur Deinstitutionalisierung).
+- **Entkoppelung bzw. Trennung von Wohnraum und Unterstützung:** Wohnung (z. B. eigener Mietvertrag) und Unterstützungsleistung unabhängig voneinander; Gegenbild zum Wohnplatz in einer Einrichtung mit Gesamtpaket (Leitlinien Ziff. 32; SELMA).
+- **Persönliche Assistenz im Sinn der UN-BRK:** von der Nutzerin gesteuerte Unterstützung (Finanzierung unter ihrer Kontrolle, Wahl und Anleitung der Assistentinnen, eins zu eins) (Allgemeine Bemerkung Nr. 5, Abs. 16 lit. d). Weiter als die Leistung Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG; Begriffe im Text auseinanderhalten.
+- **Persönliches Team** (SELMA, Lebenshilfe Tirol; kein TTHG-Begriff): von der begleiteten Person gewählte und angeleitete Assistentinnen mit und ohne facheinschlägige Ausbildung, bei Bedarf mit Unterstützung beim Anleiten.
+- **Abschließende Bemerkungen, Allgemeine Bemerkung, Leitlinien:** Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen (Empfehlungen an einen Vertragsstaat bzw. Auslegung der UN-BRK); keine Rechtsnormen.
 
 ## Begriffe zum Verfahren der Betriebsbewilligung
 Praxis laut Protokoll Abteilung – argeSODiT vom 20.03.2026 (keine Rechtsnorm) → `references/betriebsbewilligung.md`

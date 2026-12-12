@@ -1,9 +1,15 @@
 # Quellen
 
-Stand: 11.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 12.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ## Staatsvertrag
-- UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008) – kein Quelltext, Kenntnis vorausgesetzt – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
+- UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen), BGBl. III Nr. 155/2008 i. d. F. der korrigierten deutschsprachigen Übersetzung BGBl. III Nr. 105/2016 (in Kraft seit 16.06.2016). Auszug Art. 3 (Allgemeine Grundsätze) und Art. 19 (Selbstbestimmtes Leben und Inklusion in der Gemeinschaft), aus dem RIS am 12.12.2026; übrige Artikel: Kenntnis vorausgesetzt → un-brk.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/un-brk-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
+
+## Auslegung der UN-BRK durch den UN-Ausschuss (keine Rechtsnormen)
+Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen. Maßgeblich ist die englische Originalfassung; deutsche Fassungen sind nichtamtlich und nur verlinkt → un-brk.md, glossar.md
+- Allgemeine Bemerkung Nr. 5 (2017) zum selbstbestimmten Leben und zur Inklusion in die Gemeinschaft (General comment No. 5 on living independently and being included in the community), CRPD/C/GC/5, 27.10.2017 – Original (englisch): https://digitallibrary.un.org/record/1311739 – deutsche Fassung (nichtamtlich): https://socialsecurity.belgium.be/sites/default/files/content/docs/de/uncrpd_-_general_comment_nr._5_de.pdf
+- Leitlinien zur Deinstitutionalisierung, auch in Notfällen (Guidelines on deinstitutionalization, including in emergencies), CRPD/C/5, 10.10.2022 – Original (englisch): https://digitallibrary.un.org/record/3990185 – deutsche Fassung (nichtamtliche Übersetzung des Deutschen Instituts für Menschenrechte, 2023): https://www.institut-fuer-menschenrechte.de/publikationen/detail/leitlinien-zur-deinstitutionalisierung-auch-in-notfaellen
+- Abschließende Bemerkungen zum kombinierten zweiten und dritten periodischen Bericht Österreichs, CRPD/C/AUT/CO/2-3, 28.09.2023 (Staatenprüfung 2023); im Skill nur Ziff. 7, 8 (Länder) und 47, 48 (Art. 19) – deutsche Fassung (Deutscher Übersetzungsdienst der Vereinten Nationen): https://www.un.org/depts/german/menschenrechte/CRPD-C-AUT-CO-2-3.pdf
 
 ## Gesetz
 - Tiroler Teilhabegesetz (TTHG), Fassung 11.11.2026 (letzte Änderung LGBl. Nr. 18/2026) – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000709
@@ -45,6 +51,9 @@ Stand: 11.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlink
 
 ## Positionspapiere der argeSODiT (keine Rechtsnormen)
 - „Versorgung und Fachpflege in der Behindertenhilfe Tirol – Position der argeSODiT für die Umsetzung der Fachpflege für Anbieter von Teilhabe-Leistungen“, Version 3.0, Stand 07.12.2023. Öffentliches Positionspapier; Version 2.0 mit dem Land Tirol besprochen (27.09.2021), Version 3.0 dem Land zur Kenntnis gebracht, keine formelle Rückmeldung des Landes. Gibt die Rechtslage vom Dezember 2023 wieder (→ Bekannte Fehler und Ungenauigkeiten) → pflege.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.md) – [Original (PDF)](https://github.com/sts-ibk/skill_behindertenhilfe_tirol/blob/main/quellen/fachpositionen/positionspapier-fachpflege-argesodit.pdf). Im Web sonst nicht abgelegt. Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 11.12.2026.
+
+## Fachpositionen einzelner Dienstleisterinnen (keine Rechtsnormen)
+- „SELMA – Für ein Leben, in dem alles drin ist. Deinstitutionalisierung in der Lebenshilfe Tirol“, Lebenshilfe Tirol gem. GmbH, März 2024. Modell- und Positionspapier; Rechtslage im Papier: TTHG i. d. F. LGBl. Nr. 102/2023. Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 12.12.2026 → un-brk.md, glossar.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/fachpositionen/selma-lebenshilfe-tirol.md) – [Original](https://www.selma.at/wp-content/uploads/2025/05/Positionspapier-SELMA.pdf)
 
 ## Dienstleisterinnen und Leistungsangebot (keine Rechtsnormen)
 - Liste sts (Lebenshilfe Tirol, argeSODiT) 2026: Dienstleisterinnen der Behindertenhilfe Tirol und Zuordnung, welche Leistung sie anbieten (Zuordnung über die Tarife; Abweichungen und Lücken liegen in der Quelle, z. B. im Bereich Wohnen) → dienstleisterinnen.md, leistungsangebot.md
@@ -106,6 +115,9 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - Erläuterungen zur TMSG-Novelle LGBl. Nr. 38/2026; übrige Bestimmungen des TMSG
 - AlVG und AMSG außerhalb der Auszüge; Ausbildungspflichtgesetz; Arbeitsübereinkommen „Arbeitsfähig bis 25“ von Land Tirol, Sozialministeriumservice und AMS Tirol (Dezember 2024) als Dokument
 - Bundesbehindertengesetz (BBG, § 40 Behindertenpass), Behinderteneinstellungsgesetz (BEinstG); Pensionsrecht (Voraussetzungen der Waisenpension auf Seite der Verstorbenen, Ausgleichszulage)
+
+- Im SELMA-Papier zitierte Quellen zur UN-BRK in Tirol (im Skill nicht ausgewertet): Tiroler Aktionsplan zur Umsetzung der UN-Behindertenrechtskonvention (2022) – https://www.tirol.gv.at/fileadmin/themen/gesellschaft-soziales/kinder-und-jugendliche/kinder-und-jugendhilfe/formulare/Inklusion/Tiroler_Aktionsplan/Tiroler_Aktionsplan.pdf · Tiroler Monitoringausschuss: Handreichung für selbstbestimmtes inklusives Wohnen und Deinstitutionalisierung (2021) · Flieger, Petra: Selbstbestimmtes Wohnen für Menschen mit Behinderungen in Tirol, Studie für den Tiroler Monitoringausschuss (2023) – https://www.behindertenrat.at/wp-content/uploads/2023/12/Bericht_zur_Studie_Selbstbestimmtes_Wohnen_von_Menschen_mit_Behinderungen_in_Tirol_Langfassung.pdf
+- Übrige Allgemeine Bemerkungen des UN-Ausschusses (z. B. Nr. 1 zu Art. 12, Nr. 6 zu Art. 5) und Leitlinien zu Art. 14
 
 Übersicht aller Dokumente: Land Tirol, [Gesetze, Verordnungen und Richtlinien](https://www.tirol.gv.at/gesellschaft-soziales/inklusion-und-kinder-und-jugendhilfe/behindertenhilfe/gesetze-verordnungen-und-richtlinien/) (Behindertenhilfe).
 
