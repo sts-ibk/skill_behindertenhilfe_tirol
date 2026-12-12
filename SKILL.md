@@ -117,6 +117,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 11. **Psychologische Behandlung (BHI)** als Leistung führen, mit Hinweis: nicht im TTHG, gemeinsames Angebot mit der Abteilung Gesundheit.
 12. **Personenbeförderung** nicht als Leistung auflisten.
 13. **UN-BRK-Begriffe** nach der österreichischen Fassung (BGBl. III Nr. 105/2016): „selbstbestimmtes Leben“, „Inklusion“, „besondere Wohnformen“, „Persönliche Assistenz“, „Segregation“; nicht „unabhängige Lebensführung“, „Einbeziehung“, „Absonderung“ (deutsche Fassung), außer in Zitaten.
+14. **„Persönliche Assistenz“ ist mehrdeutig:** immer klarstellen, welche Ebene gemeint ist, und Ebenen nicht vermischen – (1) Merkmale selbstbestimmter, nicht institutioneller Unterstützung nach Art. 19 UN-BRK und Allgemeiner Bemerkung Nr. 5 (keine bestimmte Leistung); (2) TTHG-Leistung Persönliche Assistenz (BB, § 6 Abs. 2 lit. a TTHG); (3) TTHG-Leistung Persönliche Assistenz am Arbeitsplatz (BBA, § 11 Abs. 2 lit. h TTHG); (4) Persönliche Assistenz des Sozialministeriumservice in der beruflichen Integration (nicht im Skill). Bei Fragen ohne erkennbare Ebene nachfragen oder die Ebenen kurz nebeneinanderstellen (→ `references/glossar.md`).
 
 ## Prüfcheckliste
 
