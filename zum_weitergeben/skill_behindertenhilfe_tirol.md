@@ -1826,7 +1826,7 @@ Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquel
 
 **Legende:**
 - **Wohnraum:** ja = Bereitstellung von Wohnraum (bei stationären Leistungen).
-- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung) · **–** = keine Pflege. Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
+- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst, bei Bedarf wird eine Pflegedienstleisterin beigezogen → `references/pflege.md`, „Mobile Leistungen“) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung) · **–** = keine Pflege. Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
 - **Mahlzeiten:** **2/3** = an Arbeitstagen 2, an Wochenenden und Feiertagen 3 Mahlzeiten je Tag (Wohnen) · **1** = eine Mahlzeit je Anwesenheitstag (Arbeiten in ambulanten Einrichtungen bzw. Leistungen).
 
 | Leistung | Leistungscode | Wohnraum | Pflege | Mahlzeiten | Anmerkung |
@@ -1873,7 +1873,7 @@ Offen: Pflegeumfang bei Begleitung von Menschen mit Sehbehinderungen oder Blindh
 
 ## Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe (`references/pflege.md`)
 
-Stand: 11.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
+Stand: 14.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
 
 ### Geltungsbereich
 
@@ -1930,6 +1930,17 @@ Stand: 11.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quelle
 - **Ärztliche Tätigkeiten:** Schriftliche ärztliche Verordnung = Delegation (einzelfallbezogen, eindeutig, mit Stempel und Unterschrift bzw. Paraphe; mündlich nur dringend, dann vor Dienstende schriftlich nachholen). Rezept allein genügt nicht. Übertragung an Laien in Einrichtungen nach § 3a Abs. 3 GuKG: § 50a ÄrzteG 1998 i. V. m. § 50b Abs. 5–7; laut Papier unabhängig von einer UBV-Ausbildung (BMASGK 2019). Drei Wege laut Papier: Ärztin delegiert direkt an Unterstützungspersonen (empfohlen bei Leistungen mit seltenem Bedarf, z. B. Mobile Begleitung, Familienunterstützung, Frühförderung, Persönliche Assistenz) · direkt mit Einschulung und Aufsicht durch DGKP · an DGKP mit Subdelegation (§ 15 Abs. 4 Z 2, Abs. 5 Z 2 GuKG).
 - **Wiederkehrende Tätigkeiten:** allgemeine Einschulung (z. B. orale Arzneimittel, Salben, Tropfen, Vitalwerte) erleichtert die Subdelegation im Einzelfall; Rückfragemöglichkeit muss bestehen.
 - **Organisation:** Leitungen ohne DGKP-Ausbildung dürfen keine Pflegeassessments durchführen, keine Fachpflege planen und delegieren. Empfohlen: Funktion „Pflegekoordination“ bzw. „Pflegefachkraft“ mit Funktionsbeschreibung; dienstrechtliche Anweisung bleibt bei der Leitung. Eine weisungsbefugte Pflegedienstleitung ist gesetzlich nicht vorgeschrieben. Bei mehreren Leistungen derselben Dienstleisterin personenbezogene, standortübergreifende Pflegeplanung.
+
+### Mobile Leistungen (z. B. Mobile Begleitung, Persönliche Assistenz)
+
+Wissensstand LHT (sts), 14.12.2026:
+
+- **Negative Abgrenzung:** Fachpflege ist nicht Teil der Leistung. Fällt Fachpflege an, wird eine Pflegedienstleisterin beigezogen; sie erbringt die Fachpflege selbst oder delegiert pflegerische Tätigkeiten an die Mitarbeiterinnen der Leistung (z. B. Assistentinnen der Mobilen Begleitung).
+- **Pflegelaientätigkeiten** werden in der Leistung ohnehin übernommen.
+- **Ärztliche Anordnungen** können über Delegation durch die Ärztin umgesetzt werden; das ist besonders in der Persönlichen Assistenz üblich (→ Abschnitt „Delegation und Aufsicht“).
+- **Grenzziehung bei der Beantragung:** Welche Unterstützung die Leistung umfasst, wird im Begleitkonzept bzw. in der Unterstützungsbedarfserhebung festgelegt. In der Persönlichen Assistenz erhebt nicht die Dienstleisterin; die Nutzerin füllt einen Bogen selbst aus.
+- **Basisversorgung in der Erhebung:** Pflege wird in den Unterstützungsbedarfserhebungen nicht eigens aufgelistet; der Bereich Basisversorgung (nach Metzler) umfasst aber viele Tätigkeiten, die auch Pflege sind. Die vom Land bereitgestellte Erhebung für die Mobile Begleitung lehnt sich an Metzler an, hat aber keinen Bereich Basisversorgung (Bereiche: Alltägliche Lebensführung; Freizeit, soziale Beziehungen und Bildung; Gesundheitsförderung; Kommunikation; Quelltext: https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/formulare/ub-erhebung-mobe.md). In der Praxis werden Tätigkeiten der Basisversorgung unter „Alltägliche Lebensführung“ aufgezählt und auch genehmigt.
+- **Finanzierung der Pflegedienstleisterin:** einerseits über das Pflegegeld, andererseits über Antrag und Unterstützung von Pflege beim Land; Details und Rechtsgrundlagen noch nicht im Skill (→ `references/schnittstellen.md`).
 
 ### Medikation und Notfall (Positionspapier)
 
@@ -2056,6 +2067,7 @@ Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen. Ma�
 - Lebenshilfe Tirol: interne Dienstleistungsliste (DL-Code, interne Bezeichnung, Zuordnung zur Landesbezeichnung), Stand 19.11.2026 → traegerbezeichnungen.md
 
 ### Erhebungen (keine Rechtsquellen)
+- Einschätzung des Unterstützungsbedarfs – Mobile Begleitung (Ersterhebung/Verlaufsbericht), Formular des Landes Tirol für die Beantragung der Mobilen Begleitung; nicht veröffentlicht. Bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 14.12.2026. Quelltext (nur Struktur, ohne Platzhalter): https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/formulare/ub-erhebung-mobe.md → pflege.md
 - BIB-Erhebung der argeSODiT (Excel), erhoben im Frühjahr 2025 im Rahmen der Leistungsbeschreibungsgruppe (LB-Gruppe), Datenstand 2024; nicht Teil des Skills, nur einzelne Angaben übernommen (Intensivbegleitung zu Wohnen exklusive Berufsvorbereitung) → leistungskatalog.md, lb-eckdaten.md
 
 ### Websites (keine Rechtsquellen)
@@ -2091,6 +2103,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 11.12.2026: Einkommen und soziale Absicherung – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Feststellung beim Sozialministeriumservice, Weiterleitung an die Krankenkasse), Waisenpension bei Mitversicherung, Festlegung der Unterhaltshöhe durch die Behörde, Mindestsicherung bei stationärem Wohnen (kein Zuschlag, Gründe für Nichtinanspruchnahme), Auswirkung der SH-GG-Reform (betrifft nur die Mindestsicherung, nicht den TTHG-Kostenbeitrag) → einkommen.md, finanzierung.md
 - Wissensstand LHT (sts), 11.12.2026: Tagesstruktur – Taschengeld ist geltende Rechtslage, „Gehalt statt Taschengeld“ nur politische Bestrebung ohne Gesetzesänderung → einkommen.md
 - Wissensstand LHT (sts), 14.12.2026: Schnittstellen zu anderen Systemen – „altersbedingte Behinderung“ als Praxisbegriff (keine TTHG-Leistungen bei rein altersbedingten Beeinträchtigungen), „überwiegend pflegebedürftig“ kein eigenes Ausschlusskriterium, Krankenbehandlung und medizinische Rehabilitation über die Sozialversicherung, berufliche Integration beim Bund, Pflegeumfang je Leistung → schnittstellen.md, glossar.md
+- Wissensstand LHT (sts), 14.12.2026: Pflege in mobilen Leistungen – negative Abgrenzung (Fachpflege durch beigezogene Pflegedienstleisterin, selbst oder delegiert), Delegation ärztlicher Tätigkeiten v. a. in der PA, Grenzziehung bei der Beantragung, Basisversorgung in der MOBE-Erhebung unter „Alltägliche Lebensführung“, Finanzierung der Pflegedienstleisterin über Pflegegeld und Land → pflege.md, schnittstellen.md
 - Wissensstand LHT (sts), 14.12.2026: Leistungsumfang je Leistung – Wohnraum, Pflege (vollständig = Kostenbeitrag aus Pflegegeld 80 %, bei Arbeit 25 % vollständig während der Anwesenheit; Pflegelaientätigkeit; teilweise), Mahlzeiten (Wohnen 2 an Arbeitstagen, 3 an Wochenenden und Feiertagen; Arbeiten in ambulanten Einrichtungen 1) → leistungskatalog.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
@@ -2185,9 +2198,11 @@ In dieser Reihenfolge prüfen:
 ### Gesundheitssystem (Pflege)
 
 - **Abgrenzungskriterium:** Der Pflegeumfang ist je Leistung verschieden: In manchen Leistungen ist Pflege voll umfasst (z. B. Wohnen exklusive Tagesstruktur, BWH/BWHI), in anderen gehört Pflegelaientätigkeit dazu, Fachpflege jedoch nicht (z. B. Persönliche Assistenz, BB; Mobile Begleitung, BMB) (Wissensstand LHT (sts), 14.12.2026).
+- **Mobile Leistungen:** negative Abgrenzung – Fachpflege ist nicht Teil der Leistung; bei Bedarf wird eine Pflegedienstleisterin beigezogen, die selbst erbringt oder delegiert; Grenzziehung bei der Beantragung (Begleitkonzept, Unterstützungsbedarfserhebung) → `references/pflege.md`, Abschnitt „Mobile Leistungen“ (Wissensstand LHT (sts), 14.12.2026).
 - **Rechtsgrundlage und Grenzziehung:** Grenze Pflegelaientätigkeit ↔ Fachpflege, Delegation, Pflegeassessment, Bezug in den Leistungsbeschreibungen (z. B. Anlage 18 zur TTHG-Leistungs-Verordnung: „professionelle pflegerische Versorgung“) → `references/pflege.md`.
 - **Pflegeumfang je Leistung** (vollständig, Pflegelaientätigkeit, teilweise) → `references/leistungskatalog.md`, Abschnitt „Leistungsumfang“.
-- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Noch nicht im Skill – Finanzierung der Pflegedienstleisterin** bei mobilen Leistungen: einerseits über das Pflegegeld, andererseits über Antrag und Unterstützung von Pflege beim Land (Wissensstand LHT (sts), 14.12.2026); Leistungen, Verfahren und Rechtsgrundlagen offen.
 
 ### Suchterkrankungen
 

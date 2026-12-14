@@ -55,7 +55,7 @@ Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquel
 
 **Legende:**
 - **Wohnraum:** ja = Bereitstellung von Wohnraum (bei stationären Leistungen).
-- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung) · **–** = keine Pflege. Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
+- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst, bei Bedarf wird eine Pflegedienstleisterin beigezogen → `references/pflege.md`, „Mobile Leistungen“) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung) · **–** = keine Pflege. Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
 - **Mahlzeiten:** **2/3** = an Arbeitstagen 2, an Wochenenden und Feiertagen 3 Mahlzeiten je Tag (Wohnen) · **1** = eine Mahlzeit je Anwesenheitstag (Arbeiten in ambulanten Einrichtungen bzw. Leistungen).
 
 | Leistung | Leistungscode | Wohnraum | Pflege | Mahlzeiten | Anmerkung |

@@ -1,6 +1,6 @@
 # Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe
 
-Stand: 11.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
+Stand: 14.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
 
 ## Geltungsbereich
 
@@ -57,6 +57,17 @@ Stand: 11.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quelle
 - **Ärztliche Tätigkeiten:** Schriftliche ärztliche Verordnung = Delegation (einzelfallbezogen, eindeutig, mit Stempel und Unterschrift bzw. Paraphe; mündlich nur dringend, dann vor Dienstende schriftlich nachholen). Rezept allein genügt nicht. Übertragung an Laien in Einrichtungen nach § 3a Abs. 3 GuKG: § 50a ÄrzteG 1998 i. V. m. § 50b Abs. 5–7; laut Papier unabhängig von einer UBV-Ausbildung (BMASGK 2019). Drei Wege laut Papier: Ärztin delegiert direkt an Unterstützungspersonen (empfohlen bei Leistungen mit seltenem Bedarf, z. B. Mobile Begleitung, Familienunterstützung, Frühförderung, Persönliche Assistenz) · direkt mit Einschulung und Aufsicht durch DGKP · an DGKP mit Subdelegation (§ 15 Abs. 4 Z 2, Abs. 5 Z 2 GuKG).
 - **Wiederkehrende Tätigkeiten:** allgemeine Einschulung (z. B. orale Arzneimittel, Salben, Tropfen, Vitalwerte) erleichtert die Subdelegation im Einzelfall; Rückfragemöglichkeit muss bestehen.
 - **Organisation:** Leitungen ohne DGKP-Ausbildung dürfen keine Pflegeassessments durchführen, keine Fachpflege planen und delegieren. Empfohlen: Funktion „Pflegekoordination“ bzw. „Pflegefachkraft“ mit Funktionsbeschreibung; dienstrechtliche Anweisung bleibt bei der Leitung. Eine weisungsbefugte Pflegedienstleitung ist gesetzlich nicht vorgeschrieben. Bei mehreren Leistungen derselben Dienstleisterin personenbezogene, standortübergreifende Pflegeplanung.
+
+## Mobile Leistungen (z. B. Mobile Begleitung, Persönliche Assistenz)
+
+Wissensstand LHT (sts), 14.12.2026:
+
+- **Negative Abgrenzung:** Fachpflege ist nicht Teil der Leistung. Fällt Fachpflege an, wird eine Pflegedienstleisterin beigezogen; sie erbringt die Fachpflege selbst oder delegiert pflegerische Tätigkeiten an die Mitarbeiterinnen der Leistung (z. B. Assistentinnen der Mobilen Begleitung).
+- **Pflegelaientätigkeiten** werden in der Leistung ohnehin übernommen.
+- **Ärztliche Anordnungen** können über Delegation durch die Ärztin umgesetzt werden; das ist besonders in der Persönlichen Assistenz üblich (→ Abschnitt „Delegation und Aufsicht“).
+- **Grenzziehung bei der Beantragung:** Welche Unterstützung die Leistung umfasst, wird im Begleitkonzept bzw. in der Unterstützungsbedarfserhebung festgelegt. In der Persönlichen Assistenz erhebt nicht die Dienstleisterin; die Nutzerin füllt einen Bogen selbst aus.
+- **Basisversorgung in der Erhebung:** Pflege wird in den Unterstützungsbedarfserhebungen nicht eigens aufgelistet; der Bereich Basisversorgung (nach Metzler) umfasst aber viele Tätigkeiten, die auch Pflege sind. Die vom Land bereitgestellte Erhebung für die Mobile Begleitung lehnt sich an Metzler an, hat aber keinen Bereich Basisversorgung (Bereiche: Alltägliche Lebensführung; Freizeit, soziale Beziehungen und Bildung; Gesundheitsförderung; Kommunikation; Quelltext: https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/formulare/ub-erhebung-mobe.md). In der Praxis werden Tätigkeiten der Basisversorgung unter „Alltägliche Lebensführung“ aufgezählt und auch genehmigt.
+- **Finanzierung der Pflegedienstleisterin:** einerseits über das Pflegegeld, andererseits über Antrag und Unterstützung von Pflege beim Land; Details und Rechtsgrundlagen noch nicht im Skill (→ `references/schnittstellen.md`).
 
 ## Medikation und Notfall (Positionspapier)
 

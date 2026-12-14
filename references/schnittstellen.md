@@ -47,9 +47,11 @@ In dieser Reihenfolge prüfen:
 ## Gesundheitssystem (Pflege)
 
 - **Abgrenzungskriterium:** Der Pflegeumfang ist je Leistung verschieden: In manchen Leistungen ist Pflege voll umfasst (z. B. Wohnen exklusive Tagesstruktur, BWH/BWHI), in anderen gehört Pflegelaientätigkeit dazu, Fachpflege jedoch nicht (z. B. Persönliche Assistenz, BB; Mobile Begleitung, BMB) (Wissensstand LHT (sts), 14.12.2026).
+- **Mobile Leistungen:** negative Abgrenzung – Fachpflege ist nicht Teil der Leistung; bei Bedarf wird eine Pflegedienstleisterin beigezogen, die selbst erbringt oder delegiert; Grenzziehung bei der Beantragung (Begleitkonzept, Unterstützungsbedarfserhebung) → `references/pflege.md`, Abschnitt „Mobile Leistungen“ (Wissensstand LHT (sts), 14.12.2026).
 - **Rechtsgrundlage und Grenzziehung:** Grenze Pflegelaientätigkeit ↔ Fachpflege, Delegation, Pflegeassessment, Bezug in den Leistungsbeschreibungen (z. B. Anlage 18 zur TTHG-Leistungs-Verordnung: „professionelle pflegerische Versorgung“) → `references/pflege.md`.
 - **Pflegeumfang je Leistung** (vollständig, Pflegelaientätigkeit, teilweise) → `references/leistungskatalog.md`, Abschnitt „Leistungsumfang“.
-- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Noch nicht im Skill – Finanzierung der Pflegedienstleisterin** bei mobilen Leistungen: einerseits über das Pflegegeld, andererseits über Antrag und Unterstützung von Pflege beim Land (Wissensstand LHT (sts), 14.12.2026); Leistungen, Verfahren und Rechtsgrundlagen offen.
 
 ## Suchterkrankungen
 
