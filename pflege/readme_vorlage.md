@@ -34,6 +34,7 @@ Die Links liefern immer den aktuellen Stand. Der Stand steht in den Dateien selb
 - **Einfache Version:** Die Markdown-Datei zu Beginn eines Chats hochladen – oder dauerhaft hinterlegen, wo das möglich ist (z. B. Projekt, eigener GPT, Gem, Notizbuch). Dazuschreiben: „Arbeite nach diesem Regelwerk.“
 - **Claude:** ZIP-Datei in Claude als Skill hochladen (in den Einstellungen, Bereich Skills bzw. Fähigkeiten). Der Skill wird dann bei passenden Fragen automatisch verwendet. Geht auch bei anderen KIs, ist aber leider nicht einheitlich.
 - **Quellen zuerst:** Die KI soll jede Frage zuerst am Skill und an den Quelltexten prüfen – auch Fragen, die wie allgemeine Rechtsfragen wirken. Allgemein antwortet sie nur, wenn kein Bezug zu einer Quelle besteht, und sagt das dann ausdrücklich. Wo eigene Anweisungen hinterlegt werden können (Projekt, eigener GPT, Gem), den Satz „Jede Frage zuerst am Skill prüfen; allgemein nur ohne Quellenbezug und mit Hinweis.“ mit hinterlegen.
+- **Rolle angeben:** Die KI richtet die Antwort nach der Rolle der Fragenden aus (z. B. Nutzerin, Erwachsenenvertreterin, Angehörige, Beratungsstelle, Dienstleisterin, Bezirksverwaltungsbehörde, Abteilung). Am besten in der Frage dazuschreiben, aus welcher Sicht gefragt wird.
 - **Quelltexte:** In der Markdown-Datei sind Gesetz, Verordnungen, Richtlinien und Pläne verlinkt. Manche KIs öffnen Links nicht oder nur eingeschränkt; dann bei Bedarf die KI auffordern, den Link zur Quelle anzuzeigen.
 
 ## Wichtig
