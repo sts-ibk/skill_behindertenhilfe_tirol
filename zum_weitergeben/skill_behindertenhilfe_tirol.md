@@ -5,7 +5,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 
 # Fachsprache Behindertenhilfe Tirol
 
-**Version: Beta · Stand: 12.12.2026.** UN-BRK, Auszug Art. 3, 19 (BGBl. III Nr. 155/2008 i. d. F. BGBl. III Nr. 105/2016) · Allgemeine Bemerkung Nr. 5 (2017) und Leitlinien zur Deinstitutionalisierung (2022) des UN-Ausschusses für die Rechte von Menschen mit Behinderungen, Abschließende Bemerkungen zur Staatenprüfung Österreichs 2023 (keine Rechtsnormen) · TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · GuKG, Auszug (i. d. F. BGBl. I Nr. 109/2024) · ÄrzteG 1998, Auszug (§ 49 i. d. F. BGBl. I Nr. 65/2026) · FLAG, Auszug (§ 2 i. d. F. BGBl. I Nr. 84/2026) · ASVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 14/2026) · ABGB, Auszug § 231 · AlVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 174/2023) · AMSG, Auszug (§ 38a i. d. F. BGBl. I Nr. 174/2023) · Tiroler Mindestsicherungsgesetz (TMSG), Auszug (i. d. F. LGBl. Nr. 38/2026) samt Verordnung nach § 15 Abs. 2 TMSG (i. d. F. LGBl. Nr. 44/2026) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm) · Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023, keine Rechtsnorm) · SELMA – Modellpapier der Lebenshilfe Tirol zur Deinstitutionalisierung (März 2024, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
+**Version: Beta · Stand: 14.12.2026.** UN-BRK, Auszug Art. 3, 19 (BGBl. III Nr. 155/2008 i. d. F. BGBl. III Nr. 105/2016) · Allgemeine Bemerkung Nr. 5 (2017) und Leitlinien zur Deinstitutionalisierung (2022) des UN-Ausschusses für die Rechte von Menschen mit Behinderungen, Abschließende Bemerkungen zur Staatenprüfung Österreichs 2023 (keine Rechtsnormen) · TTHG i. d. F. LGBl. Nr. 18/2026 · Meldegesetz 1991, Auszug § 1 (i. d. F. BGBl. I Nr. 173/2022) · GuKG, Auszug (i. d. F. BGBl. I Nr. 109/2024) · ÄrzteG 1998, Auszug (§ 49 i. d. F. BGBl. I Nr. 65/2026) · FLAG, Auszug (§ 2 i. d. F. BGBl. I Nr. 84/2026) · ASVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 14/2026) · ABGB, Auszug § 231 · AlVG, Auszug (§ 8 i. d. F. BGBl. I Nr. 174/2023) · AMSG, Auszug (§ 38a i. d. F. BGBl. I Nr. 174/2023) · Tiroler Mindestsicherungsgesetz (TMSG), Auszug (i. d. F. LGBl. Nr. 38/2026) samt Verordnung nach § 15 Abs. 2 TMSG (i. d. F. LGBl. Nr. 44/2026) · Erläuternde Bemerkungen zum TTHG (Stammfassung 2018) · TTHG-Leistungs-Verordnung mit Anlagen (LGBl. Nr. 32/2026; Anlage 21 LGBl. Nr. 35/2026) · TTHG-Leistungs-Richtlinie (Fassung 24.03.2026, nur Anlagen 3, 4, 11) · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 · Kostenbeitrags-Richtlinie (§ 24 TTHG, Fassung 23.10.2019) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung (Fassung 15.01.2019) · Bedarfs- und Entwicklungsplan Behindertenhilfe Tirol 2027–2031 (veröffentlicht November 2026) · Bedarfs- und Entwicklungsplan psychosoziale Versorgung in Tirol 2025–2035 (beschlossen 18.02.2025) · Ausbildungs-/Qualifikationsmatrix (Entwurf 27.11.2026, nicht beschlossen) · Dienstleisterinnen und Leistungsangebot (Liste sts (Lebenshilfe Tirol, argeSODiT) 2026) · Trägerspezifische Bezeichnungen: Lebenshilfe Tirol (interne Dienstleistungsliste, Stand 19.11.2026) · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT (20.03.2026, keine Rechtsnorm) · Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023, keine Rechtsnorm) · SELMA – Modellpapier der Lebenshilfe Tirol zur Deinstitutionalisierung (März 2024, keine Rechtsnorm). Grundlagen und nicht berücksichtigte Quellen: `references/quellen.md`.
 
 **Zielgruppe:** Fachleute (Mitarbeiterinnen, Dienstleisterinnen, Abteilung Inklusion und Kinder- und Jugendhilfe). Kenntnis von Behindertenhilfe und UN-BRK wird vorausgesetzt. Keine Grundlagenerklärungen.
 
@@ -31,6 +31,7 @@ description: Beantwortet Fragen zur Tiroler Behindertenhilfe mit verlässlichem 
 - **Lücken offen benennen:** Decken die hinterlegten Quellen eine Frage nicht ab, das klar sagen und auf die Originalquelle verweisen (→ `references/quellen.md`).
 - **Kein Bezug zu einer Quelle:** Nur wenn die Prüfung ergibt, dass keine Quelle dieses Skills berührt ist, allgemein antworten und zu Beginn ausdrücklich darauf hinweisen, dass die Frage keinen Bezug zu den Quellen dieses Skills hat und deshalb allgemein behandelt wird. In derselben Nachricht bitten, am Ende eine Rückmeldung zu geben (→ „Rückmeldungen zum Skill“, Anlass „Unbeantwortete Frage“).
 - **Übergang mit 18 bzw. Ende der Schule:** Geht es um junge Menschen mit Behinderungen in diesem Alter (Familienbeihilfe, Krankenversicherung, Wohnen, Tagesstruktur), immer den Beratungshinweis in `references/einkommen.md` nennen: Feststellung beim Sozialministeriumservice beantragen und an die Krankenkasse weiterleiten.
+- **Abgrenzung zu anderen Systemen** (Alter, Therapien, berufliche Integration, Gesundheitssystem bzw. Pflege, Suchterkrankungen): Prüfschema in `references/schnittstellen.md` anwenden – Subsidiarität, Zweck der Leistung, Stärkung der Teilhabe, Leistungsumfang laut Leistungsbeschreibung. Hoher Pflegebedarf allein schließt TTHG-Leistungen nicht aus. Die Schnittstellen sind im Skill noch nicht vollständig ausgearbeitet: das offen sagen, das andere System als nicht im Skill hinterlegt kennzeichnen und bei einer nicht abgedeckten Frage eine Rückmeldung anbieten (Anlass „Unbeantwortete Frage“).
 - **Webquellen kennzeichnen:** Nur ergänzend verwenden, ausdrücklich als Webquelle ausweisen und die Quelle nennen.
 
 ## Dokumente erstellen
@@ -135,6 +136,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - Keine Rechtsberatung im Einzelfall.
 - Pflege nur, soweit sie im Rahmen von Leistungen der Behindertenhilfe erbracht wird (Gesundheits- und Basisversorgung, Fachpflege → `references/pflege.md`). Pflege allgemein (Alten- und Pflegeheime, mobile Pflege, Hauskrankenpflege, Pflegegeldanspruch, Pflegeausbildungen) ist nicht Gegenstand dieses Skills.
 - Einkommen und soziale Absicherung nur, soweit für Menschen mit Behinderungen und Leistungen der Behindertenhilfe relevant (→ `references/einkommen.md`). Mindestsicherung allgemein, Arbeitslosenversicherung, Unterhaltsberechnung und Pensionsrecht sind nicht Gegenstand dieses Skills. Die Reform des Sozialhilfe-Grundsatzgesetzes (vom Nationalrat am 10.12.2026 beschlossen, noch nicht kundgemacht) ist nur in Eckpunkten berücksichtigt; vor Auskünften zur Mindestsicherung prüfen, ob das TMSG inzwischen geändert wurde.
+- Andere Systeme (Pflege nach dem TMSG, Sozialversicherung, berufliche Integration des Bundes, Suchthilfe) nur, soweit es für die Abgrenzung zu Leistungen der Behindertenhilfe nötig ist (→ `references/schnittstellen.md`, im Aufbau).
 - Betrifft eine Frage eine im Skill nicht berücksichtigte Quelle (→ `references/quellen.md`, Abschnitt „Nicht im Skill berücksichtigt“), darauf hinweisen und auf die Originalquelle verweisen.
 - Bei Unsicherheit Originalquelle nennen und auf Prüfung im RIS verweisen.
 - Änderungen nach dem Stand sind nicht berücksichtigt.
@@ -153,6 +155,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 - `references/finanzierung.md` – Kostenbeiträge und Abrechnung; Einkommensbegriff (Mindestsicherung ist Einkommen) und Kostenbeitragspflicht der Eltern mit Fallbeispielen; Anzeigen der Dienstleisterin zu Einzelgenehmigungen
 - `references/einkommen.md` – Einkommen und soziale Absicherung: fehlende Selbsterhaltungsfähigkeit („Kindstatus“), Familienbeihilfe, Beratungshinweis Übergang mit 18, Mitversicherung, Waisenpension, Sozialversicherung in der Tagesstruktur, Arbeitsfähigkeit (AlVG) und „Arbeitsfähig bis 25“, Zugriff von TTHG und TMSG auf den Unterhalt der Eltern, Mindestsicherung (stationärer Satz, Zuschlag, Einsatz der Arbeitskraft), Reform des Sozialhilfe-Grundsatzgesetzes
 - `references/pflege.md` – Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe: Abgrenzung zur Pflege allgemein, Grenzziehung Pflegelaientätigkeit/Fachpflege, Pflegeassessment, Delegation (GuKG, ÄrzteG 1998), Medikation, Notfall (Positionspapier der argeSODiT)
+- `references/schnittstellen.md` – Abgrenzung zu anderen Systemen (im Aufbau): Prüfschema, Alter, Therapien, berufliche Integration, Gesundheitssystem (Pflege), Suchterkrankungen
 - `references/betriebsbewilligung.md` – Betriebsbewilligung (§ 41 TTHG) aus Sicht der Dienstleisterin: Unterlagen, Zeitpunkte, Änderungsanträge, Lokalaugenschein, Parteiengehör (vereinbarte Praxis Abteilung – argeSODiT)
 - `references/un-brk.md` – UN-BRK Art. 3 und 19 im Wortlaut, Allgemeine Bemerkung Nr. 5, Leitlinien zur Deinstitutionalisierung, Staatenprüfung 2023, Spannungsfeld zum TTHG, Fachposition SELMA der Lebenshilfe Tirol
 - `references/quellen.md` – Grundlagen mit Fassung, Links auf die Quelltexte (Markdown) und auf das RIS, nicht berücksichtigte Quellen, bekannte Fehler in Quellen
@@ -772,7 +775,7 @@ Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“,
 
 ## Glossar Behindertenhilfe Tirol (`references/glossar.md`)
 
-Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 14.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ### Grundbegriffe (TTHG)
 
@@ -793,7 +796,8 @@ Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Einkommen (§ 3 lit. i)
 - Leistung (§ 5) ≠ Zuschuss (§ 15)
 - Persönliches Budget (§ 5 Abs. 2): Leistung in Form eines Zuschusses
-- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB)
+- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB); Abgrenzung zu anderen Systemen → `references/schnittstellen.md`
+- „Altersbedingte Behinderung“ (Praxisbegriff, nicht im TTHG; Wissensstand LHT (sts), 14.12.2026): Aufgrund rein altersbedingter Beeinträchtigungen werden keine TTHG-Leistungen gewährt → `references/schnittstellen.md`
 - Rechtsanspruch (§ 2 Abs. 3): auf Leistung, nicht auf Ausmaß, bestimmte Dienstleisterin oder Ort
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2 lit. b; Planungsgrundsatz für den BEP Behindertenhilfe, kein Zugangskriterium im Einzelfall)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
@@ -1942,7 +1946,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 
 ## Quellen (`references/quellen.md`)
 
-Stand: 12.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 14.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ### Staatsvertrag
 - UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen), BGBl. III Nr. 155/2008 i. d. F. der korrigierten deutschsprachigen Übersetzung BGBl. III Nr. 105/2016 (in Kraft seit 16.06.2016). Auszug Art. 3 (Allgemeine Grundsätze) und Art. 19 (Selbstbestimmtes Leben und Inklusion in der Gemeinschaft), aus dem RIS am 12.12.2026; übrige Artikel: Kenntnis vorausgesetzt → un-brk.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/un-brk-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
@@ -2038,6 +2042,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 11.12.2026: Praxisbegriffe Wohnhaus, Werkstätte/Werkstatt, Assistenzeinheit, Rufsystem → glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Einkommen und soziale Absicherung – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Feststellung beim Sozialministeriumservice, Weiterleitung an die Krankenkasse), Waisenpension bei Mitversicherung, Festlegung der Unterhaltshöhe durch die Behörde, Mindestsicherung bei stationärem Wohnen (kein Zuschlag, Gründe für Nichtinanspruchnahme), Auswirkung der SH-GG-Reform (betrifft nur die Mindestsicherung, nicht den TTHG-Kostenbeitrag) → einkommen.md, finanzierung.md
 - Wissensstand LHT (sts), 11.12.2026: Tagesstruktur – Taschengeld ist geltende Rechtslage, „Gehalt statt Taschengeld“ nur politische Bestrebung ohne Gesetzesänderung → einkommen.md
+- Wissensstand LHT (sts), 14.12.2026: Schnittstellen zu anderen Systemen – „altersbedingte Behinderung“ als Praxisbegriff (keine TTHG-Leistungen bei rein altersbedingten Beeinträchtigungen), „überwiegend pflegebedürftig“ kein eigenes Ausschlusskriterium, Krankenbehandlung und medizinische Rehabilitation über die Sozialversicherung, berufliche Integration beim Bund, Pflegeumfang je Leistung → schnittstellen.md, glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
 ### Nicht im Skill berücksichtigt
@@ -2078,6 +2083,67 @@ Bei Fragen zu diesen Quellen darauf hinweisen und auf die Originalquelle (RIS bz
 - Kurzzeit-Richtlinie (Fassung 15.01.2019): verwendet die veraltete Abkürzung „THG“ (= TTHG), im Titel „Menschen mit Behinderung“ (Singular) und „Privatrechtsverwaltung“ (Präambel) neben „Privatwirtschaftsverwaltung“ (§ 5) → in eigenen Texten TTHG, „Menschen mit Behinderungen“, „Privatwirtschaftsverwaltung“; Titel der Richtlinie im Original zitieren
 - Positionspapier der argeSODiT zur Fachpflege (V 3.0, 07.12.2023), Rechtslage überholt: § 3a Abs. 3 GuKG nennt seit BGBl. I Nr. 109/2024 „eine kleine Gruppe“ statt einer Gruppe von höchstens zwölf behinderten Menschen; §§ 83 und 83a GuKG (Tätigkeitsbereiche Pflegeassistenz und Pflegefachassistenz) wurden durch dieselbe Novelle geändert → Tätigkeitslisten (Kapitel 4) nur zur Orientierung, am geltenden GuKG prüfen. Bei Zitaten aus dem Papier dessen Paragraphen nennen und auf die geänderte Rechtslage hinweisen
 - Positionspapier der argeSODiT zur Fachpflege: Nummerierung uneinheitlich (in 3.2.3 „Punkt 4.3.2“ gemeint 3.2.2; Abschnitte 3.3.5.3/3.3.5.4 gemeint 3.2.5.3/3.2.5.4; im Text „4. Notfall“ und „5. Tätigkeitslisten“ mit Unterabschnitten 5.1, 4.2, 4.3, im Inhaltsverzeichnis Tätigkeitslisten als 4. und kein Kapitel Notfall; Kapitelnummer 5 doppelt); verwendet die Abkürzung „THG“ (= TTHG). Stand laut Titelseite 07.12.2023, Fußzeile 12.12.2023
+
+
+---
+
+## Schnittstellen zu anderen Systemen (`references/schnittstellen.md`)
+
+Stand: 14.12.2026. **Im Aufbau:** Die Abschnitte sind noch nicht vollständig ausgearbeitet; was fehlt, steht jeweils unter „Noch nicht im Skill“. Generisches Femininum; Zitate in Originalschreibweise. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+
+Leistungen nach dem TTHG sind von Leistungen anderer Systeme abzugrenzen. Diese Datei stellt die anderen Systeme nur so weit dar, wie es für die Abgrenzung nötig ist. Bereits ausgearbeitete Themen stehen in eigenen Dateien und werden hier nur verlinkt.
+
+### Prüfschema für Abgrenzungsfragen
+
+In dieser Reihenfolge prüfen:
+
+1. **Subsidiarität (§ 2 Abs. 2 TTHG):** Besteht ein Anspruch auf gleichartige oder ähnliche Leistungen nach anderen Rechtsvorschriften oder statutarischen bzw. vertraglichen Regelungen oder ein privatrechtlicher Anspruch gegenüber Dritten mit gleichem Zweck, darf keine TTHG-Leistung gewährt werden. Laut EB zu § 2 keine „Wahlfreiheit“ der Rechtsgrundlage; besonders bedeutsam gegenüber ASVG und Behinderteneinstellungsgesetz, eingehende Prüfung v. a. bei Therapien.
+2. **Zweck der Leistung (EB zu § 2):** Bei einem negativen Kompetenzkonflikt im Einzelfall ist die Zuständigkeit „anhand des Zwecks der beantragten Leistung“ zu beurteilen: Teilhabe (TTHG) oder Versorgung, Pflege, Unterstützung alter Personen (Tiroler Mindestsicherungsgesetz).
+3. **Stärkung der Teilhabe:** Anspruchsvoraussetzung ist die Aussicht, dass die Maßnahme die Teilhabe tatsächlich stärken kann (§ 4 Abs. 1 lit. d TTHG); kann sie das bei der Erbringung nicht, ist die Leistung einzustellen (§ 35 Abs. 4 lit. a TTHG).
+4. **Leistungsumfang laut Leistungsbeschreibung:** Was ist in der konkreten Leistung enthalten (Kerntätigkeiten, Zielgruppe, Ausschlüsse → `references/lb-eckdaten.md`, Quelltexte der Anlagen)?
+
+**Hoher Pflegebedarf schließt Teilhabe nicht aus.** Die EB nennen als Fall für das TMSG Leistungen, deren vorrangiger Zweck die Unterstützung alter Personen oder pflegerische Tätigkeiten „aufgrund einer überwiegenden Pflegebedürftigkeit“ sind, „wobei der Aspekt der Teilhabe dabei vernachlässigbar gering ist“ (EB zu § 2). Maßgeblich ist also nicht die Höhe des Pflegebedarfs, sondern ob Teilhabe noch gestärkt werden kann. Der Begriff „überwiegend pflegebedürftig“ ist in der Praxis schwierig, weil auch Menschen mit höchstem Pflegebedarf ein Recht auf Teilhabe haben (Wissensstand LHT (sts), 14.12.2026). Den Begriff daher nicht als eigenes Ausschlusskriterium verwenden, sondern immer mit dem Teilhabe-Kriterium verbinden (vgl. Art. 19 UN-BRK → `references/un-brk.md`).
+
+### Übersicht
+
+| Schnittstelle | Anderes System | Abgrenzung im Kern | Stand im Skill |
+|---|---|---|---|
+| Alter | Pflege und Betreuung nach dem TMSG (z. B. mobile Dienste, Pflegeheime) | Teilhabe oder Unterstützung im Alter bzw. Pflege | Grundzüge |
+| Therapien | Sozialversicherung (Krankenbehandlung, medizinische Rehabilitation) | Subsidiarität, Zweck der Therapie | Grundzüge |
+| Berufliche Integration | Bund: Sozialministeriumservice, AMS | Zuständigkeit, Richtlinien des Sozialministeriumservice | Grundzüge |
+| Gesundheitssystem (Pflege) | Gesundheitsberufe, mobile Pflege, Hauskrankenpflege | Pflegeumfang je Leistung, Pflegelaientätigkeit oder Fachpflege | teilweise → `references/pflege.md` |
+| Suchterkrankungen | Sucht-Richtlinie des Landes; Gesundheitssystem | eigene Richtlinie außerhalb des TTHG | Grundzüge |
+
+### Alter
+
+- **Abgrenzungskriterium:** Aufgrund rein altersbedingter Beeinträchtigungen werden keine TTHG-Leistungen gewährt. In der Praxis spricht man von „altersbedingten Behinderungen“; der Begriff steht weder im TTHG noch in den EB, ist aber gängige Formulierung (Wissensstand LHT (sts), 14.12.2026).
+- **Rechtsgrundlage:** Mensch mit Behinderungen (§ 3 lit. a TTHG), Anspruchsvoraussetzungen (§ 4 Abs. 1 TTHG, keine Altersgrenze); EB zu § 2 (Zweck Unterstützung alter Personen → TMSG); § 35 Abs. 4 lit. a TTHG mit EB (steht nicht mehr die Teilhabe, sondern die Pflegebedürftigkeit im Vordergrund, können Leistungen der Teilhabe eingestellt werden; benötigte Leistungen wie mobile Dienste oder Pflegeheime über das TMSG).
+- **Planung:** BEP Behindertenhilfe 2027–2031, Empfehlung 43 „Weiterentwicklung der Versorgung von älteren Personen an der Nahtstelle Behindertenhilfe und Pflege“ (→ `references/bep.md`, Details im Original).
+- **Noch nicht im Skill:** Menschen mit Behinderungen, die in Leistungen der Behindertenhilfe alt werden (Weiterführung, Kombination oder Wechsel in die Pflege); Praxis der Bezirksverwaltungsbehörden; Inhalte der BEP-Empfehlung 43; Rechtsgrundlagen der Pflege im TMSG.
+
+### Therapien
+
+- **Abgrenzungskriterium:** Krankenbehandlung ist Sache der Sozialversicherung – auch für Menschen mit Behinderungen (Beispiel: Ein Mensch mit Behinderungen mit Bänderriss erhält Physiotherapie wie alle über die Sozialversicherung). Medizinische Rehabilitation (Wiederherstellung) ist ebenfalls Sache der Sozialversicherung (Wissensstand LHT (sts), 14.12.2026).
+- **Rechtsgrundlage:** Therapien nach § 8 TTHG (Ergotherapie, Logopädie, Physiotherapie; Privatwirtschaftsverwaltung, Anlagen 8–10 zur TTHG-Leistungs-Richtlinie); EB zu § 2 (medizinische Heilbehandlungen sind für Versicherte durchwegs aus der gesetzlichen Sozialversicherung zu erbringen, Subsidiarität insbesondere bei Therapien prüfen); EB zu § 8 (Therapien grundsätzlich primär Leistungen der Sozialversicherungen, eingehende Prüfung der Subsidiarität; ko-finanzierte Projekte nach § 46 Abs. 3 als Lösungsansatz). Psychologische Behandlung (BHI) ist nicht mehr im TTHG (→ `references/leistungskatalog.md`); Psychotherapie ist laut EB ausschließlich Leistung der Sozialversicherungsträger.
+- **Noch nicht im Skill:** Abgrenzungskriterien aus den Anlagen 8–10 zur TTHG-Leistungs-Richtlinie (Zielgruppe, Zweck); Therapien-Richtlinie; Sozialpädiatrische Versorgungs-Richtlinie (Therapien für Kinder und Jugendliche in Zentren); Rechtsgrundlagen der Sozialversicherung (Krankenbehandlung, medizinische Rehabilitation).
+
+### Berufliche Integration
+
+- **Abgrenzungskriterium:** Die berufliche Integration liegt in der Zuständigkeit des Bundes (Sozialministeriumservice); maßgeblich sind vor allem die Richtlinien des Sozialministeriumservice. Abzugrenzen ist insbesondere die Persönliche Assistenz am Arbeitsplatz (Wissensstand LHT (sts), 14.12.2026).
+- **Rechtsgrundlage:** Leistungen zur Teilhabe am Arbeitsleben (§ 11 TTHG), u. a. Inklusive Arbeit (BIA/PIA) und Persönliche Assistenz am Arbeitsplatz (BBA, § 11 Abs. 2 lit. h); EB zu § 2 (Subsidiarität gegenüber ASVG und Behinderteneinstellungsgesetz; z. B. keine Lohnkostenzuschüsse nach dem TTHG, wenn der Mensch mit Behinderungen eine Einschätzung nach § 14 Abs. 3 BEinstG nicht vornehmen lässt). Zu den Ebenen der Persönlichen Assistenz → SKILL.md, Sprachregel 14, und `references/glossar.md`. Arbeitsfähigkeit und „Arbeitsfähig bis 25“ → `references/einkommen.md`.
+- **Noch nicht im Skill:** Richtlinien des Sozialministeriumservice (u. a. Persönliche Assistenz am Arbeitsplatz, NEBA); Abgrenzung BBA ↔ Persönliche Assistenz des Sozialministeriumservice; Arbeitsplatzzuschuss-Verordnung; Behinderteneinstellungsgesetz.
+
+### Gesundheitssystem (Pflege)
+
+- **Abgrenzungskriterium:** Der Pflegeumfang ist je Leistung verschieden: In manchen Leistungen ist Pflege voll umfasst (z. B. Wohnen exklusive Tagesstruktur, BWH/BWHI), in anderen gehört Pflegelaientätigkeit dazu, Fachpflege jedoch nicht (z. B. Persönliche Assistenz, BB; Mobile Begleitung, BMB) (Wissensstand LHT (sts), 14.12.2026).
+- **Rechtsgrundlage und Grenzziehung:** Grenze Pflegelaientätigkeit ↔ Fachpflege, Delegation, Pflegeassessment, Bezug in den Leistungsbeschreibungen (z. B. Anlage 18 zur TTHG-Leistungs-Verordnung: „professionelle pflegerische Versorgung“) → `references/pflege.md`.
+- **Noch nicht im Skill:** Übersicht Pflegeumfang für alle Leistungen; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+
+### Suchterkrankungen
+
+- **Abgrenzungskriterium:** Leistungen für Menschen mit Suchterkrankungen werden nicht nach dem TTHG, sondern nach der Sucht-Richtlinie des Landes gewährt (Privatwirtschaftsverwaltung; laut Präambel bis zum Vorliegen von Leistungsbeschreibungen im Suchtbereich, eine spätere Aufnahme ins TTHG ist vorgesehen).
+- **Rechtsgrundlage:** Sucht-Richtlinie (Fassung 07.07.2020): Ziele nach dem Muster des TTHG (§ 1), eigene Subsidiaritätsbestimmung (§ 2), eigene Begriffsbestimmung „Mensch mit Suchterkrankungen“ (§ 3), stunden-, einheits- und tagsatzfinanzierte Leistungen (§§ 5, 6). Die Richtlinie ist im Skill noch nicht eingearbeitet; Quelltext und Original → `references/quellen.md`.
+- **Noch nicht im Skill:** Abgrenzung zur Sozialpsychiatrie nach dem TTHG und zum Gesundheitssystem (Entzug, Therapie); Zusammentreffen von Suchterkrankung und Behinderungen; Leistungen und Dienstleisterinnen im Suchtbereich; BEP psychosoziale Versorgung (Sucht als Teil der psychosozialen Versorgung → `references/bep-psychosozial.md`).
 
 
 ---

@@ -1,6 +1,6 @@
 # Quellen
 
-Stand: 12.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
+Stand: 14.12.2026. Grundlagen dieses Skills mit Fassung. „Quelltext“ verlinkt eine Markdown-Fassung des Dokuments (aus Word umgewandelt, ohne Bilder). Bei Detailfragen und vor Verwendung in verbindlichen Texten die Originalquelle prüfen (RIS bzw. Land Tirol). „Original“ verlinkt die Fassung beim Land Tirol; „RIS“ die geltende Fassung im Rechtsinformationssystem des Bundes.
 
 ## Staatsvertrag
 - UN-Behindertenrechtskonvention (Übereinkommen über die Rechte von Menschen mit Behinderungen), BGBl. III Nr. 155/2008 i. d. F. der korrigierten deutschsprachigen Übersetzung BGBl. III Nr. 105/2016 (in Kraft seit 16.06.2016). Auszug Art. 3 (Allgemeine Grundsätze) und Art. 19 (Selbstbestimmtes Leben und Inklusion in der Gemeinschaft), aus dem RIS am 12.12.2026; übrige Artikel: Kenntnis vorausgesetzt → un-brk.md – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/un-brk-auszug.md) – RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006062
@@ -96,6 +96,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 11.12.2026: Praxisbegriffe Wohnhaus, Werkstätte/Werkstatt, Assistenzeinheit, Rufsystem → glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Einkommen und soziale Absicherung – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Feststellung beim Sozialministeriumservice, Weiterleitung an die Krankenkasse), Waisenpension bei Mitversicherung, Festlegung der Unterhaltshöhe durch die Behörde, Mindestsicherung bei stationärem Wohnen (kein Zuschlag, Gründe für Nichtinanspruchnahme), Auswirkung der SH-GG-Reform (betrifft nur die Mindestsicherung, nicht den TTHG-Kostenbeitrag) → einkommen.md, finanzierung.md
 - Wissensstand LHT (sts), 11.12.2026: Tagesstruktur – Taschengeld ist geltende Rechtslage, „Gehalt statt Taschengeld“ nur politische Bestrebung ohne Gesetzesänderung → einkommen.md
+- Wissensstand LHT (sts), 14.12.2026: Schnittstellen zu anderen Systemen – „altersbedingte Behinderung“ als Praxisbegriff (keine TTHG-Leistungen bei rein altersbedingten Beeinträchtigungen), „überwiegend pflegebedürftig“ kein eigenes Ausschlusskriterium, Krankenbehandlung und medizinische Rehabilitation über die Sozialversicherung, berufliche Integration beim Bund, Pflegeumfang je Leistung → schnittstellen.md, glossar.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
 ## Nicht im Skill berücksichtigt

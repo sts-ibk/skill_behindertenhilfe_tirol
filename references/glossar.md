@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 14.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -21,7 +21,8 @@ Stand: 12.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Einkommen (§ 3 lit. i)
 - Leistung (§ 5) ≠ Zuschuss (§ 15)
 - Persönliches Budget (§ 5 Abs. 2): Leistung in Form eines Zuschusses
-- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB)
+- Subsidiarität (§ 2 Abs. 2): keine Wahlfreiheit der Rechtsgrundlage, vorrangige Ansprüche sind auszuschöpfen; strenger Prüfmaßstab v. a. bei Arbeit und Therapien (EB); Abgrenzung zu anderen Systemen → `references/schnittstellen.md`
+- „Altersbedingte Behinderung“ (Praxisbegriff, nicht im TTHG; Wissensstand LHT (sts), 14.12.2026): Aufgrund rein altersbedingter Beeinträchtigungen werden keine TTHG-Leistungen gewährt → `references/schnittstellen.md`
 - Rechtsanspruch (§ 2 Abs. 3): auf Leistung, nicht auf Ausmaß, bestimmte Dienstleisterin oder Ort
 - Vorrang mobil vor stationär (§ 2 Abs. 4; laut EB Planungsgrundsatz, weder Anspruch auf noch Zwang zu einer mobilen Leistung); berufliche Integration vor Tagesstruktur in Einrichtungen (§ 44 Abs. 2 lit. b; Planungsgrundsatz für den BEP Behindertenhilfe, kein Zugangskriterium im Einzelfall)
 - Hoheitsverwaltung (§ 26 Abs. 1): Bescheid der Bezirksverwaltungsbehörde; Konkretisierung per Verordnung
