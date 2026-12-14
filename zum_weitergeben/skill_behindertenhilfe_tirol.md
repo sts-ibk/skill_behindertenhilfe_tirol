@@ -143,7 +143,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 
 ## Referenzen
 
-- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art
+- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art; Leistungsumfang je Leistung (Wohnraum, Pflege, Mahlzeiten)
 - `references/traegerbezeichnungen.md` – trägerspezifische Leistungsbezeichnungen einzelner Dienstleisterinnen (derzeit Lebenshilfe Tirol), Spalte 1 = Leistungscode
 - `references/lb-eckdaten.md` – Eckdaten je Leistungsbeschreibung
 - `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards
@@ -1771,7 +1771,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 
 ## Leistungskatalog Behindertenhilfe Tirol (`references/leistungskatalog.md`)
 
-Stand: 08.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
+Stand: 14.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
 
 Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · PN = Psychiatrische Nachsorge (Herkunft des Codes; Wissensstand LHT (sts), 08.12.2026) · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
 
@@ -1819,6 +1819,54 @@ Hinweise aus den Erläuternden Bemerkungen (EB, Stand Stammfassung 2018): Tagesb
 Gruppen 1–7 entsprechen §§ 6–12 TTHG; Gruppe 2 = Therapien (§ 8), Gruppe 3 = Kommunikation und Orientierung (§ 7).
 
 Leistungen nach § 5 Abs. 1 lit. a bis g TTHG können auch als persönliches Budget und damit als Zuschuss gewährt werden (§ 5 Abs. 2 TTHG); Details regelt die Persönliches Budget-Richtlinie.
+
+### Leistungsumfang: Wohnraum, Pflege, Mahlzeiten
+
+Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquelle. Dient der Abgrenzung zu anderen Systemen (→ `references/schnittstellen.md`, Fachpflege und Pflegelaientätigkeit → `references/pflege.md`). „?“ = noch offen.
+
+**Legende:**
+- **Wohnraum:** ja = Bereitstellung von Wohnraum (bei stationären Leistungen).
+- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung). Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
+- **Mahlzeiten:** **2/3** = an Arbeitstagen 2, an Wochenenden und Feiertagen 3 Mahlzeiten je Tag (Wohnen) · **1** = eine Mahlzeit je Anwesenheitstag (Arbeiten in ambulanten Einrichtungen bzw. Leistungen).
+
+| Leistung | Leistungscode | Wohnraum | Pflege | Mahlzeiten | Anmerkung |
+|---|---|---|---|---|---|
+| Persönliche Assistenz | BB | – | L | – | |
+| Familienunterstützung für Kinder und Jugendliche | BFE | – | L | – | |
+| Mobile Begleitung | BMB | – | L | – | |
+| Sozialpsychiatrische Einzelbegleitung/Case-Management | PN | – | L | – | |
+| Ergotherapie | BHE | – | T | – | |
+| Logopädie | BHL | – | T | – | |
+| Physiotherapie | BHP | – | T | – | |
+| Psychologische Behandlung | BHI | – | T | – | nicht im TTHG |
+| Unterstützte Kommunikation | BSG | – | ? | – | |
+| Begleitung von Menschen mit Sehbehinderungen oder Blindheit | BBG | – | ? | – | |
+| Dolmetschleistungen | BGD | – | ? | – | |
+| Einzelförderung für Menschen mit Autismus-Spektrum-Störungen | BEF | – | T | – | |
+| Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen | BGF | – | T | – | |
+| Förderung im häuslichen Umfeld | BHF | – | T | – | |
+| Mobile Frühförderung | BKFF | – | T | – | |
+| Mobile Förderung für Kinder und Jugendliche ab dem 6. Lebensjahr | BKJF | – | T | – | |
+| Hausunterricht für schulpflichtige Kinder und Jugendliche | BSHU | – | T | – | |
+| Eltern-Kind-Gruppe | BKEK/BKEL | – | T | – | |
+| Tagesbetreuung für Kinder und Jugendliche | BSE/BLE/BSEI | – | V (Anw.) ? | ? | Pflegegeld 25 % |
+| Internat | BSI/BLI/BSII | ja | ? | 2/3 ? | Pflegegeld 70 % |
+| Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie | PWGJ | ja | ? | ? | Pflegegeld 70 %; Anlage 7 zur VO: „Verpflegung und gegebenenfalls Pflege“ |
+| Berufsvorbereitung | BABV | – | V (Anw.) | 1 | Pflegegeld 25 % |
+| Tagesstruktur | BATH/BATI | – | V (Anw.) | 1 | Pflegegeld 25 %; Anlage 9 zur VO: „Unterstützung im pflegerischen Bereich“, „Verpflegung“ |
+| Intensivbegleitung | BIB | wie Hauptleistung | wie Hauptleistung | wie Hauptleistung | Zusatzleistung |
+| Tagesstruktur – Sozialpsychiatrie | PABI/PATH | – | ? | 1 | kein Kostenbeitrag |
+| Berufsvorbereitung – Sozialpsychiatrie | PABV | – | ? | 1 (ambulant) | kein Kostenbeitrag |
+| Tagesstruktur in Wohnhäusern | BTW/BTWI | – | V (Anw.) | 1 | kein Kostenbeitrag; Anlage 13 zur VO: „Unterstützung im pflegerischen Bereich“ |
+| Inklusive Arbeit | BIA/PIA | – | L | – | mobil |
+| Persönliche Assistenz am Arbeitsplatz | BBA | – | L | – | mobil |
+| Wohnen exklusive Berufsvorbereitung | BVW | ja | V | 2/3 | Pflegegeld 80 % |
+| Begleitetes Wohnen in einer Wohngemeinschaft | BWG | ja | ? | 2/3 | Pflegegeld 30 % |
+| Wohnen exklusive Tagesstruktur | BWH/BWHI | ja | V | 2/3 | Pflegegeld 80 %; Anlage 18 zur VO: „professionelle pflegerische Versorgung“ |
+| Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | PWG | ja | ? | 2/3 | Pflegegeld 30 % |
+| Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | PWGG/PWGI | ja | ? | 2/3 und 1 ? | Pflegegeld 30 %; inklusive Tagesstruktur |
+
+Offen: Pflegeumfang bei Kommunikation und Orientierung (BSG, BBG, BGD), Internat und PWGJ (70 %), Wohngemeinschaften und sozialpsychiatrischem Wohnen (30 %) sowie bei Tagesstruktur und Berufsvorbereitung – Sozialpsychiatrie (kein Kostenbeitrag); Mahlzeiten bei Tagesbetreuung für Kinder und Jugendliche, Internat, PWGJ und PWGG/PWGI (Leistungen inklusive Tagesstruktur).
 
 
 ---
@@ -2043,6 +2091,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 11.12.2026: Einkommen und soziale Absicherung – Familienbeihilfe in der Praxis, 21-Jahres-Grenze, Beratungshinweis Übergang mit 18 (Feststellung beim Sozialministeriumservice, Weiterleitung an die Krankenkasse), Waisenpension bei Mitversicherung, Festlegung der Unterhaltshöhe durch die Behörde, Mindestsicherung bei stationärem Wohnen (kein Zuschlag, Gründe für Nichtinanspruchnahme), Auswirkung der SH-GG-Reform (betrifft nur die Mindestsicherung, nicht den TTHG-Kostenbeitrag) → einkommen.md, finanzierung.md
 - Wissensstand LHT (sts), 11.12.2026: Tagesstruktur – Taschengeld ist geltende Rechtslage, „Gehalt statt Taschengeld“ nur politische Bestrebung ohne Gesetzesänderung → einkommen.md
 - Wissensstand LHT (sts), 14.12.2026: Schnittstellen zu anderen Systemen – „altersbedingte Behinderung“ als Praxisbegriff (keine TTHG-Leistungen bei rein altersbedingten Beeinträchtigungen), „überwiegend pflegebedürftig“ kein eigenes Ausschlusskriterium, Krankenbehandlung und medizinische Rehabilitation über die Sozialversicherung, berufliche Integration beim Bund, Pflegeumfang je Leistung → schnittstellen.md, glossar.md
+- Wissensstand LHT (sts), 14.12.2026: Leistungsumfang je Leistung – Wohnraum, Pflege (vollständig = Kostenbeitrag aus Pflegegeld 80 %, bei Arbeit 25 % vollständig während der Anwesenheit; Pflegelaientätigkeit; teilweise), Mahlzeiten (Wohnen 2 an Arbeitstagen, 3 an Wochenenden und Feiertagen; Arbeiten in ambulanten Einrichtungen 1) → leistungskatalog.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
 ### Nicht im Skill berücksichtigt
@@ -2137,7 +2186,8 @@ In dieser Reihenfolge prüfen:
 
 - **Abgrenzungskriterium:** Der Pflegeumfang ist je Leistung verschieden: In manchen Leistungen ist Pflege voll umfasst (z. B. Wohnen exklusive Tagesstruktur, BWH/BWHI), in anderen gehört Pflegelaientätigkeit dazu, Fachpflege jedoch nicht (z. B. Persönliche Assistenz, BB; Mobile Begleitung, BMB) (Wissensstand LHT (sts), 14.12.2026).
 - **Rechtsgrundlage und Grenzziehung:** Grenze Pflegelaientätigkeit ↔ Fachpflege, Delegation, Pflegeassessment, Bezug in den Leistungsbeschreibungen (z. B. Anlage 18 zur TTHG-Leistungs-Verordnung: „professionelle pflegerische Versorgung“) → `references/pflege.md`.
-- **Noch nicht im Skill:** Übersicht Pflegeumfang für alle Leistungen; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Pflegeumfang je Leistung** (vollständig, Pflegelaientätigkeit, teilweise) → `references/leistungskatalog.md`, Abschnitt „Leistungsumfang“.
+- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
 
 ### Suchterkrankungen
 

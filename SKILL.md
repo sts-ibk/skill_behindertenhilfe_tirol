@@ -143,7 +143,7 @@ Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordn
 
 ## Referenzen
 
-- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art
+- `references/leistungskatalog.md` – alle Leistungen mit §, Leistungscode, Kurzbezeichnung, Gruppe, Normebene, Art; Leistungsumfang je Leistung (Wohnraum, Pflege, Mahlzeiten)
 - `references/traegerbezeichnungen.md` – trägerspezifische Leistungsbezeichnungen einzelner Dienstleisterinnen (derzeit Lebenshilfe Tirol), Spalte 1 = Leistungscode
 - `references/lb-eckdaten.md` – Eckdaten je Leistungsbeschreibung
 - `references/lb-mustertext.md` – Gerüst und gemeinsamer Text der Qualitätsstandards

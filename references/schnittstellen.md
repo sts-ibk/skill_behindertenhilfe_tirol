@@ -48,7 +48,8 @@ In dieser Reihenfolge prüfen:
 
 - **Abgrenzungskriterium:** Der Pflegeumfang ist je Leistung verschieden: In manchen Leistungen ist Pflege voll umfasst (z. B. Wohnen exklusive Tagesstruktur, BWH/BWHI), in anderen gehört Pflegelaientätigkeit dazu, Fachpflege jedoch nicht (z. B. Persönliche Assistenz, BB; Mobile Begleitung, BMB) (Wissensstand LHT (sts), 14.12.2026).
 - **Rechtsgrundlage und Grenzziehung:** Grenze Pflegelaientätigkeit ↔ Fachpflege, Delegation, Pflegeassessment, Bezug in den Leistungsbeschreibungen (z. B. Anlage 18 zur TTHG-Leistungs-Verordnung: „professionelle pflegerische Versorgung“) → `references/pflege.md`.
-- **Noch nicht im Skill:** Übersicht Pflegeumfang für alle Leistungen; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
+- **Pflegeumfang je Leistung** (vollständig, Pflegelaientätigkeit, teilweise) → `references/leistungskatalog.md`, Abschnitt „Leistungsumfang“.
+- **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (siehe dort); Abgrenzung Pflegelaientätigkeit ↔ teilweise; wer Fachpflege bei mobilen Leistungen erbringt und finanziert (mobile Pflege, Hauskrankenpflege) und deren Rechtsgrundlagen; Verhältnis zum Pflegegeld (Pflegegeld als Thema der Finanzierung → `references/finanzierung.md`).
 
 ## Suchterkrankungen
 

@@ -1,6 +1,6 @@
 # Leistungskatalog Behindertenhilfe Tirol
 
-Stand: 08.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
+Stand: 14.12.2026. Bezeichnungen nach TTHG verbindlich. Trägerspezifische Bezeichnungen einzelner Dienstleisterinnen (z. B. Lebenshilfe Tirol) → traegerbezeichnungen.md.
 
 Legende: RL = Richtlinie (Privatwirtschaftsverwaltung) · VO = Verordnung (Hoheitsverwaltung) · Leistungscode mit B = traditionelle Behindertenhilfe, P = Sozialpsychiatrie · PN = Psychiatrische Nachsorge (Herkunft des Codes; Wissensstand LHT (sts), 08.12.2026) · Schrägstrich im Leistungscode = mehrere Tarife für dieselbe Leistung (I am Ende = Intensivtarif ab Pflegegeld Stufe 5, also höherer Unterstützungsbedarf; K/L vermutlich kleine/große Gruppe; Ausnahme PABI/PATH: verschiedene Zielgruppen, siehe Fn. 5) · Tarifart laut Anlage Tarife zur Tarif- und Abrechnungs-VO: S = Stundensatz, TS = Tagsatz, – = kein Tarif in der Anlage (Beträge → finanzierung.md)
 
@@ -48,3 +48,51 @@ Hinweise aus den Erläuternden Bemerkungen (EB, Stand Stammfassung 2018): Tagesb
 Gruppen 1–7 entsprechen §§ 6–12 TTHG; Gruppe 2 = Therapien (§ 8), Gruppe 3 = Kommunikation und Orientierung (§ 7).
 
 Leistungen nach § 5 Abs. 1 lit. a bis g TTHG können auch als persönliches Budget und damit als Zuschuss gewährt werden (§ 5 Abs. 2 TTHG); Details regelt die Persönliches Budget-Richtlinie.
+
+## Leistungsumfang: Wohnraum, Pflege, Mahlzeiten
+
+Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquelle. Dient der Abgrenzung zu anderen Systemen (→ `references/schnittstellen.md`, Fachpflege und Pflegelaientätigkeit → `references/pflege.md`). „?“ = noch offen.
+
+**Legende:**
+- **Wohnraum:** ja = Bereitstellung von Wohnraum (bei stationären Leistungen).
+- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung). Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
+- **Mahlzeiten:** **2/3** = an Arbeitstagen 2, an Wochenenden und Feiertagen 3 Mahlzeiten je Tag (Wohnen) · **1** = eine Mahlzeit je Anwesenheitstag (Arbeiten in ambulanten Einrichtungen bzw. Leistungen).
+
+| Leistung | Leistungscode | Wohnraum | Pflege | Mahlzeiten | Anmerkung |
+|---|---|---|---|---|---|
+| Persönliche Assistenz | BB | – | L | – | |
+| Familienunterstützung für Kinder und Jugendliche | BFE | – | L | – | |
+| Mobile Begleitung | BMB | – | L | – | |
+| Sozialpsychiatrische Einzelbegleitung/Case-Management | PN | – | L | – | |
+| Ergotherapie | BHE | – | T | – | |
+| Logopädie | BHL | – | T | – | |
+| Physiotherapie | BHP | – | T | – | |
+| Psychologische Behandlung | BHI | – | T | – | nicht im TTHG |
+| Unterstützte Kommunikation | BSG | – | ? | – | |
+| Begleitung von Menschen mit Sehbehinderungen oder Blindheit | BBG | – | ? | – | |
+| Dolmetschleistungen | BGD | – | ? | – | |
+| Einzelförderung für Menschen mit Autismus-Spektrum-Störungen | BEF | – | T | – | |
+| Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen | BGF | – | T | – | |
+| Förderung im häuslichen Umfeld | BHF | – | T | – | |
+| Mobile Frühförderung | BKFF | – | T | – | |
+| Mobile Förderung für Kinder und Jugendliche ab dem 6. Lebensjahr | BKJF | – | T | – | |
+| Hausunterricht für schulpflichtige Kinder und Jugendliche | BSHU | – | T | – | |
+| Eltern-Kind-Gruppe | BKEK/BKEL | – | T | – | |
+| Tagesbetreuung für Kinder und Jugendliche | BSE/BLE/BSEI | – | V (Anw.) ? | ? | Pflegegeld 25 % |
+| Internat | BSI/BLI/BSII | ja | ? | 2/3 ? | Pflegegeld 70 % |
+| Vollzeitbegleitetes Wohnen für Kinder und Jugendliche inklusive Tagesstruktur – Sozialpsychiatrie | PWGJ | ja | ? | ? | Pflegegeld 70 %; Anlage 7 zur VO: „Verpflegung und gegebenenfalls Pflege“ |
+| Berufsvorbereitung | BABV | – | V (Anw.) | 1 | Pflegegeld 25 % |
+| Tagesstruktur | BATH/BATI | – | V (Anw.) | 1 | Pflegegeld 25 %; Anlage 9 zur VO: „Unterstützung im pflegerischen Bereich“, „Verpflegung“ |
+| Intensivbegleitung | BIB | wie Hauptleistung | wie Hauptleistung | wie Hauptleistung | Zusatzleistung |
+| Tagesstruktur – Sozialpsychiatrie | PABI/PATH | – | ? | 1 | kein Kostenbeitrag |
+| Berufsvorbereitung – Sozialpsychiatrie | PABV | – | ? | 1 (ambulant) | kein Kostenbeitrag |
+| Tagesstruktur in Wohnhäusern | BTW/BTWI | – | V (Anw.) | 1 | kein Kostenbeitrag; Anlage 13 zur VO: „Unterstützung im pflegerischen Bereich“ |
+| Inklusive Arbeit | BIA/PIA | – | L | – | mobil |
+| Persönliche Assistenz am Arbeitsplatz | BBA | – | L | – | mobil |
+| Wohnen exklusive Berufsvorbereitung | BVW | ja | V | 2/3 | Pflegegeld 80 % |
+| Begleitetes Wohnen in einer Wohngemeinschaft | BWG | ja | ? | 2/3 | Pflegegeld 30 % |
+| Wohnen exklusive Tagesstruktur | BWH/BWHI | ja | V | 2/3 | Pflegegeld 80 %; Anlage 18 zur VO: „professionelle pflegerische Versorgung“ |
+| Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | PWG | ja | ? | 2/3 | Pflegegeld 30 % |
+| Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | PWGG/PWGI | ja | ? | 2/3 und 1 ? | Pflegegeld 30 %; inklusive Tagesstruktur |
+
+Offen: Pflegeumfang bei Kommunikation und Orientierung (BSG, BBG, BGD), Internat und PWGJ (70 %), Wohngemeinschaften und sozialpsychiatrischem Wohnen (30 %) sowie bei Tagesstruktur und Berufsvorbereitung – Sozialpsychiatrie (kein Kostenbeitrag); Mahlzeiten bei Tagesbetreuung für Kinder und Jugendliche, Internat, PWGJ und PWGG/PWGI (Leistungen inklusive Tagesstruktur).
