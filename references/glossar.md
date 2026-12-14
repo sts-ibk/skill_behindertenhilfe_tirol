@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 14.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 15.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -77,6 +77,16 @@ Stand: 14.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz; Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
 - Grundleistung – Integration: Leistungsart nach der Reform des Sozialhilfe-Grundsatzgesetzes (§ 5a i. d. F. der Regierungsvorlage) für Arbeitsfähige, die nicht ins Erwerbsleben integriert und nicht ausgenommen sind; noch nicht geltendes Recht in Tirol
 
+## Begriffe zur beruflichen Integration (→ `references/berufliche-integration.md`)
+
+- Begünstigte Behinderte (§ 2 BEinstG): Grad der Behinderung von mindestens 50 vH, Feststellung durch das Sozialministeriumservice (§ 14 BEinstG; der Behindertenpass ist kein Nachweis); nicht begünstigt u. a., wer ohne sozialversicherungspflichtiges Dienstverhältnis auch auf einem geschützten Arbeitsplatz oder in einem Integrativen Betrieb nicht erwerbstätig sein kann (§ 2 Abs. 2 lit. d). Gesetzesbegriff; in eigenen Texten „Menschen mit Behinderungen mit festgestellter Begünstigung“ möglich
+- Ausgleichstaxfonds: Fonds beim Sozialministerium, aus dem die Förderungen nach § 6 Abs. 2 BEinstG finanziert werden; kein Rechtsanspruch auf Leistungen (§ 10a Abs. 4 BEinstG)
+- NEBA (Netzwerk Berufliche Assistenz): Dachmarke des Sozialministeriumservice für Jugendcoaching, AusbildungsFit, Berufsausbildungsassistenz, Arbeitsassistenz, Jobcoaching und Betriebsservice (§ 6 Abs. 2 lit. d BEinstG); keine Leistungen nach dem TTHG
+- Persönliche Assistenz am Arbeitsplatz: zwei Leistungen gleichen Namens – BBA nach § 11 Abs. 2 lit. h TTHG (nur mit Inklusiver Arbeit) und PAA des Sozialministeriumservice nach Richtlinie; immer angeben, welche gemeint ist (→ Sprachregel 14 in SKILL.md)
+- Assistenz-Servicestelle: Trägerorganisation, über die die PAA des Sozialministeriumservice organisiert wird (mindestens eine je Bundesland, PAA-Richtlinie)
+- Assistenzkonferenz: regionale Begleitgruppe des Sozialministeriumservice je Bundesland zur PAA, in der u. a. das Land vertreten sein soll; berät, genehmigt nicht (PAA-Richtlinie)
+- Integrativer Betrieb: Unternehmen nach § 11 BEinstG mit geförderten Arbeitsplätzen für begünstigte Behinderte (im Skill nur erwähnt)
+
 ## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)
 
 - Deinstitutionalisierung (Leitziel des BEP; UN-Leitlinien; → Abschnitt UN-BRK unten), Expertise-Gruppe, Reflexions-Gruppe, Bedarfsmeldestelle (Wunsch der Expertise-Gruppen; Anlaufstelle bleiben die Bezirksverwaltungsbehörden), Nahtstellen (Zuständigkeiten außerhalb der Behindertenhilfe)
@@ -92,7 +102,7 @@ Stand: 14.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - **Entkoppelung bzw. Trennung von Wohnraum und Unterstützung:** Wohnung (z. B. eigener Mietvertrag) und Unterstützungsleistung unabhängig voneinander; Gegenbild zum Wohnplatz in einer Einrichtung mit Gesamtpaket (Allgemeine Bemerkung Nr. 5, Abs. 17, 36; Leitlinien Ziff. 32; SELMA).
 - **„Satelliten“-Wohnformen** (Allgemeine Bemerkung Nr. 5, Abs. 49): Wohnungen oder Häuser, die individuelles Wohnen nur anscheinend bieten, aber von einer Einrichtung abhängig sind.
 - **Persönliche Assistenz im Sinn der UN-BRK:** von der Nutzerin gesteuerte Unterstützung (Finanzierung unter ihrer Kontrolle, Wahl und Anleitung der Assistentinnen, eins zu eins) (Allgemeine Bemerkung Nr. 5, Abs. 16 lit. d). Weiter als die Leistung Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG; Begriffe im Text auseinanderhalten.
-- **Persönliche Assistenz – Ebenen unterscheiden** (Wissensstand LHT (sts), 12.12.2026): Der Begriff wird häufig und mehrdeutig verwendet. (1) Allgemeine Bemerkung Nr. 5: keine exakt definierte Leistung, sondern Kriterien, an denen deinstitutionalisierte Unterstützung erkennbar ist (Abs. 16 lit. d); (2) Leistung Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG (BB, Anlage 1 zur TTHG-Leistungs-Richtlinie); (3) Leistung Persönliche Assistenz am Arbeitsplatz nach § 11 Abs. 2 lit. h TTHG (BBA); (4) Persönliche Assistenz des Sozialministeriumservice in der beruflichen Integration – im Skill noch nicht berücksichtigt, auf die Originalquelle verweisen. Im Text immer die gemeinte Ebene benennen.
+- **Persönliche Assistenz – Ebenen unterscheiden** (Wissensstand LHT (sts), 12.12.2026): Der Begriff wird häufig und mehrdeutig verwendet. (1) Allgemeine Bemerkung Nr. 5: keine exakt definierte Leistung, sondern Kriterien, an denen deinstitutionalisierte Unterstützung erkennbar ist (Abs. 16 lit. d); (2) Leistung Persönliche Assistenz nach § 6 Abs. 2 lit. a TTHG (BB, Anlage 1 zur TTHG-Leistungs-Richtlinie); (3) Leistung Persönliche Assistenz am Arbeitsplatz nach § 11 Abs. 2 lit. h TTHG (BBA); (4) Persönliche Assistenz am Arbeitsplatz des Sozialministeriumservice (PAA, § 6 Abs. 2 lit. d BEinstG, Förderung ohne Rechtsanspruch nach Richtlinie) → `references/berufliche-integration.md`. Davon zu unterscheiden ist die Harmonisierung der Persönlichen Assistenz außerhalb des Arbeitsplatzes nach § 33 BBG (betrifft Ebene 2, im Skill nicht ausgeführt). Im Text immer die gemeinte Ebene benennen.
 - **Persönliches Team** (SELMA, Lebenshilfe Tirol; kein TTHG-Begriff): von der begleiteten Person gewählte und angeleitete Assistentinnen mit und ohne facheinschlägige Ausbildung, bei Bedarf mit Unterstützung beim Anleiten.
 - **Abschließende Bemerkungen, Allgemeine Bemerkung, Leitlinien:** Dokumente des UN-Ausschusses für die Rechte von Menschen mit Behinderungen (Empfehlungen an einen Vertragsstaat bzw. Auslegung der UN-BRK); keine Rechtsnormen.
 
@@ -117,7 +127,7 @@ Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen 
 
 ## Abkürzungen
 
-- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS (Arbeitsmarktservice) · AMSG (Arbeitsmarktservicegesetz) · AlVG (Arbeitslosenversicherungsgesetz 1977) · PVA (Pensionsversicherungsanstalt) · AF25 („Arbeitsfähig bis 25“) · SH-GG (Sozialhilfe-Grundsatzgesetz) · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
+- TTHG · UN-BRK · GuKG (Gesundheits- und Krankenpflegegesetz) · ÄrzteG 1998 · UBV (Ausbildungsmodul „Unterstützung bei der Basisversorgung“) · DGKP (gehobener Dienst für Gesundheits- und Krankenpflege) · PA (Pflegeassistenz) · PFA (Pflegefachassistenz) · BEP (mit Zusatz: BEP Behindertenhilfe, BEP psychosoziale Versorgung) · LB · LB-Gruppe (Leistungsbeschreibungsgruppe) · VO · RL · QG · VZÄ · MAG · ASS · AMS (Arbeitsmarktservice) · BEinstG (Behinderteneinstellungsgesetz) · BBG (Bundesbehindertengesetz) · NEBA (Netzwerk Berufliche Assistenz) · PAA (Persönliche Assistenz am Arbeitsplatz; Kurzbezeichnung für beide Leistungen gleichen Namens – im Leistungskatalog für BBA, beim Sozialministeriumservice für dessen Förderung; daher immer mit Leistungscode BBA bzw. „PAA des Sozialministeriumservice“) · AMSG (Arbeitsmarktservicegesetz) · AlVG (Arbeitslosenversicherungsgesetz 1977) · PVA (Pensionsversicherungsanstalt) · AF25 („Arbeitsfähig bis 25“) · SH-GG (Sozialhilfe-Grundsatzgesetz) · WCAG · ASVG · K&J, TS, BV, SP (nur intern)
 
 ## Organisation
 

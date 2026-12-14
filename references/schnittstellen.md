@@ -1,6 +1,6 @@
 # Schnittstellen zu anderen Systemen
 
-Stand: 14.12.2026. **Im Aufbau:** Die Abschnitte sind noch nicht vollständig ausgearbeitet; was fehlt, steht jeweils unter „Noch nicht im Skill“. Generisches Femininum; Zitate in Originalschreibweise. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 15.12.2026. **Im Aufbau:** Die Abschnitte sind noch nicht vollständig ausgearbeitet; was fehlt, steht jeweils unter „Noch nicht im Skill“. Generisches Femininum; Zitate in Originalschreibweise. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 Leistungen nach dem TTHG sind von Leistungen anderer Systeme abzugrenzen. Diese Datei stellt die anderen Systeme nur so weit dar, wie es für die Abgrenzung nötig ist. Bereits ausgearbeitete Themen stehen in eigenen Dateien und werden hier nur verlinkt.
 
@@ -21,7 +21,7 @@ In dieser Reihenfolge prüfen:
 |---|---|---|---|
 | Alter | Pflege und Betreuung nach dem TMSG (z. B. mobile Dienste, Pflegeheime) | Teilhabe oder Unterstützung im Alter bzw. Pflege | Grundzüge |
 | Therapien | Sozialversicherung (Krankenbehandlung inkl. medizinischer Hauskrankenpflege, medizinische Rehabilitation) | Subsidiarität, Zweck der Therapie | Grundzüge |
-| Berufliche Integration | Bund: Sozialministeriumservice, AMS | Zuständigkeit, Richtlinien des Sozialministeriumservice | Grundzüge |
+| Berufliche Integration | Bund: Sozialministeriumservice, AMS | Zuständigkeit, Richtlinien des Sozialministeriumservice | Rechtslage → `references/berufliche-integration.md` |
 | Gesundheitssystem (Pflege) | Mobile Pflege und Betreuung des Landes (Hauskrankenpflege, Hauswirtschaftsdienst), medizinische Hauskrankenpflege der Krankenversicherung | Pflegeumfang je Leistung, Pflegelaientätigkeit oder Fachpflege, Pflegeassessment | teilweise → `references/pflege.md` |
 | Hilfsmittel | Krankenversicherung (Heilbehelfe, Hilfsmittel), Unfallversicherung, medizinische Rehabilitation, Sozialministeriumservice | Subsidiarität, Abzug von Leistungspflichten Dritter bei Förderungen nach § 20 TTHG | Grundzüge → `references/antragstellung.md` |
 | Suchterkrankungen | Sucht-Richtlinie des Landes; Gesundheitssystem | eigene Richtlinie außerhalb des TTHG | Grundzüge |
@@ -42,8 +42,8 @@ In dieser Reihenfolge prüfen:
 ## Berufliche Integration
 
 - **Abgrenzungskriterium:** Die berufliche Integration liegt in der Zuständigkeit des Bundes (Sozialministeriumservice); maßgeblich sind vor allem die Richtlinien des Sozialministeriumservice. Abzugrenzen ist insbesondere die Persönliche Assistenz am Arbeitsplatz (Wissensstand LHT (sts), 14.12.2026).
-- **Rechtsgrundlage:** Leistungen zur Teilhabe am Arbeitsleben (§ 11 TTHG), u. a. Inklusive Arbeit (BIA/PIA) und Persönliche Assistenz am Arbeitsplatz (BBA, § 11 Abs. 2 lit. h); EB zu § 2 (Subsidiarität gegenüber ASVG und Behinderteneinstellungsgesetz; z. B. keine Lohnkostenzuschüsse nach dem TTHG, wenn der Mensch mit Behinderungen eine Einschätzung nach § 14 Abs. 3 BEinstG nicht vornehmen lässt). Zu den Ebenen der Persönlichen Assistenz → SKILL.md, Sprachregel 14, und `references/glossar.md`. Arbeitsfähigkeit und „Arbeitsfähig bis 25“ → `references/einkommen.md`.
-- **Noch nicht im Skill:** Richtlinien des Sozialministeriumservice (u. a. Persönliche Assistenz am Arbeitsplatz, NEBA); Abgrenzung BBA ↔ Persönliche Assistenz des Sozialministeriumservice; Arbeitsplatzzuschuss-Verordnung; Behinderteneinstellungsgesetz.
+- **Ausgearbeitet in `references/berufliche-integration.md`:** Zuständigkeit Bund und Land (Verfassungsbestimmung zum BEinstG, EB zu §§ 2, 16 TTHG), Personenkreis des Bundes (begünstigte Behinderte, § 2 Abs. 2 lit. d BEinstG), Leistungen im Vergleich, BBA ↔ PAA des Sozialministeriumservice samt offener Subsidiaritätsfrage, Abstimmung zwischen Bund und Land, sozialrechtliche Stellung. Arbeitsfähigkeit und „Arbeitsfähig bis 25“ → `references/einkommen.md`.
+- **Noch nicht im Skill:** Richtlinien des Bundes als Quelltext; Praxiswissen zur Abgrenzung im Einzelfall; Arbeitsplatzzuschuss-Verordnung (Einzelheiten → `references/berufliche-integration.md`, „Noch nicht im Skill“).
 
 ## Gesundheitssystem (Pflege)
 
