@@ -55,7 +55,7 @@ Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquel
 
 **Legende:**
 - **Wohnraum:** ja = Bereitstellung von Wohnraum (bei stationären Leistungen).
-- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung). Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
+- **Pflege:** **V** = vollständig – Kriterium: Der Kostenbeitrag aus Pflegegeld beträgt 80 % (Kostenbeitrags-Verordnung; vom Pflegegeld verbleiben jedenfalls 10 % der Stufe 3); bei Arbeit bzw. Tagesstruktur gelten 25 % als vollständig während der Anwesenheit (**V (Anw.)**) · **L** = Pflegelaientätigkeit (Leistungen, bei denen es um Teilhabe geht; Fachpflege nicht umfasst) · **T** = teilweise (z. B. reine Therapieleistungen, Frühförderung) · **–** = keine Pflege. Die Abgrenzung zwischen L und T ist noch genauer zu beschreiben.
 - **Mahlzeiten:** **2/3** = an Arbeitstagen 2, an Wochenenden und Feiertagen 3 Mahlzeiten je Tag (Wohnen) · **1** = eine Mahlzeit je Anwesenheitstag (Arbeiten in ambulanten Einrichtungen bzw. Leistungen).
 
 | Leistung | Leistungscode | Wohnraum | Pflege | Mahlzeiten | Anmerkung |
@@ -68,9 +68,9 @@ Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquel
 | Logopädie | BHL | – | T | – | |
 | Physiotherapie | BHP | – | T | – | |
 | Psychologische Behandlung | BHI | – | T | – | nicht im TTHG |
-| Unterstützte Kommunikation | BSG | – | ? | – | |
+| Unterstützte Kommunikation | BSG | – | – | – | |
 | Begleitung von Menschen mit Sehbehinderungen oder Blindheit | BBG | – | ? | – | |
-| Dolmetschleistungen | BGD | – | ? | – | |
+| Dolmetschleistungen | BGD | – | – | – | |
 | Einzelförderung für Menschen mit Autismus-Spektrum-Störungen | BEF | – | T | – | |
 | Gruppenförderung für Menschen mit Autismus-Spektrum-Störungen | BGF | – | T | – | |
 | Förderung im häuslichen Umfeld | BHF | – | T | – | |
@@ -95,4 +95,4 @@ Wissensstand LHT (sts), 14.12.2026, soweit nicht anders belegt; keine Rechtsquel
 | Begleitetes Wohnen exklusive Tagesstruktur – Sozialpsychiatrie | PWG | ja | ? | 2/3 | Pflegegeld 30 % |
 | Begleitetes Wohnen inklusive Tagesstruktur – Sozialpsychiatrie | PWGG/PWGI | ja | ? | 2/3 und 1 ? | Pflegegeld 30 %; inklusive Tagesstruktur |
 
-Offen: Pflegeumfang bei Kommunikation und Orientierung (BSG, BBG, BGD), Internat und PWGJ (70 %), Wohngemeinschaften und sozialpsychiatrischem Wohnen (30 %) sowie bei Tagesstruktur und Berufsvorbereitung – Sozialpsychiatrie (kein Kostenbeitrag); Mahlzeiten bei Tagesbetreuung für Kinder und Jugendliche, Internat, PWGJ und PWGG/PWGI (Leistungen inklusive Tagesstruktur).
+Offen: Pflegeumfang bei Begleitung von Menschen mit Sehbehinderungen oder Blindheit (BBG), Tagesbetreuung für Kinder und Jugendliche, Internat und PWGJ (70 %), Wohngemeinschaften und sozialpsychiatrischem Wohnen (30 %) sowie bei Tagesstruktur und Berufsvorbereitung – Sozialpsychiatrie (kein Kostenbeitrag); Mahlzeiten bei Tagesbetreuung für Kinder und Jugendliche, Internat, PWGJ und PWGG/PWGI (Leistungen inklusive Tagesstruktur).
