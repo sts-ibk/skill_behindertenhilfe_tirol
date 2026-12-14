@@ -23,6 +23,7 @@ In dieser Reihenfolge prüfen:
 | Therapien | Sozialversicherung (Krankenbehandlung inkl. medizinischer Hauskrankenpflege, medizinische Rehabilitation) | Subsidiarität, Zweck der Therapie | Grundzüge |
 | Berufliche Integration | Bund: Sozialministeriumservice, AMS | Zuständigkeit, Richtlinien des Sozialministeriumservice | Grundzüge |
 | Gesundheitssystem (Pflege) | Mobile Pflege und Betreuung des Landes (Hauskrankenpflege, Hauswirtschaftsdienst), medizinische Hauskrankenpflege der Krankenversicherung | Pflegeumfang je Leistung, Pflegelaientätigkeit oder Fachpflege, Pflegeassessment | teilweise → `references/pflege.md` |
+| Hilfsmittel | Krankenversicherung (Heilbehelfe, Hilfsmittel), Unfallversicherung, medizinische Rehabilitation, Sozialministeriumservice | Subsidiarität, Abzug von Leistungspflichten Dritter bei Förderungen nach § 20 TTHG | Grundzüge → `references/antragstellung.md` |
 | Suchterkrankungen | Sucht-Richtlinie des Landes; Gesundheitssystem | eigene Richtlinie außerhalb des TTHG | Grundzüge |
 
 ## Alter
@@ -63,6 +64,14 @@ In dieser Reihenfolge prüfen:
 - **Tagespflege:** Laut [Richtlinie des Landes Tirol zur Förderung der Tagespflege](https://www.tirol.gv.at/fileadmin/themen/gesundheit-vorsorge/pflege/richtlinien/Richtlinie_des_Landes_Tirol_zur_Foerderung_der_Tagespflege_fuer_betreuungs-_und_pflegebeduerftige_Personen_in_Tirol.pdf) (Fassung 08.03.2024) sind Personen, auf die das Tiroler Teilhabegesetz anzuwenden ist, von der Förderung ausgeschlossen; Doppelförderung ist nach § 17 Abs. 2 THPG nicht zulässig (Webquelle, Abruf 14.12.2026).
 - **Finanzierung der Pflegedienstleisterin** bei mobilen Leistungen: einerseits über das Pflegegeld, andererseits über Antrag und Unterstützung von Pflege beim Land (Wissensstand LHT (sts), 14.12.2026) – d. h. Hauskrankenpflege nach der Richtlinie Mobile Pflege und Betreuung (Selbstbehalt), medizinische Hauskrankenpflege über die Krankenversicherung.
 - **Noch nicht im Skill:** Pflegeumfang bei einigen Leistungen offen (→ `references/leistungskatalog.md`); Abgrenzung Pflegelaientätigkeit ↔ teilweise; Volltext der Richtlinie Mobile Pflege und Betreuung samt Normkostensätzen und Selbstbehalt-Tabellen; THPG; Verfahren für den Hauswirtschaftsdienst in der Abteilung Inklusion und Kinder- und Jugendhilfe.
+
+## Hilfsmittel
+
+- **Abgrenzungskriterium:** Förderungen für Hilfsmittel, Kraftfahrzeug und Wohnraum nach § 20 TTHG und der Förder-Richtlinie sind nachrangig (§ 2 Abs. 2 TTHG). Leistungspflichten Dritter werden von der Bemessungsgrundlage abgezogen, auch wenn sie nicht in Anspruch genommen wurden (§ 2 Abs. 5 Förder-Richtlinie). Keine Wahl der Stelle, die mehr zahlt.
+- **Krankenversicherung:** Heilbehelfe (§ 137 ASVG) und Zuschüsse zu Hilfsmitteln nach der Satzung (§ 154 ASVG), jeweils mit Selbstbehalt; dieser entfällt u. a. bei Anspruch auf erhöhte Familienbeihilfe (§ 137 Abs. 4 ASVG) – Quelltext: [ASVG-Auszug](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/asvg-auszug.md). Unfallversicherung und medizinische Rehabilitation gehen § 154 ASVG vor.
+- **Gemeinsames Antragsformular** und Weiterleitung zur Mitfinanzierung, Berechnung der Landesförderung → `references/antragstellung.md`, Abschnitte „Förderungen nach der Förder-Richtlinie“ und „Vorrang anderer Kostenträgerinnen“.
+- **Abgrenzung zur Pflege:** Pflegeleistungen und Hilfsmittel zur Erleichterung der Pflege fallen nicht unter die Förder-Richtlinie (§ 1); Pflegebetten nur mit ärztlich bestätigter Notwendigkeit (§ 8).
+- **Noch nicht im Skill:** Satzungen und Krankenordnungen der Krankenversicherungsträger (Höchstbeträge, Bewilligung, Gebrauchsdauer); Leistungen der AUVA, der PVA (medizinische Rehabilitation) und des Sozialministeriumservice (Unterstützungsfonds, Zuschüsse bei Berufstätigkeit).
 
 ## Suchterkrankungen
 

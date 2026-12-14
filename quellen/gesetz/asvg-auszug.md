@@ -1,10 +1,10 @@
 > Quelltext zum Skill „Fachsprache Behindertenhilfe Tirol“ · aus dem RIS übernommen am 11.12.2026 · Fassung: siehe Dokumentkopf und [references/quellen.md](../../references/quellen.md) · Maßgeblich ist die Originalquelle; konsolidierte RIS-Texte sind informativ, verbindlich ist das Bundesgesetzblatt.
 
-**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 151, 252, 255, 273**
+**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 137, 151, 154, 252, 255, 273**
 
-StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 151 i. d. F. BGBl. I Nr. 145/2003 (in Kraft seit 01.01.2004, abgerufen am 14.12.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024); § 255 i. d. F. BGBl. I Nr. 162/2015 (in Kraft seit 01.01.2016); § 273 i. d. F. BGBl. I Nr. 122/2011 (in Kraft seit 01.01.2011) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
+StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 137 i. d. F. BGBl. I Nr. 156/2004 (in Kraft seit 01.01.2005, abgerufen am 14.12.2026); § 151 i. d. F. BGBl. I Nr. 145/2003 (in Kraft seit 01.01.2004, abgerufen am 14.12.2026); § 154 i. d. F. BGBl. I Nr. 67/2001 (in Kraft seit 01.01.2002, abgerufen am 14.12.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024); § 255 i. d. F. BGBl. I Nr. 162/2015 (in Kraft seit 01.01.2016); § 273 i. d. F. BGBl. I Nr. 122/2011 (in Kraft seit 01.01.2011) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
 
-Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), medizinische Hauskrankenpflege als Leistung der Krankenversicherung, Abgrenzung zu mobilen Leistungen (§ 151; Kontext: references/schnittstellen.md), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3), Begriff der Invalidität und der Berufsunfähigkeit als Maßstab der Arbeitsfähigkeit nach § 8 Abs. 1 AlVG und der Ausnahme nach § 6a Abs. 2 Z 7 SH-GG (§§ 255, 273). Kontext: references/einkommen.md.
+Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), medizinische Hauskrankenpflege als Leistung der Krankenversicherung, Abgrenzung zu mobilen Leistungen (§ 151; Kontext: references/schnittstellen.md), Heilbehelfe und Hilfsmittel der Krankenversicherung, vorrangig gegenüber Förderungen nach § 20 TTHG (§§ 137, 154; Kontext: references/antragstellung.md, references/schnittstellen.md), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3), Begriff der Invalidität und der Berufsunfähigkeit als Maßstab der Arbeitsfähigkeit nach § 8 Abs. 1 AlVG und der Ausnahme nach § 6a Abs. 2 Z 7 SH-GG (§§ 255, 273). Kontext: references/einkommen.md.
 
 ### § 8. Sonstige Teilversicherung. (Auszug)
 
@@ -83,6 +83,31 @@ wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
 
+### § 137. Heilbehelfe
+
+(1) Brillen, orthopädische Schuheinlagen, Bruchbänder und sonstige notwendige Heilbehelfe sind dem Versicherten für sich und seine Angehörigen in einfacher und zweckentsprechender Ausführung nach Maßgabe der folgenden Bestimmungen zu gewähren.
+
+(2) Die Kosten der Heilbehelfe werden vom Versicherungsträger nur dann übernommen, wenn sie höher sind als 20% der Höchstbeitragsgrundlage (§ 108 Abs. 3). 10% der Kosten, gerundet auf Cent, mindestens jedoch 20% der Höchstbeitragsgrundlage, sind vom Versicherten zu tragen.
+
+(2a) Die Kosten für Brillen und Kontaktlinsen werden vom Versicherungsträger nur dann übernommen, wenn sie höher sind als 60% der Höchstbeitragsgrundlage (§ 108 Abs. 3); bei Leistungen für Angehörige nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4 ist Abs. 2 anzuwenden. 10% der Kosten, gerundet auf Cent, mindestens jedoch 60% der Höchstbeitragsgrundlage (20% der Höchstbeitragsgrundlage bei Leistungen für Angehörige nach § 123 Abs. 2 Z 2 bis 6 und Abs. 4), sind vom Versicherten/von der Versicherten zu tragen. Die Kosten für Dreistärkengläser (Gleitsicht- und Trifokalgläser) werden nicht übernommen.
+
+(3) Abs. 2 gilt nicht für ständig benötigte Heilbehelfe, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen. 10 vH der Kosten für solche Heilbehelfe sind vom Versicherten zu tragen.
+
+(4) Der Versicherungsträger hat auch die sonst vom Versicherten gemäß Abs. 2 und 2a jeweils erster Satz zu tragenden Kosten bzw. den sonst vom Versicherten gemäß Abs. 2 und 2a jeweils zweiter Satz oder Abs. 3 zweiter Satz zu tragenden Kostenanteil zu übernehmen:
+
+- a) bei Versicherten (Angehörigen), die das 15. Lebensjahr noch nicht vollendet haben bzw. für die ohne Rücksicht auf das Lebensalter Anspruch auf die erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 bis 7 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, besteht und
+- b) bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten im Sinne des § 136 Abs. 5.
+
+(5) Das Ausmaß der vom Versicherungsträger zu übernehmenden Kosten darf einen durch die Satzung festzusetzenden Höchstbetrag nicht übersteigen; die Satzung kann diesen Höchstbetrag einheitlich oder für bestimmte Arten von Heilbehelfen in unterschiedlicher Höhe, höchstens jedoch mit dem 10fachen der Höchstbeitragsgrundlage (§ 108 Abs. 3) festsetzen. In den Fällen des Abs. 3 gilt der Höchstbetrag für den Monatsbedarf.
+
+(6) Die Krankenordnung kann eine Gebrauchsdauer für Heilbehelfe festsetzen. Die Gebrauchsdauer darf für Brillen drei Jahre nicht unterschreiten.
+
+(7) Der Versicherungsträger hat auch die Kosten der Instandsetzung notwendiger Heilbehelfe zu übernehmen, wenn eine Instandsetzung zweckentsprechend ist. Die Abs. 2, 4 und 5 gelten entsprechend.
+
+(8) Heilbehelfe, die nur vorübergehend gebraucht werden und die nach ihrer Art ohne gesundheitliche Gefahr von mehreren Personen benützt werden können, können auch leihweise entweder vom Versicherungsträger selbst oder durch Vertragspartner für Rechnung des Versicherungsträgers durch Übernahme der Leihgebühr zur Verfügung gestellt werden. Wird ein solcher Heilbehelf nicht vom Versicherungsträger oder von einem Vertragspartner entliehen, kann für die angefallenen Leihgebühren ein Kostenersatz bis zur Höhe des mit den Vertragspartnern vereinbarten Tarifes geleistet werden. Abs. 2 gilt in diesen Fällen nicht.
+
+(9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
+
 ### § 151. Medizinische Hauskrankenpflege
 
 (1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
@@ -96,6 +121,21 @@ wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin
 (5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger weitergewährt.
 
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
+
+### § 154. Hilfe bei körperlichen Gebrechen
+
+(1) Bei Verstümmelungen, Verunstaltungen und körperlichen Gebrechen, welche die Gesundheit, die Arbeitsfähigkeit oder die Fähigkeit, für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, wesentlich beeinträchtigen, kann die Satzung Zuschüsse für die Anschaffung der notwendigen Hilfsmittel sowie für deren Instandsetzung vorsehen, soweit nicht ein Anspruch aus der gesetzlichen Unfallversicherung nach diesem oder einem anderen Bundesgesetz, eine Leistungsverpflichtung im Rahmen der medizinischen Maßnahmen der Rehabilitation nach diesem oder einem anderen Bundesgesetz oder ein gleichartiger Anspruch nach dem Kriegsopferversorgungsgesetz 1957, nach dem Heeresversorgungsgesetz, nach dem Opferfürsorgegesetz, nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, nach dem Impfschadengesetz oder nach dem Strafvollzugsgesetz besteht. Bei der Festsetzung der Höhe der Zuschüsse ist auf § 137 Abs. 2, 4 und 5 sinngemäß mit der Maßgabe Bedacht zu nehmen, daß der durch die Satzung des Versicherungsträgers für den Kostenzuschuß festzusetzende Höchstbetrag bei Hilfsmitteln, die geeignet sind, die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen und bei Krankenfahrstühlen höchstens das 25fache der Höchstbeitragsgrundlage (§ 108 Abs. 3) betragen darf. Die Krankenordnung kann eine Gebrauchsdauer für Hilfsmittel vorsehen. Als Hilfsmittel sind hiebei solche Gegenstände oder Vorrichtungen anzusehen, die geeignet sind,
+
+- a) die Funktion fehlender oder unzulänglicher Körperteile zu übernehmen oder
+- b) die mit einer Verstümmelung, Verunstaltung oder einem Gebrechen verbundene körperliche oder psychische Beeinträchtigung zu mildern oder zu beseitigen.
+
+Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überdies, sofern dies notwendig und zweckmäßig ist, Krankenbehandlung und Anstaltspflege gewähren, soweit auf diese Leistungen nicht schon ein Anspruch aus dem Versicherungsfall der Krankheit besteht.
+
+(2) Bei der Festsetzung der Höhe der Zuschüsse nach Abs. 1 für ständig benötigte Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen, ist auf § 137 Abs. 3 entsprechend Bedacht zu nehmen.
+
+(3) § 137 Abs. 8 gilt entsprechend.
+
+(4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ### § 252. Kinder
 
