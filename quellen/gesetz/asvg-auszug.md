@@ -1,10 +1,10 @@
 > Quelltext zum Skill „Fachsprache Behindertenhilfe Tirol“ · aus dem RIS übernommen am 11.12.2026 · Fassung: siehe Dokumentkopf und [references/quellen.md](../../references/quellen.md) · Maßgeblich ist die Originalquelle; konsolidierte RIS-Texte sind informativ, verbindlich ist das Bundesgesetzblatt.
 
-**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273**
+**Allgemeines Sozialversicherungsgesetz (ASVG) – Auszug: § 8 Abs. 1 Z 3 lit. m, §§ 123, 151, 252, 255, 273**
 
-StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024); § 255 i. d. F. BGBl. I Nr. 162/2015 (in Kraft seit 01.01.2016); § 273 i. d. F. BGBl. I Nr. 122/2011 (in Kraft seit 01.01.2011) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
+StF: BGBl. Nr. 189/1955 · Fassung: § 8 i. d. F. BGBl. I Nr. 14/2026 (in Kraft seit 01.04.2026); § 123 i. d. F. BGBl. I Nr. 105/2025 (in Kraft seit 01.01.2026); § 151 i. d. F. BGBl. I Nr. 145/2003 (in Kraft seit 01.01.2004, abgerufen am 14.12.2026); § 252 i. d. F. BGBl. I Nr. 106/2024 (in Kraft seit 20.07.2024); § 255 i. d. F. BGBl. I Nr. 162/2015 (in Kraft seit 01.01.2016); § 273 i. d. F. BGBl. I Nr. 122/2011 (in Kraft seit 01.01.2011) · abgerufen am 11.12.2026 · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147
 
-Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3), Begriff der Invalidität und der Berufsunfähigkeit als Maßstab der Arbeitsfähigkeit nach § 8 Abs. 1 AlVG und der Ausnahme nach § 6a Abs. 2 Z 7 SH-GG (§§ 255, 273). Kontext: references/einkommen.md.
+Bezug zur Behindertenhilfe: Unfallversicherung in Einrichtungen der Beschäftigungstherapie (§ 8 Abs. 1 Z 3 lit. m), Mitversicherung erwerbsunfähiger Kinder (§ 123 Abs. 4 Z 2 lit. a), medizinische Hauskrankenpflege als Leistung der Krankenversicherung, Abgrenzung zu mobilen Leistungen (§ 151; Kontext: references/schnittstellen.md), Kindeseigenschaft für die Waisenpension (§ 252 Abs. 2 Z 3), Begriff der Invalidität und der Berufsunfähigkeit als Maßstab der Arbeitsfähigkeit nach § 8 Abs. 1 AlVG und der Ausnahme nach § 6a Abs. 2 Z 7 SH-GG (§§ 255, 273). Kontext: references/einkommen.md.
 
 ### § 8. Sonstige Teilversicherung. (Auszug)
 
@@ -82,6 +82,20 @@ wenn ein/e im gemeinsamen Haushalt lebende/r arbeitsfähige/r Ehegatte/Ehegattin
 
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
+
+### § 151. Medizinische Hauskrankenpflege
+
+(1) Wenn und solange es die Art der Krankheit erfordert, ist medizinische Hauskrankenpflege zu gewähren.
+
+(2) Die medizinische Hauskrankenpflege wird erbracht durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 12 des Gesundheits- und Krankenpflegegesetzes, BGBl. I Nr. 108/1997), die vom Krankenversicherungsträger beigestellt werden oder die mit dem Krankenversicherungsträger in einem Vertragsverhältnis im Sinne des Sechsten Teiles dieses Bundesgesetzes stehen oder die im Rahmen von Vertragseinrichtungen tätig sind, die medizinische Hauskrankenpflege betreiben.
+
+(3) Die Tätigkeit des Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege kann nur auf ärztliche Anordnung erfolgen. Die Tätigkeit umfaßt medizinische Leistungen und qualifizierte Pflegeleistungen, wie die Verabreichung von Injektionen, Sondenernährung, Dekubitusversorgung. Zur medizinischen Hauskrankenpflege gehören nicht die Grundpflege und die hauswirtschaftliche Versorgung des Kranken.
+
+(4) Hat der (die) Anspruchsberechtigte nicht die Vertragspartner (§ 338) oder die eigenen Einrichtungen (Vertragseinrichtungen) des Versicherungsträgers in Anspruch genommen, so gebührt ihm Kostenersatz gemäß § 131.
+
+(5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes der Sozialversicherungsträger weitergewährt.
+
+(6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ### § 252. Kinder
 
