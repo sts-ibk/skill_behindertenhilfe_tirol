@@ -1,6 +1,6 @@
 # Antragstellung: Leistungen und Zuschüsse nach dem TTHG
 
-Stand: 11.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachbereichs Behindertenhilfe (Website des Landes Tirol, abgerufen 10.12.2026) · Wissensstand LHT (sts), 10.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Betriebsbewilligung (Antrag der Dienstleisterin) → `references/betriebsbewilligung.md`.
+Stand: 14.12.2026. Quellen: §§ 2, 5, 15, 20, 26–31, 33 TTHG · Förder-Richtlinie (§ 20 TTHG), nur §§ 2, 15–17 · Formulare des Fachbereichs Behindertenhilfe (Website des Landes Tirol, abgerufen 14.12.2026), darunter Antrag auf Gewährung einer Förderung (Adaptierungen, Hilfsmittel; Stand Oktober 2026) · Wissensstand LHT (sts), 10.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Betriebsbewilligung (Antrag der Dienstleisterin) → `references/betriebsbewilligung.md`.
 
 ## Rechtlicher Rahmen (TTHG)
 
@@ -19,6 +19,18 @@ Stand: 11.12.2026. Quellen: §§ 2, 5, 26–31, 33 TTHG · Formulare des Fachber
 - **Beginn (§ 33 Abs. 1):** ab Vorliegen der Voraussetzungen, frühestens ab dem 1. des Monats, in dem der Antrag bei einer Einbringungsstelle eingelangt ist.
 - **Befristung (§ 33 Abs. 2):** höchstens fünf Jahre; danach neuer Antrag (Verlängerung).
 - **Rechtsschutz (nur Hinweis):** gegen einen Bescheid Beschwerde an das Landesverwaltungsgericht Tirol (allgemeines Verfahrensrecht, nicht im TTHG geregelt) – das gilt auch für den Bescheid über den Kostenbeitrag nach § 23 (§ 26 Abs. 1), z. B. wenn Unterhaltspflichtige mit der von der Behörde festgelegten Höhe nicht einverstanden sind (Rechtsweg zum Verwaltungsgericht, nicht zum Bezirksgericht als Unterhaltsgericht); gegen eine Genehmigung bzw. Ablehnung bei Leistungen nach § 5 Abs. 1 lit. a, b, c, h und Zuschüssen nach § 15 Abs. 1 lit. f Antrag an die Schlichtungsstelle, deren Verfahren Voraussetzung für den Weg zu den ordentlichen Gerichten ist (§§ 36, 37). Umgangssprachlich oft „Einspruch“. Formular „Antrag auf Schlichtungs-Verfahren“ auf der Formularseite (siehe Praxis).
+
+## Förderungen nach der Förder-Richtlinie (Kraftfahrzeug, Wohnraum, Hilfsmittel)
+
+Sonstige Zuschüsse nach § 20 TTHG (u. a. barrierefreie Ausstattung eines Kraftfahrzeuges, barrierefreier Umbau des Wohnraumes, besondere Hilfsmittel, Mobilitätszuschüsse); Näheres regelt die Förder-Richtlinie (§ 20 Abs. 2 TTHG). Fördertatbestände, Höchstbeträge und Fördersätze sind im Skill nicht ausgewertet → Quelltext der Förder-Richtlinie (`references/quellen.md`).
+
+- **Einordnung:** Privatwirtschaftsverwaltung (§ 15 Abs. 1 lit. e, § 26 Abs. 2 TTHG) → schriftliche Entscheidung, kein Bescheid. Im Text nicht mit Leistungen (§ 5) und nicht mit den Zuschüssen nach § 15 Abs. 1 lit. a, b (Bescheid) vermischen.
+- **Entscheidung:** „Förderstelle“ ist die nach § 26 TTHG zuständige Behörde (§ 15 Abs. 1 Förder-Richtlinie), also die Bezirksverwaltungsbehörde (§ 26 Abs. 2, 5 TTHG). Sie entscheidet nach Vorliegen des vollständigen Antrags und der Rechnung mit Zahlungsbestätigung (§ 16 Abs. 1 Förder-Richtlinie).
+- **Antrag:** schriftlich durch die begünstigte Person bzw. ihre gesetzliche Vertreterin (§ 2 Abs. 1 Förder-Richtlinie); nicht rückzahlbarer Einmalzuschuss, abhängig vom Haushaltseinkommen (§ 2 Abs. 3). Spätestens 12 Monate nach Anschaffung bzw. Durchführung (Rechnungsdatum), sonst Zurückweisung; Nachforderung von Unterlagen mit Frist von höchstens vier Wochen, sonst gilt der Antrag als zurückgezogen (§ 15 Abs. 3, 4).
+- **Vorab mit Kostenvoranschlag:** möglich; die Förderstelle gibt eine vorläufige Förderzusage, die sie nicht bindet; Rechnung binnen einem Jahr nachreichen (§ 17 Förder-Richtlinie).
+- **Einreichstellen und Weiterleitung:** Das Antragsformular wird gemeinsam mit anderen Kostenträgern verwendet und kann bei der Bezirksverwaltungsbehörde, PVA, AUVA, BVAEB, SVS, beim Sozialministeriumservice oder einer sonstigen Stelle eingereicht werden. Die Antragstellerin kann erklären, dass der Antrag bei Weiterleitung auch als Antrag bei anderen Kostenträgern gilt. Andere Stellen können Anträge zur Mitfinanzierung an die Förderstelle weiterleiten; maßgeblich für die 12-Monats-Frist ist dann das Einlangen bei der ersten Stelle (§ 15 Abs. 2, 3 Förder-Richtlinie). Jede Stelle entscheidet über ihren eigenen Anteil.
+- **PKW-Zuschuss bzw. -Darlehen** gewähren laut Formular nur die Sozialversicherungsträger (Zusatzangaben, ggf. Bürgschaft). Davon zu unterscheiden: barrierefreie Ausstattung eines Kraftfahrzeuges nach § 20 Abs. 1 lit. a TTHG.
+- **Erklärungen im Formular:** Rückzahlungspflicht (z. B. bei falschen Angaben oder widmungswidriger Verwendung), Überprüfung der widmungsgemäßen Verwendung, Höhe abhängig von den verfügbaren Mitteln. Das Formular hält fest, dass auf Leistungen der „diversen Kostenträger“ kein Rechtsanspruch besteht; § 2 Abs. 3 TTHG sieht für Zuschüsse nach dem TTHG einen Rechtsanspruch dem Grunde nach vor (nicht auf ein bestimmtes Ausmaß). Das Verhältnis ist in den Quellen nicht geklärt: bei Fragen beide Stellen nennen und nicht auflösen.
 
 ## Praxis (Wissensstand LHT (sts), 10.12.2026)
 
