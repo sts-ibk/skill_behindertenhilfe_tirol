@@ -125,7 +125,7 @@ Stand: 15.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ◐ BIB-Erhebung argeSODiT (LB-Gruppe, Frühjahr 2025, Datenstand 2024; Excel, nicht in quellen/): Angabe BIB zu BVW ✔ (leistungskatalog.md, lb-eckdaten.md, quellen.md) · Gesamtauswertung ✖
 
 ## Wissensstand von Fachpersonen
-- Standardformulierung für Angaben von Fachpersonen ohne schriftliche Quelle: „(Wissensstand [Organisation] ([Kürzel]), [Datum])“, z. B. „(Wissensstand LHT (sts), 20.11.2026)“. Kennzeichnung je Aussage; Angaben aus Normen nicht vermischen.
+- Standardformulierung für Angaben von Fachpersonen ohne schriftliche Quelle: „(Wissensstand [Organisation] ([Kürzel]), [Datum])“, z. B. „(Wissensstand LHT/argeSODiT (sts), 15.12.2026)“. Für sts seit 15.12.2026 immer „LHT/argeSODiT (sts)“; ältere Einträge mit „LHT (sts)“ bleiben unverändert. Kennzeichnung je Aussage; Angaben aus Normen nicht vermischen.
 - Im Skill keine vollen Namen, nur Organisation und Kürzel. Kürzel-Zuordnung nur hier: sts – Lebenshilfe Tirol/argeSODiT.
 - Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
 - ✔ Wissensstand LHT/argeSODiT (sts), 15.12.2026: Rahmenvereinbarung erst als Entwurf, von keiner Dienstleisterin unterschrieben (SKILL.md Rechtsrahmen Punkt 6, glossar.md, finanzierung.md, quellen.md). Dabei lb-eckdaten.md: fehlende Übergangsfrist in der RL begründet (Hinweis sts: Übergangsfrist betrifft nur betriebsbewilligte Einrichtungen, die es bei mobilen RL-Leistungen nicht gibt)
