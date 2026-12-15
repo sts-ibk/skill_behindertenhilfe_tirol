@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 11.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
+Stand: 15.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen) · Einheitlicher Leistungsnachweis (Formular des Landes, Dateistand 2014). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -125,7 +125,19 @@ Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20
 - Tarif = 60 Betreuungsminuten; mind. 30 Min., danach 15-Minuten-Takt
 - Mobile Leistungen ohne Gruppentarif: bei Gruppen aliquot
 - UK, Begleitung Sehbehinderung/Blindheit, ASS-Förderungen, Förderung im häuslichen Umfeld, Mobile Frühförderung, Mobile Förderung ab 6, Inklusive Arbeit: Vernetzungsgespräche (mind. 30 Min.) und bei K&J bis zu 2 h Elterngespräche je 12 Monate auch in Abwesenheit verrechenbar
- 
+
+### Leistungsnachweis
+- **Grundsatz (§ 2 Tarif- und Abrechnungs-Verordnung):** „Es können nur die für den Menschen mit Behinderungen gewährten Leistungen, welche innerhalb des gewährten Zeitraumes von der Dienstleisterin erbracht werden, mit dem Land Tirol verrechnet werden.“ Der Nachweis belegt also: gewährt, im Genehmigungszeitraum, erbracht.
+- **Formular des Landes:** „Einheitlicher Leistungsnachweis“ auf der Formularseite des Fachbereichs Behindertenhilfe, Bereich „Nachweise und Bestätigungen“; laut Formularseite der jeweiligen Abrechnung beizulegen. Für Therapien und Dolmetschleistungen gibt es dort eigene Abrechnungsformulare bzw. Bestätigungen.
+- **Drei Formulartypen** als Monatsblatt (Tage 1–31, Kopf: Dienstleisterin, Monat/Jahr, Leistungscode, Standort; je Nutzerin Name und Geburtsdatum oder Geschäftszahl der Genehmigung):
+  - Stundenleistungen: Stunden je Tag und Nutzerin
+  - Tagsatzleistungen: GT (ganztägig), HT (halbtägig), PGT/PHT (Abwesenheit ganz-/halbtags mit Platzhaltegebühr)
+  - Wohnleistungen: W (Wohnen), PW (Abwesenheit mit Platzhaltegebühr)
+- **Bestätigung:** jeder Typ als Sammelnachweis mit Bestätigung der Richtigkeit durch die Dienstleisterin (Unterschrift, Stempel) und als Blatt für eine einzelne Nutzerin, auf dem zusätzlich die Nutzerin bestätigt, die Leistungen „wie dargestellt erhalten zu haben“. Wann das Blatt mit Bestätigung der Nutzerin zu verwenden ist, regelt das Formular nicht.
+- **Hinweis zum Formular:** Dateistand 2014, also vor dem TTHG; Begriffe der alten Rechtslage („Leistungserbringer“, „Klient/in“). In eigenen Texten TTHG-Begriffe verwenden (Dienstleisterin, Nutzerin, Genehmigung bzw. Bescheid). Die Abrechnungsregeln der Verordnung bildet das Formular nicht ab (Anwesenheitstag ab 5 h bzw. 2,5 h, bei Tagesstruktur – Sozialpsychiatrie nur Halbtage; 15-Minuten-Takt bei Stundenleistungen): sie gelten trotzdem.
+- **Begleitdokumentation:** Grundlage für Nachweis und Überprüfung; die Landesregierung bzw. ihre Organe haben Einsicht, „insbesondere in die Personalunterlagen und die Begleitdokumentation“, auch zur Überprüfung der finanziellen Gebarung (§ 43 Abs. 1 TTHG), ebenso der Landesrechnungshof (§ 43 Abs. 4). Anforderungen an die Dokumentation: Standard 12 der Leistungsbeschreibungen (→ `references/lb-mustertext.md`). Löschung spätestens sieben Jahre nach Ende der Leistungserbringung (§ 53 Abs. 11 TTHG).
+- **Offen:** Ob und wie das Formular heute noch verwendet wird (z. B. elektronische Abrechnung) und was die Rahmenvereinbarung dazu regelt, ist in den Quellen dieses Skills nicht hinterlegt.
+
 ## Tarife (Anlage zur Tarif- und Abrechnungs-Verordnung)
 
 Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“, VBl. Tirol Nr. 92/2024 (kundgemacht 26.09.2024). Gültig ab 01.01.2024; erhöhter Tarif Tagesstruktur ab 01.07.2024. Ob spätere Tarifanpassungen existieren, ist nicht geprüft → bei Fragen zu aktuellen Beträgen darauf hinweisen und auf das RIS verweisen.

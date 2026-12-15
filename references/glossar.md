@@ -62,6 +62,7 @@ Stand: 15.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Leistungscode, tagsatzfinanziert ≠ stundensatzfinanziert
 - Ganztages-, Halbtages-, Kurzzeitunterbringungs-, Intensivtarif; Sondertarif (dienstleisterinnenspezifisch), erhöhter Tarif (Tagesstruktur, inkl. Fahrtkostenpauschale); Tarifstufen nach Q-Grad (= Qualifizierungsgrad, Anlage Tarife)
 - Platzhaltegebühr, Anwesenheitstag, Wohntarif, Fahrtkostenpauschale, Genehmigungszeitraum
+- Leistungsnachweis: monatlicher Nachweis der erbrachten Leistungen (gewährt, im Genehmigungszeitraum erbracht, § 2 Tarif- und Abrechnungs-Verordnung), der Abrechnung mit dem Land beizulegen; Formular „Einheitlicher Leistungsnachweis“ des Landes für Stunden-, Tagsatz- und Wohnleistungen, bestätigt von der Dienstleisterin, auf Einzelblättern auch von der Nutzerin (→ `references/finanzierung.md`)
 - Kostenbeitrag aus Einkommen / aus Unterhalt / aus Pflegegeld
 - Kindesunterhalt (Prozentwertmethode), Ehegattinnenunterhalt, Regelbedarf, Existenzminimum
 
