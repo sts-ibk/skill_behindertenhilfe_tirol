@@ -98,7 +98,7 @@ Verwendete KI: [Name der KI, z. B. ChatGPT, Copilot, Claude]
 3. **Verordnungen** der Landesregierung → Leistungen der Hoheitsverwaltung (Bescheid der Bezirksverwaltungsbehörde)
 4. **Richtlinien** der Landesregierung → Leistungen der Privatwirtschaftsverwaltung (Schlichtungsstelle vor Gerichtsweg)
 5. **Leistungsbeschreibungen** = Anlagen zur TTHG-Leistungs-Verordnung bzw. -Richtlinie
-6. **Rahmenvereinbarung** (Land – Dienstleisterin), **Leistungsvereinbarung** (Dienstleisterin – Nutzerin)
+6. **Rahmenvereinbarung** (Land – Dienstleisterin), **Leistungsvereinbarung** (Dienstleisterin – Nutzerin). Die Rahmenvereinbarung liegt Stand 15.12.2026 erst als Entwurf vor und ist noch von keiner Dienstleisterin unterschrieben (Wissensstand LHT/argeSODiT (sts), 15.12.2026).
 
 Bei Widerspruch gilt die höhere Ebene. Änderungen: Gesetz → Landtag; Verordnung/Richtlinie → Landesregierung, vorher Anhörung von Nutzerinnenvertretung, Angehörigenvertretung und betroffenen Dienstleisterinnen (§ 14 Abs. 3 TTHG).
 

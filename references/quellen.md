@@ -114,6 +114,7 @@ Praxiswissen, z. B. zur Genehmigungspraxis; gekennzeichnet als „(Wissensstand 
 - Wissensstand LHT (sts), 14.12.2026: Kombination mobiler Teilhabe-Leistungen mit Hauskrankenpflege (Abgrenzung über Pflegeassessment), medizinischer Hauskrankenpflege und Hauswirtschaftsdienst (Abgrenzung zur Mobilen Begleitung schwierig, Anträge in der Regel an die Abteilung Inklusion und Kinder- und Jugendhilfe) → schnittstellen.md, pflege.md
 - Wissensstand LHT (sts), 14.12.2026: Pflege in mobilen Leistungen – negative Abgrenzung (Fachpflege durch beigezogene Pflegedienstleisterin, selbst oder delegiert), Delegation ärztlicher Tätigkeiten v. a. in der PA, Grenzziehung bei der Beantragung, Basisversorgung in der MOBE-Erhebung unter „Alltägliche Lebensführung“, Finanzierung der Pflegedienstleisterin über Pflegegeld und Land → pflege.md, schnittstellen.md
 - Wissensstand LHT (sts), 14.12.2026: Leistungsumfang je Leistung – Wohnraum, Pflege (vollständig = Kostenbeitrag aus Pflegegeld 80 %, bei Arbeit 25 % vollständig während der Anwesenheit; Pflegelaientätigkeit; teilweise), Mahlzeiten (Wohnen 2 an Arbeitstagen, 3 an Wochenenden und Feiertagen; Arbeiten in ambulanten Einrichtungen 1) → leistungskatalog.md
+- Wissensstand LHT/argeSODiT (sts), 15.12.2026: Rahmenvereinbarung (§ 42 TTHG) erst als Entwurf, von keiner Dienstleisterin unterschrieben → SKILL.md, glossar.md, finanzierung.md
 - Wissensstand LHT (sts), 11.12.2026: Beschluss der SH-GG-Novelle im Nationalrat am 10.12.2026 (von der Fachperson geprüft) → einkommen.md
 
 ## Nicht im Skill berücksichtigt
