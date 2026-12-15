@@ -1,6 +1,6 @@
 # Dienstleisterinnen der Behindertenhilfe Tirol
 
-Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Chwatal nach BEP psychosoziale Versorgung und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
+Stand: 15.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Chwatal nach BEP psychosoziale Versorgung und Wissensstand LHT/argeSODiT (sts), 08.12.2026. Keine Rechtsnorm. Anbieterinnen von Teilhabeleistungen nach TTHG; welche Leistung sie anbieten → leistungsangebot.md. Mehrfach geführte Rechtsträgerinnen sind zusammengefasst.
 
 | Kurzbezeichnung | Dienstleisterin | Mail-Domain | Website |
 |---|---|---|---|

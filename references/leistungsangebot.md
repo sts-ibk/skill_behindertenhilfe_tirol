@@ -1,6 +1,6 @@
 # Leistungsangebot der Dienstleisterinnen
 
-Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Aufteilung PABI/PATH sowie Dienstleisterinnen für PWG und PWGG nach BEP psychosoziale Versorgung (Kap. 6.3.10 und 6.5.3) und Wissensstand LHT (sts), 08.12.2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
+Stand: 15.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergänzt: Aufteilung PABI/PATH sowie Dienstleisterinnen für PWG und PWGG nach BEP psychosoziale Versorgung (Kap. 6.3.10 und 6.5.3) und Wissensstand LHT/argeSODiT (sts), 08.12.2026. Keine Rechtsnorm. Die Zuordnung der Quelle erfolgte über die Tarife; Leistungscodes hier nach leistungskatalog.md, abweichende Schreibweise der Quelle in Klammer. Abweichungen und Lücken liegen in der Quelle. Namen und Websites der Dienstleisterinnen → dienstleisterinnen.md.
 
 ## Je Leistung
 
@@ -9,7 +9,7 @@ Stand: 08.12.2026. Quelle: Liste sts (Lebenshilfe Tirol, argeSODiT) 2026; ergän
 - **BB** Persönliche Assistenz: Lebenshilfe, sli, slw, Vianova
 - **BFE** Familienunterstützung für Kinder und Jugendliche: Lebenshilfe, MOHI, Vianova
 - **BMB** Mobile Begleitung: De La Tour, Diakoniewerk, Lebenshilfe, MOHI, Netzwerk St. Josef, slw, Via Claudia, Vianova, W.I.R.
-- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: Chwatal, IWO, MOHI, pro mente, PSP, start pro mente, TAFIE. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). TAFIE und Chwatal fehlen in der Liste 2026, bieten PN aber laut BEP psychosoziale Versorgung an: TAFIE mit einem kleinen Angebot für Menschen im Autismus-Spektrum (Projekt IST – Integrations- und Selbstständigkeits-Training, https://www.tafie.at/angebote/training; sonst in der traditionellen Behindertenhilfe tätig), Chwatal als Einpersonenunternehmen für Menschen mit Autismus (Wissensstand LHT (sts), 08.12.2026).
+- **PN** Sozialpsychiatrische Einzelbegleitung/Case-Management: Chwatal, IWO, MOHI, pro mente, PSP, start pro mente, TAFIE. MOHI bietet PN erst seit der Zeit nach 2023 an (genauer Beginn nicht bekannt; Angebot „Psychiatrische Nachsorge“ auf der Website von MOHI) und fehlt daher im BEP psychosoziale Versorgung (Datenstand 2023). TAFIE und Chwatal fehlen in der Liste 2026, bieten PN aber laut BEP psychosoziale Versorgung an: TAFIE mit einem kleinen Angebot für Menschen im Autismus-Spektrum (Projekt IST – Integrations- und Selbstständigkeits-Training, https://www.tafie.at/angebote/training; sonst in der traditionellen Behindertenhilfe tätig), Chwatal als Einpersonenunternehmen für Menschen mit Autismus (Wissensstand LHT/argeSODiT (sts), 08.12.2026).
 
 ### Gruppe 2: Therapien und psychologische Behandlungen
 

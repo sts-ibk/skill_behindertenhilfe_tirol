@@ -1,6 +1,6 @@
 # Gesundheits- und Basisversorgung und Fachpflege in Leistungen der Behindertenhilfe
 
-Stand: 14.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
+Stand: 15.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: Positionspapier der argeSODiT „Versorgung und Fachpflege in der Behindertenhilfe Tirol“ (Version 3.0, 07.12.2023) · GuKG und ÄrzteG 1998 (Auszüge, geltende Fassung) · Anlagen zur TTHG-Leistungs-Verordnung. Quelltexte und Links → `references/quellen.md`.
 
 ## Geltungsbereich
 
@@ -60,7 +60,7 @@ Stand: 14.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quelle
 
 ## Mobile Leistungen (z. B. Mobile Begleitung, Persönliche Assistenz)
 
-Wissensstand LHT (sts), 14.12.2026:
+Wissensstand LHT/argeSODiT (sts), 14.12.2026:
 
 - **Negative Abgrenzung:** Fachpflege ist nicht Teil der Leistung. Fällt Fachpflege an, wird eine Pflegedienstleisterin beigezogen; sie erbringt die Fachpflege selbst oder delegiert pflegerische Tätigkeiten an die Mitarbeiterinnen der Leistung (z. B. Assistentinnen der Mobilen Begleitung).
 - **Pflegelaientätigkeiten** werden in der Leistung ohnehin übernommen.

@@ -1,6 +1,6 @@
 # Betriebsbewilligung (§ 41 TTHG)
 
-Stand: 04.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Das Original (PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“) ist nicht veröffentlicht und kann bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT angefordert werden.
+Stand: 15.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll der Besprechung „Betriebsbewilligungen“ zwischen der Abteilung Inklusion und Kinder- und Jugendhilfe und der argeSODiT vom 20.03.2026 – [Quelltext](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md) (ohne Personennamen). Das Original (PDF „20260320_Protokoll_Bespr__Betriebsb_final.pdf“) ist nicht veröffentlicht und kann bei der Abteilung (behindertenhilfe@tirol.gv.at) oder bei der argeSODiT angefordert werden.
 
 **Einordnung:** Das Protokoll hält Vereinbarungen zur Verwaltungspraxis fest. Es ist keine Rechtsnorm und keine Ebene im Stufenbau; bei Widerspruch geht § 41 TTHG vor. In Antworten als „laut Protokoll Abteilung – argeSODiT vom 20.03.2026“ kennzeichnen.
 
@@ -10,7 +10,7 @@ Stand: 04.12.2026. Sicht der Dienstleisterin. Quellen: § 41 TTHG · Protokoll d
 - Wesentliche bauliche, personelle oder inhaltliche Änderungen brauchen ebenfalls eine Betriebsbewilligung (Abs. 9); Widerruf nach Abs. 12. Aufsicht: § 43 TTHG.
 - Wortlaut und Details: § 41 im Quelltext des TTHG (→ `references/quellen.md`).
 
-## Zuständigkeit (Wissensstand LHT (sts), 04.12.2026)
+## Zuständigkeit (Wissensstand LHT/argeSODiT (sts), 04.12.2026)
 - Fallführend: Rechtliche und wirtschaftliche Angelegenheiten der Behindertenhilfe (Abteilung Inklusion und Kinder- und Jugendhilfe), zuständig auch für die Budgetierung.
 - Gutachterin: Inhaltliche Angelegenheiten der Behindertenhilfe (sozialarbeiterische Stellungnahme); dazu Amtssachverständige weiterer Abteilungen (z. B. Hochbau).
 - Organisation und Links → `references/glossar.md`, Abschnitt „Organisation“.
