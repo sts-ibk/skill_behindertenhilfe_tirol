@@ -1,6 +1,6 @@
 # Eckdaten der Leistungsbeschreibungen
 
-Stand: 20.11.2026.
+Stand: 15.12.2026.
 
 VO = TTHG-Leistungs-Verordnung (LGBl. Nr. 32/2026) · RL = TTHG-Leistungs-Richtlinie Anlagennummern gibt es in VO und RL doppelt → immer mit Rechtsgrundlage zitieren. BS = Begleitschlüssel · QG = (Mindest-)Qualifizierungsgrad · SP-ZQ = sozialpsychiatrische Zusatzqualifikation 100 h (Unterstützerinnen und Leitung)
 
@@ -28,8 +28,10 @@ VO = TTHG-Leistungs-Verordnung (LGBl. Nr. 32/2026) · RL = TTHG-Leistungs-Richtl
 | VO 19 | Begl. Wohnen exkl. TS – SP (PWG) | stationär | Erw. psych., Teilzeitbegleitung | Gruppe | bis 25 h/Woche | max. 1:5 | 100 % | max. 5 Plätze |
 | VO 20 | Begl. Wohnen inkl. TS – SP (PWGG) | stationär | Erw. psych., massive Einschränkungen | Gruppe | max. 70 h/Woche, 8–21 Uhr | max. 1:5 | 100 % | Dauer- max. 5, Übergang max. 7; max. 2 Gruppen |
 
-VO 21 = Qualitätsstandard Gewaltschutz (LGBl. Nr. 35/2026), gilt für alle VO-Leistungen. RL 11 = Handlungsleitlinie Umgang mit Gewalt für RL-Leistungen.
+VO 21 = Qualitätsstandard Gewaltschutz (LGBl. Nr. 35/2026), gilt für alle VO-Leistungen. RL 11 = Qualitätsstandard „Gewaltschutz“ für die RL-Leistungen (§ 1 Abs. 2 TTHG-Leistungs-Richtlinie), inhaltlich identisch mit VO 21. Davon zu unterscheiden: Standard 8 „Handlungsleitlinie – Umgang mit Gewalt“ in den allgemeinen Qualitätsstandards (→ `references/lb-mustertext.md`).
 
 Stammtext der VO (§§ 1–3, zuletzt geändert durch LGBl. Nr. 35/2026): § 1 legt in den Anlagen 1–20 Beschreibungen (§ 14 Abs. 1 lit. a bis g TTHG) und Qualitätsstandards (§ 14 Abs. 1 lit. h TTHG) fest, in Anlage 21 den Qualitätsstandard Gewaltschutz. § 2 Abs. 1: Die Dienstleisterin erbringt die Leistungen unter den Rahmenbedingungen der jeweiligen Leistungsbeschreibung. § 2 Abs. 2: Sie setzt die allgemeinen und leistungsspezifischen Qualitätsstandards der Anlagen 1–21 um; für Standard 1 „Infrastruktur“ gilt bei nach § 41 TTHG betriebsbewilligten Einrichtungen eine Übergangsfrist bis 31.12.2030, in begründeten Ausnahmefällen kann die Landesregierung die Frist verlängern. § 2 Abs. 3: Die Einhaltung der Qualitätsstandards ist auf Aufforderung der Landesregierung zu bestätigen. § 3: Inkrafttreten mit Ablauf des Tages der Kundmachung.
+
+Stammtext der RL (§§ 1–3, Fassung 24.03.2026): § 1 Abs. 1 legt in den Anlagen 1–10 Beschreibungen (§ 14 Abs. 1 lit. a bis g TTHG) und Qualitätsstandards (§ 14 Abs. 1 lit. h TTHG) fest, gestützt auf § 14 Abs. 2 und 3 TTHG nach Anhörung von Nutzerinnenvertretung, Angehörigenvertretung und betroffenen Dienstleisterinnen; § 1 Abs. 2: Anlage 11 = Qualitätsstandard Gewaltschutz. § 2 Abs. 1–3 wie VO (Rahmenbedingungen der Leistungsbeschreibung, Umsetzung der Qualitätsstandards der Anlagen 1–11, Bestätigung auf Aufforderung der Landesregierung); anders als in der VO keine Übergangsfrist für Standard 1 „Infrastruktur“. § 3: Inkrafttreten mit dem Tag der Kundmachung der Änderung der TTHG-Leistungs-Verordnung (Verordnung vom 30.04.2026); Einsichtnahme in der Abteilung, Veröffentlichung auf tirol.gv.at. Abrechnung oder Leistungsnachweis regelt weder der Stammtext der VO noch der der RL.
 
 Noch nicht vorliegend: VO 6 sowie alle übrigen RL-Anlagen.
