@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 15.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 16.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -129,6 +129,7 @@ Stand: 15.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - Im Skill keine vollen Namen, nur Organisation und Kürzel. Kürzel-Zuordnung nur hier: sts – Lebenshilfe Tirol/argeSODiT.
 - Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
 - ✔ Wissensstand LHT/argeSODiT (sts), 15.12.2026: Rahmenvereinbarung erst als Entwurf, von keiner Dienstleisterin unterschrieben (SKILL.md Rechtsrahmen Punkt 6, glossar.md, finanzierung.md, quellen.md). Dabei lb-eckdaten.md: fehlende Übergangsfrist in der RL begründet (Hinweis sts: Übergangsfrist betrifft nur betriebsbewilligte Einrichtungen, die es bei mobilen RL-Leistungen nicht gibt)
+- ✔ Wissensstand LHT/argeSODiT (sts), 16.12.2026: Betriebsbewilligungen in der Praxis nur bei Leistungen nach der TTHG-Leistungs-Verordnung, nicht bei ambulanten Leistungen nach der TTHG-Leistungs-Richtlinie (glossar.md korrigiert: Bedingung Rahmenvereinbarung nach § 41 Abs. 1 lit. b fehlte; betriebsbewilligung.md); Tarifstufen nach Q-Grad je Dienstleisterin, nicht je Einrichtung (glossar.md, finanzierung.md); Bescheide zu Leistungen in betriebsbewilligten Einrichtungen nennen immer die Einrichtung, Plätze an die Betriebsbewilligung gebunden (antragstellung.md); quellen.md. Anlass: Prüfung Punktation AG Regierungsbeschluss (Einrichtungswechsel)
 - ✔ Wissensstand LHT/argeSODiT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)
 - ✔ Wissensstand LHT/argeSODiT (sts), 04.12.2026: Organisation Abteilung/Fachbereich Behindertenhilfe mit Links, Rollen Sachbearbeiterinnen/Sozialarbeiterinnen der BVB, Zuständigkeit Betriebsbewilligung, argeSODiT (glossar.md Abschnitt Organisation, betriebsbewilligung.md)
 - ✔ Wissensstand LHT/argeSODiT (sts), 08.12.2026: PABI/PATH = zwei Tarife derselben Leistung mit verschiedener Zielgruppe (PATH ab 15 Jahren mit Autismus), getrennte Einrichtungen; PABI = Psychiatrie, Arbeit, Beschäftigungsinitiativen; Zielgruppensatz Anlage 11 (erster Teil PABI, zweiter Teil PATH); Zuordnung der Dienstleisterinnen laut BEP psychosoziale Versorgung bestätigt (leistungskatalog.md Fn. 5, finanzierung.md Fn. 2, leistungsangebot.md, bep-psychosozial.md)

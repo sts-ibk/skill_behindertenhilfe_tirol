@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 15.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 16.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -33,7 +33,7 @@ Stand: 15.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Antrag (§§ 27, 28): schriftlich, Leistung konkret bezeichnet, durch die Nutzerin bzw. ihre gesetzliche Vertreterin; Beginn frühestens ab dem 1. des Antragsmonats (§ 33 Abs. 1) → `references/antragstellung.md`
 - Stellungnahme der Dienstleisterin: Überbegriff für die dem Antrag in der Praxis beigelegte Unterlage der Dienstleisterin – Begleitkonzept (Erstantrag), Verlaufsbericht (Verlängerung), Unterstützungsbedarfserhebung (Mobile Begleitung); gesetzlich nicht vorgeschrieben, bei Leistungen der traditionellen Behindertenhilfe in der Regel eingefordert; in der Sozialpsychiatrie in der Regel ärztliche Stellungnahme (Wissensstand LHT/argeSODiT (sts), 10.12.2026)
 - Rahmenvereinbarung (§ 42): liegt Stand 15.12.2026 erst als Entwurf vor und ist noch von keiner Dienstleisterin unterschrieben (Wissensstand LHT/argeSODiT (sts), 15.12.2026)
-- Betriebsbewilligung (§ 41; für jede Einrichtung mit ambulanten oder stationären Leistungen, Bescheid der Landesregierung; Verfahren → `references/betriebsbewilligung.md`)
+- Betriebsbewilligung (§ 41): für jede Einrichtung einer Dienstleisterin, die ambulante oder stationäre Leistungen erbringt und eine Vereinbarung nach § 42 abgeschlossen hat; Bescheid der Landesregierung. In der Praxis nur bei Leistungen nach der TTHG-Leistungs-Verordnung, nicht bei ambulanten Leistungen nach der TTHG-Leistungs-Richtlinie (z. B. Therapien, Unterstützte Kommunikation) (Wissensstand LHT/argeSODiT (sts), 16.12.2026). Verfahren → `references/betriebsbewilligung.md`
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
 - Bedarfs- und Entwicklungsplan (§ 44), Teilhabebeirat (§ 47), Nutzerinnenvertretung, Angehörigenvertretung (§ 48), Schlichtungsstelle (§ 36)
@@ -61,7 +61,7 @@ Stand: 15.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 ## Begriffe aus Verordnungen (Finanzierung)
 
 - Leistungscode, tagsatzfinanziert ≠ stundensatzfinanziert
-- Ganztages-, Halbtages-, Kurzzeitunterbringungs-, Intensivtarif; Sondertarif (dienstleisterinnenspezifisch), erhöhter Tarif (Tagesstruktur, inkl. Fahrtkostenpauschale); Tarifstufen nach Q-Grad (= Qualifizierungsgrad, Anlage Tarife)
+- Ganztages-, Halbtages-, Kurzzeitunterbringungs-, Intensivtarif; Sondertarif (dienstleisterinnenspezifisch), erhöhter Tarif (Tagesstruktur, inkl. Fahrtkostenpauschale); Tarifstufen nach Q-Grad (= Qualifizierungsgrad, Anlage Tarife; gelten je Dienstleisterin, nicht je Einrichtung (Wissensstand LHT/argeSODiT (sts), 16.12.2026))
 - Platzhaltegebühr, Anwesenheitstag, Wohntarif, Fahrtkostenpauschale, Genehmigungszeitraum
 - Leistungsnachweis: monatlicher Nachweis der erbrachten Leistungen (gewährt, im Genehmigungszeitraum erbracht, § 2 Tarif- und Abrechnungs-Verordnung), der Abrechnung mit dem Land beizulegen; Formular „Einheitlicher Leistungsnachweis“ des Landes für Stunden-, Tagsatz- und Wohnleistungen, bestätigt von der Dienstleisterin, auf Einzelblättern auch von der Nutzerin (→ `references/finanzierung.md`)
 - Kostenbeitrag aus Einkommen / aus Unterhalt / aus Pflegegeld

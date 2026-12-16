@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 15.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen) · Einheitlicher Leistungsnachweis (Formular des Landes, Dateistand 2014). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
+Stand: 16.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen) · Einheitlicher Leistungsnachweis (Formular des Landes, Dateistand 2014) · Wissensstand LHT/argeSODiT (sts), 16.12.2026 (Tarifstufe je Dienstleisterin). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -144,7 +144,7 @@ Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20
 Quelle: Anlage „I. Tarife für Leistungen nach § 5 Tiroler Teilhabegesetz“, VBl. Tirol Nr. 92/2024 (kundgemacht 26.09.2024). Gültig ab 01.01.2024; erhöhter Tarif Tagesstruktur ab 01.07.2024. Ob spätere Tarifanpassungen existieren, ist nicht geprüft → bei Fragen zu aktuellen Beträgen darauf hinweisen und auf das RIS verweisen.
 
 - S = Stundensatz, TS = Tagsatz
-- Tarif gestaffelt nach Qualifizierungsgrad (Q-Grad); angegeben sind nur die in der Anlage vorgesehenen Stufen
+- Tarif gestaffelt nach Qualifizierungsgrad (Q-Grad); angegeben sind nur die in der Anlage vorgesehenen Stufen. Die Tarifstufe gilt je Dienstleisterin, nicht je Einrichtung; ein Wechsel der Einrichtung innerhalb derselben Dienstleisterin ändert den Tarif daher nicht (Wissensstand LHT/argeSODiT (sts), 16.12.2026)
 - Mobile Frühförderung: Sondertarif (in Klammern), bedingt durch dienstleisterinnenspezifische Gründe
 - Tagesstruktur und Tagesstruktur intensiv: erhöhter Tarif (in Klammern) beinhaltet eine tägliche Fahrtkostenpauschale von 25,40 €
 - PWGI: Sondertarif, bedingt durch dienstleisterinnenspezifische Gründe
