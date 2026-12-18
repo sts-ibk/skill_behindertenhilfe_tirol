@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 16.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 18.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -104,7 +104,7 @@ Stand: 16.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✔ BEP psychosoziale Versorgung 2025–2035 (Quelltext: plaene/bep-psychosozial-2025-2035.md; bep-psychosozial.md)
 
 ### Qualifikationen
-- ✔ Ausbildungs-/Qualifikationsmatrix, Entwurf 27.11.2026 (Version 0.1, für AG Qualität, nicht beschlossen) (Quelltext: qualifikationen/qualifikationsmatrix.md; qualifikationen.md, glossar.md). Erzeugt aus der normalisierten Excel-Fassung (Blätter Matrix_Zuordnung, Ausbildungen, Vorgaengerausb., abgelehnte Ausb., Fussnoten, Gruppen, Leistungen) mit `pflege/matrix2md.py`; einleitende Anmerkungen und Tabelle „Nicht mehr anerkannte Ausbildungen“ aus der Word-Fassung (nicht in Excel). Nicht übernommen: Versionen, Matrix (Kreuztabelle, Kontrolle: 381 Zellen = 381 Einträge), Matrix_Historie, KI-Protokoll, Prüfungen, Hilf_Fussnoten, Bearbeiternamen. Excel und Word nicht im Repo.
+- ✔ Ausbildungs-/Qualifikationsmatrix, Entwurf 27.11.2026 (Version 0.1, für AG Qualität, nicht beschlossen) (Quelltext: qualifikationen/qualifikationsmatrix.md; qualifikationen.md, glossar.md). Erzeugt aus der normalisierten Excel-Fassung (Blätter Matrix_Zuordnung, Ausbildungen, Vorgaengerausb., abgelehnte Ausb., Fussnoten, Gruppen, Leistungen) mit `pflege/matrix2md.py`; einleitende Anmerkungen und Tabelle „Nicht mehr anerkannte Ausbildungen“ aus der Word-Fassung (nicht in Excel). Nicht übernommen: Versionen, Matrix (Kreuztabelle, Kontrolle: 381 Zellen = 381 Einträge), Matrix_Historie, KI-Protokoll, Prüfungen, Hilf_Fussnoten, Bearbeiternamen. Excel und Word nicht im Repo. · Korrektur 18.12.2026: qualifikationen.md Lesehilfe BIB ergänzt um Qualifizierungsgrad 100 % aus Anlage 10 zur TTHG-Leistungs-Verordnung (Matrix nennt für BIB keinen Prozentsatz, nur Fn. 4 Hauptleistung)
 - Künftig: Word-Fassung von der Seite der Abteilung; bei neuer Fassung Word-Strukturprüfung (W1–W7 laut Kapitel „Datenpflege und -integrität“ der Word-Datei), Quelltext neu erzeugen, Abweichungen zur Vorversion melden. Pflege der Excel weiterhin in Excel (KI-Protokoll, Office.js), nicht hier.
 
 ### Dienstleisterinnen und Leistungsangebot

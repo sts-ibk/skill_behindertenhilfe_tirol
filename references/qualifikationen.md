@@ -1,6 +1,6 @@
 # Qualifikationen: Ausbildungs-/Qualifikationsmatrix
 
-Stand: 11.12.2026. Generisches Femininum.
+Stand: 18.12.2026. Generisches Femininum.
 
 ## Status
 
@@ -23,7 +23,7 @@ Quelltext: [Qualifikationsmatrix](https://raw.githubusercontent.com/sts-ibk/skil
 - **Höhere Einstufung** ist im Einzelfall möglich, wenn für den Zugang zur Ausbildung bereits eine facheinschlägige Qualifikation laut Matrix vorausgesetzt wird.
 - **Gleichwertige bzw. Vorgängerausbildungen** werden bei Vergleichbarkeit nach Prüfung durch die Abteilung gleichgesetzt. Die anerkannten stehen im Quelltext bei der jeweiligen Ausbildung (Abschnitt D).
 - **Fußnoten** enthalten Zusatzvoraussetzungen, zum Beispiel eine pädagogische bzw. psychosoziale Zusatzqualifikation von mind. 200 Std. bei handwerklichen, gewerblichen oder kaufmännischen Berufen, eine Autismus-Methode, ein Basismodul Unterstützte Kommunikation oder die Eintragung in eine Berufsliste. Bei Antworten immer mitnennen.
-- **Intensivbegleitung (BIB):** Die Qualifikationen richten sich nach der Hauptleistung (BATH, BVW, BABV).
+- **Intensivbegleitung (BIB):** Qualifizierungsgrad 100 % (Anlage 10 zur TTHG-Leistungs-Verordnung, leistungsspezifische Ergänzung zu Standard 5). Welche Ausbildungen facheinschlägig sind, richtet sich nach der Hauptleistung (BATH, BVW, BABV; Fußnote 4 der Matrix). Die Matrix selbst nennt für BIB keinen Prozentsatz.
 - **Persönliche Assistenz (BB) und Persönliche Assistenz am Arbeitsplatz (BBA):** Grundsätzlich ist keine besondere Ausbildung erforderlich.
 - **„Fachperson“:** Die Abteilung kann im Einzelfall auf Antrag die Facheinschlägigkeit feststellen (Voraussetzungen im Quelltext, Fußnote 10).
 - **Autismus-Spektrum-Störungen:** Für alle Leistungen gilt: Bei 1:1-Begleitung braucht das Personal eine autismusspezifische Zusatzqualifikation, bei Gruppenbegleitung die Einrichtung.
