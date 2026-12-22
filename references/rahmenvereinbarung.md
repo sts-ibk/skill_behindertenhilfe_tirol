@@ -18,7 +18,7 @@ Stand: 22.12.2026. Quellen: §§ 24, 41–43, 46, 50, 53 TTHG · Erläuternde Be
 - **Bedarf (§ 42 Abs. 5):** nur für Leistungen, die nach § 14 definiert und im BEP Behindertenhilfe für die Zielregion als Bedarf ausgewiesen sind (→ `references/bep.md`).
 - **Aufsicht (§ 43):** Zutritt, Einsicht und Auskunft für Landesregierung und Landesrechnungshof, unabhängig von der Rahmenvereinbarung.
 - **Übergangsrecht (§ 50 Abs. 1, 2):** Dienstleisterinnen ohne frühere Vereinbarung konnten längstens bis 30.06.2023 weiter leisten; frühere Vereinbarungen nach § 17 Abs. 2 Tiroler Rehabilitationsgesetz galten für ihre Laufzeit als Rahmenvereinbarung, unbefristete längstens bis 30.06.2023.
-- **Offen:** Auf welcher Grundlage seit dem 30.06.2023 abgerechnet wird, solange keine Rahmenvereinbarung unterschrieben ist, geht aus den Quellen dieses Skills nicht hervor.
+- **Praxis seit dem 30.06.2023:** Die Frist ist ohne Regelung verstrichen; die Leistungen werden weiterhin mit dem Land Tirol abgerechnet (Wissensstand LHT/argeSODiT (sts), 22.12.2026). Eine Rechtsgrundlage dafür ist in den Quellen dieses Skills nicht hinterlegt; § 42 Abs. 2 TTHG setzt für die Kostentragung eine Rahmenvereinbarung voraus. In Antworten Praxis und Rechtslage getrennt darstellen, keine rechtliche Bewertung ableiten.
 
 ## Eckpunkte laut Entwurf (Stand Februar 2026)
 
