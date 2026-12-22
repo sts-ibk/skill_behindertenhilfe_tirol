@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 18.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 22.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -88,6 +88,7 @@ Stand: 18.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 ### Vereinbarungen mit der Abteilung
 - ✔ Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT, 20.03.2026 (Quelltext: vereinbarungen/protokoll-betriebsbewilligung-2026-03-20.md, aus PDF am 04.12.2026, Namen entfernt; betriebsbewilligung.md, finanzierung.md, glossar.md, SKILL.md). PDF nicht im Repo (nicht veröffentlicht). Offene Punkte laut Protokoll: Formulierung „planmäßig“ bei der Auflage zu unqualifiziertem Personal; Datenauswertung der Lebenshilfe Tirol zu Aufnahme-/Beendigungsanzeigen – bei Ergebnis nachtragen.
+- ✔ Rahmenvereinbarung nach § 42 TTHG, Entwurf Stand Februar 2026 (kein Quelltext; neue Datei references/rahmenvereinbarung.md, SKILL.md, glossar.md, finanzierung.md, betriebsbewilligung.md, antragstellung.md, quellen.md). Herkunft: PDF bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 22.12.2026. Entscheidungen sts 22.12.2026: nur Eckpunkte, kein Volltext im Repo; Grundlage ist die bereinigte Fassung (Streichungen und Einfügungen übernommen), Änderungsmarkierungen nicht erwähnen. **Nach Unterzeichnung oder bei neuer Fassung:** Status in rahmenvereinbarung.md, SKILL.md (Stand-Zeile, Rechtsrahmen Punkt 6), glossar.md, finanzierung.md, betriebsbewilligung.md und quellen.md anpassen, Eckpunkte abgleichen, Quelltext prüfen. Offen: Grundlage der Abrechnung seit 30.06.2023 (§ 50 TTHG)
 
 ### Positionspapiere (fachpositionen/)
 - ◐ ASVG-Auszug um § 151 (medizinische Hauskrankenpflege) ergänzt 14.12.2026 (schnittstellen.md, glossar.md)
@@ -128,6 +129,7 @@ Stand: 18.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - Standardformulierung für Angaben von Fachpersonen ohne schriftliche Quelle: „(Wissensstand [Organisation] ([Kürzel]), [Datum])“, z. B. „(Wissensstand LHT/argeSODiT (sts), 15.12.2026)“. Für sts immer „LHT/argeSODiT (sts)“ (ältere Einträge mit „LHT (sts)“ am 15.12.2026 vereinheitlicht). Kennzeichnung je Aussage; Angaben aus Normen nicht vermischen.
 - Im Skill keine vollen Namen, nur Organisation und Kürzel. Kürzel-Zuordnung nur hier: sts – Lebenshilfe Tirol/argeSODiT.
 - Neue Angaben in references/quellen.md unter „Wissensstand von Fachpersonen“ eintragen.
+- ✔ Wissensstand LHT/argeSODiT (sts), 22.12.2026: Höhe des Kostenbeitrags im Schreiben an die Dienstleisterin – hoheitlich normalerweise nicht, privatrechtlich schon (antragstellung.md korrigiert, vorher allgemein „ohne Angaben“; finanzierung.md, rahmenvereinbarung.md, quellen.md); Entwurf der Rahmenvereinbarung weitgehend akkordiert (rahmenvereinbarung.md)
 - ✔ Wissensstand LHT/argeSODiT (sts), 15.12.2026: Rahmenvereinbarung erst als Entwurf, von keiner Dienstleisterin unterschrieben (SKILL.md Rechtsrahmen Punkt 6, glossar.md, finanzierung.md, quellen.md). Dabei lb-eckdaten.md: fehlende Übergangsfrist in der RL begründet (Hinweis sts: Übergangsfrist betrifft nur betriebsbewilligte Einrichtungen, die es bei mobilen RL-Leistungen nicht gibt)
 - ✔ Wissensstand LHT/argeSODiT (sts), 16.12.2026: Betriebsbewilligungen in der Praxis nur bei Leistungen nach der TTHG-Leistungs-Verordnung, nicht bei ambulanten Leistungen nach der TTHG-Leistungs-Richtlinie (glossar.md korrigiert: Bedingung Rahmenvereinbarung nach § 41 Abs. 1 lit. b fehlte; betriebsbewilligung.md); Tarifstufen nach Q-Grad je Dienstleisterin, nicht je Einrichtung (glossar.md, finanzierung.md); Bescheide zu Leistungen in betriebsbewilligten Einrichtungen nennen immer die Einrichtung, Plätze an die Betriebsbewilligung gebunden (antragstellung.md); quellen.md. Anlass: Prüfung Punktation AG Regierungsbeschluss (Einrichtungswechsel)
 - ✔ Wissensstand LHT/argeSODiT (sts), 20.11.2026: Erprobung (Schnuppern) und Kurzzeitunterbringung (glossar.md, finanzierung.md)

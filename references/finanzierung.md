@@ -1,6 +1,6 @@
 # Finanzierung: Kostenbeiträge und Abrechnung
 
-Stand: 16.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen) · Einheitlicher Leistungsnachweis (Formular des Landes, Dateistand 2014) · Wissensstand LHT/argeSODiT (sts), 16.12.2026 (Tarifstufe je Dienstleisterin). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
+Stand: 22.12.2026. Quellen: §§ 23, 24, 46 TTHG · Erläuternde Bemerkungen (EB) zum TTHG, Stammfassung 2018 · Kostenbeitrags-Verordnung LGBl. Nr. 84/2018 (Prozentsätze aktuell) · Kostenbeitrags-Richtlinie (§ 24 TTHG), Fassung 23.10.2019 · Tarif- und Abrechnungs-Verordnung i. d. F. 17.06.2025 samt Anlage Tarife (VBl. Tirol Nr. 92/2024) · Richtlinie Förderung der Kurzzeitpflege und Kurzzeitbetreuung, Fassung 15.01.2019 · Protokoll Besprechung Betriebsbewilligungen Abteilung – argeSODiT vom 20.03.2026 (Punkt 5, Anzeigen) · Einheitlicher Leistungsnachweis (Formular des Landes, Dateistand 2014) · Entwurf der Rahmenvereinbarung, Stand Februar 2026 (nicht in Kraft) · Wissensstand LHT/argeSODiT (sts), 16.12.2026 (Tarifstufe je Dienstleisterin). Familienbeihilfe, Unterhalt der Eltern, Waisenpension, Sozialversicherung und Mindestsicherung → `references/einkommen.md`.
 
 ## Kostenbeitrag an das Land Tirol (§ 23 TTHG)
 
@@ -59,7 +59,7 @@ Nicht kostenbeitragspflichtig nach § 23 u. a.: Tagesstruktur – Sozialpsychiat
 Grundlage: Kostenbeitrags-Richtlinie, Fassung 23.10.2019, in Kraft seit 01.11.2019 (ersetzt Fassung 10.07.2018).
 
 - bei Mobilen Unterstützungsleistungen nach § 6 Abs. 2 lit. a–d TTHG: Persönliche Assistenz (PA), Familienunterstützung für Kinder und Jugendliche, Mobile Begleitung (MOBE), Sozialpsychiatrische Einzelbegleitung/Case-Management (PN)
-- von der Dienstleisterin direkt eingehoben, vom Tarif abgezogen
+- von der Dienstleisterin direkt eingehoben, vom Tarif abgezogen; die Höhe steht in der Regel im Schreiben an die Dienstleisterin (→ `references/antragstellung.md`, „Zustellung“)
 - **entfällt**, wenn daneben eine kostenbeitragspflichtige Leistung nach § 23 in Anspruch genommen wird
 
 ### Gemeinsame Bestimmungen (§ 1 Richtlinie)
@@ -137,7 +137,11 @@ Vereinbarte Praxis laut Protokoll der Besprechung Abteilung – argeSODiT vom 20
 - **Hinweis zum Formular:** Dateistand 2014, also vor dem TTHG; Begriffe der alten Rechtslage („Leistungserbringer“, „Klient/in“). In eigenen Texten TTHG-Begriffe verwenden (Dienstleisterin, Nutzerin, Genehmigung bzw. Bescheid). Die Abrechnungsregeln der Verordnung bildet das Formular nicht ab (Anwesenheitstag ab 5 h bzw. 2,5 h, bei Tagesstruktur – Sozialpsychiatrie nur Halbtage; 15-Minuten-Takt bei Stundenleistungen): sie gelten trotzdem.
 - **Begleitdokumentation:** Grundlage für Nachweis und Überprüfung; die Landesregierung bzw. ihre Organe haben Einsicht, „insbesondere in die Personalunterlagen und die Begleitdokumentation“, auch zur Überprüfung der finanziellen Gebarung (§ 43 Abs. 1 TTHG), ebenso der Landesrechnungshof (§ 43 Abs. 4). Anforderungen an die Dokumentation: Standard 12 der Leistungsbeschreibungen (→ `references/lb-mustertext.md`). Löschung spätestens sieben Jahre nach Ende der Leistungserbringung (§ 53 Abs. 11 TTHG).
 - **Keine Regelung in den Normen:** Tarif- und Abrechnungs-Verordnung sowie Stammtext von TTHG-Leistungs-Verordnung und TTHG-Leistungs-Richtlinie regeln Form, Inhalt und Bestätigung des Leistungsnachweises nicht.
-- **Offen:** Ob und wie das Formular heute noch verwendet wird (z. B. elektronische Abrechnung) ist in den Quellen dieses Skills nicht hinterlegt. Die Rahmenvereinbarung (§ 42 TTHG) liegt Stand 15.12.2026 erst als Entwurf vor und ist noch von keiner Dienstleisterin unterschrieben (Wissensstand LHT/argeSODiT (sts), 15.12.2026).
+- **Offen:** Ob und wie das Formular heute noch verwendet wird (z. B. elektronische Abrechnung) ist in den Quellen dieses Skills nicht hinterlegt.
+- **Laut Entwurf der Rahmenvereinbarung (Stand Februar 2026, nicht in Kraft):** Nachweis auf Aufforderung des Landes in geeigneter Weise, z. B. Unterschrift, Anwesenheitsliste oder Dokumentationssystem; Abrechnungsformulare des Landes „möglichst“ verwenden. Wer unterschreibt (Nutzerin oder Dienstleisterin), legt der Entwurf nicht fest.
+
+### Akontierung, Fristen, Tarifkalkulation
+In der Tarif- und Abrechnungs-Verordnung nicht geregelt. Der Entwurf der Rahmenvereinbarung (Stand Februar 2026, nicht in Kraft) sieht Regeln zu Akontozahlungen, Rechnungslegung, Zahlungsfrist und Vorlage der Kalkulationsunterlagen vor → `references/rahmenvereinbarung.md`.
 
 ## Tarife (Anlage zur Tarif- und Abrechnungs-Verordnung)
 

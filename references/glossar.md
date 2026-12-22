@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 16.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 22.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -32,7 +32,7 @@ Stand: 16.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Bescheid ≠ Genehmigung: Bescheid in der Hoheitsverwaltung (§ 26 Abs. 1), Genehmigung (schriftliche Entscheidung) in der Privatwirtschaftsverwaltung (§ 26 Abs. 2); umgangssprachlich meist nur „Bescheid“, in Texten richtig unterscheiden oder „Bescheid bzw. Genehmigung“ (Wissensstand LHT/argeSODiT (sts), 10.12.2026). Das TTHG selbst spricht von „gewähren“ bzw. „schriftlicher Entscheidung“ (§ 26 Abs. 2); „Genehmigung“ ist der eingeführte Praxisbegriff (Einzelgenehmigung, Genehmigungszeitraum). „Bewilligung“ ist verständlich, im Skill aber der Betriebsbewilligung (§ 41) vorbehalten, um Verwechslungen zu vermeiden → `references/antragstellung.md`
 - Antrag (§§ 27, 28): schriftlich, Leistung konkret bezeichnet, durch die Nutzerin bzw. ihre gesetzliche Vertreterin; Beginn frühestens ab dem 1. des Antragsmonats (§ 33 Abs. 1) → `references/antragstellung.md`
 - Stellungnahme der Dienstleisterin: Überbegriff für die dem Antrag in der Praxis beigelegte Unterlage der Dienstleisterin – Begleitkonzept (Erstantrag), Verlaufsbericht (Verlängerung), Unterstützungsbedarfserhebung (Mobile Begleitung); gesetzlich nicht vorgeschrieben, bei Leistungen der traditionellen Behindertenhilfe in der Regel eingefordert; in der Sozialpsychiatrie in der Regel ärztliche Stellungnahme (Wissensstand LHT/argeSODiT (sts), 10.12.2026)
-- Rahmenvereinbarung (§ 42): liegt Stand 15.12.2026 erst als Entwurf vor und ist noch von keiner Dienstleisterin unterschrieben (Wissensstand LHT/argeSODiT (sts), 15.12.2026)
+- Rahmenvereinbarung (§ 42): schriftliche Vereinbarung Land Tirol – Dienstleisterin, Voraussetzung für die Kostentragung durch das Land (Abs. 2); liegt erst als Entwurf vor (Stand Februar 2026) und ist noch von keiner Dienstleisterin unterschrieben (Wissensstand LHT/argeSODiT (sts), 15.12.2026) → `references/rahmenvereinbarung.md`
 - Betriebsbewilligung (§ 41): für jede Einrichtung einer Dienstleisterin, die ambulante oder stationäre Leistungen erbringt und eine Vereinbarung nach § 42 abgeschlossen hat; Bescheid der Landesregierung. In der Praxis nur bei Leistungen nach der TTHG-Leistungs-Verordnung, nicht bei ambulanten Leistungen nach der TTHG-Leistungs-Richtlinie (z. B. Therapien, Unterstützte Kommunikation) (Wissensstand LHT/argeSODiT (sts), 16.12.2026). Verfahren → `references/betriebsbewilligung.md`
 - Kostenbeitrag an das Land Tirol (§ 23) ≠ an die Dienstleisterin (§ 24)
 - Sachverständige (§ 30), Verlaufsbericht, Vorausleistung (§ 33 Abs. 3); Befristung auf höchstens fünf Jahre (§ 33 Abs. 2); Antragsgebundenheit (§ 2 Abs. 1 lit. h); Beurteilung der beantragten Leistung vorwiegend durch Sachverständige aus Sozialer Arbeit, Pädagogik und Psychologie, Amtsärztin für die Beurteilung der Behinderungen – Wechsel vom medizinischen zum sozialen Modell (§§ 29, 30; EB)
@@ -41,7 +41,7 @@ Stand: 16.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 ## Begriffe aus Leistungsbeschreibungen
 
 - Nutzerin, Vertretungsbefugte, Kostenträgerin
-- Leistungsvereinbarung (Dienstleisterin – Nutzerin) ≠ Rahmenvereinbarung
+- Leistungsvereinbarung (Dienstleisterin – Nutzerin; im Entwurf der Rahmenvereinbarung „Dienstleistungsvereinbarung“) ≠ Rahmenvereinbarung (Land Tirol – Dienstleisterin)
 - Begleitschlüssel: Verhältnis Mitarbeiterin : Nutzerin in der konkreten Begleitung; größerer Wert = Mindeststandard, kleinerer = Kalkulationsgröße
 - Personalschlüssel: VZÄ inkl. indirekter Zeiten im Verhältnis zu Nutzerinnen
 - Qualifizierungsgrad (QG), Mindestqualifizierungsgrad, Vollzeitäquivalent (VZÄ)
