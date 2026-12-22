@@ -1,6 +1,6 @@
 # Einkommen und soziale Absicherung von Menschen mit Behinderungen
 
-Stand: 15.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: FLAG (§§ 2, 6, 8, 10, 12a, 14) · ASVG (§ 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273) · ABGB (§ 231) · AlVG (§ 7 Abs. 1, 2, 4, § 8, § 81 Abs. 17) · AMSG (§ 38a) · Tiroler Mindestsicherungsgesetz (TMSG) i. d. F. LGBl. Nr. 38/2026 (§§ 2, 5a–5e, 15–18, 23) · Verordnung nach § 15 Abs. 2 TMSG (LGBl. Nr. 21/2025 i. d. F. LGBl. Nr. 44/2026) · §§ 3, 23, 26, 28 TTHG mit EB · Kostenbeitrags-Verordnung · BEP Behindertenhilfe 2027–2031 · Regierungsvorlage zur Änderung des Sozialhilfe-Grundsatzgesetzes (734 d. B. XXVIII. GP) · FAQ „Arbeitsfähig bis 25“ (Sozialministerium, Stand Februar 2026; Webquelle) · Wissensstand LHT/argeSODiT (sts), 11.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Quelltexte und Links → `references/quellen.md`.
+Stand: 22.12.2026. Generisches Femininum; Zitate in Originalschreibweise. Quellen: FLAG (§§ 2, 6, 8, 10, 12a, 14) · ASVG (§ 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273) · ABGB (§ 231) · AlVG (§ 7 Abs. 1, 2, 4, § 8, § 81 Abs. 17) · AMSG (§ 38a) · Tiroler Mindestsicherungsgesetz (TMSG) i. d. F. LGBl. Nr. 38/2026 (§§ 2, 5a–5e, 15–18, 23) · Verordnung nach § 15 Abs. 2 TMSG (LGBl. Nr. 21/2025 i. d. F. LGBl. Nr. 44/2026) · §§ 3, 23, 26, 28 TTHG mit EB · Kostenbeitrags-Verordnung · BEP Behindertenhilfe 2027–2031 · Regierungsvorlage zur Änderung des Sozialhilfe-Grundsatzgesetzes (734 d. B. XXVIII. GP) · FAQ „Arbeitsfähig bis 25“ (Sozialministerium, Stand Februar 2026; Webquelle) · Stellungnahme der argeSODiT zur TMSG-Novelle, 26.03.2026 (Fachposition, keine Rechtsnorm) · Wissensstand LHT/argeSODiT (sts), 11.12.2026 (Praxis, keine Rechtsquelle; bei Widerspruch gehen Normen vor). Quelltexte und Links → `references/quellen.md`.
 
 **Abgrenzung:** Nur soweit Einkommen und soziale Absicherung für Menschen mit Behinderungen und für Leistungen der Behindertenhilfe relevant sind. Keine Rechtsberatung im Einzelfall; Unterhaltsberechnung, Pensionsrecht, Arbeitslosenversicherung und Mindestsicherung allgemein sind nicht Gegenstand des Skills. Kostenbeiträge nach TTHG → `references/finanzierung.md`.
 
@@ -107,6 +107,24 @@ Den Unterhaltspflichtigen bleibt beim TTHG-Kostenbeitrag das Existenzminimum (Ko
 - **Nicht angerechnet** werden u. a. Familienbeihilfe, Kinderabsetzbetrag und Pflegegeld (Verordnung nach § 15 Abs. 2 TMSG, §§ 1, 3). Die Verordnung zählt nur auf, was nicht angerechnet wird; der Einkommensbegriff steht in § 15 TMSG.
 - **Mindestsicherung ist Einkommen im Sinn des TTHG** (§ 3 lit. i Z 2 TTHG; die EB zu § 3 nennen „Leistungen der Mindestsicherung“ ausdrücklich). Beim Kostenbeitrag an das Land wird sie daher als Einkommen herangezogen, z. B. Tagesstruktur 30 %, Wohnen exklusive Tagesstruktur 80 % ohne Schutz des Existenzminimums, Begleitetes Wohnen in einer Wohngemeinschaft 40 % vom Einkommen über dem Existenzminimum (Kostenbeitrags-Verordnung; Einzelheiten → `references/finanzierung.md`). Das betrifft nicht nur stationäres Wohnen, sondern jede Leistung mit Kostenbeitrag nach § 23 TTHG.
 
+## Position der argeSODiT zur TMSG-Novelle (Stellungnahme 26.03.2026)
+
+Fachposition der Dienstleisterinnen im Begutachtungsverfahren, keine Rechtsnorm. Die Stellungnahme bezieht sich auf den **Entwurf**; beschlossen wurde LGBl. Nr. 38/2026 (in Kraft seit 01.07.2026) mit teils anderem Wortlaut und anderen Paragraphen. Beim Zitieren immer beides nennen: Fundstelle im Papier (mit Seite) und geltende Bestimmung. Quelltext und PDF → `references/quellen.md`.
+
+**Grundaussage:** Menschen mit Behinderungen sind überdurchschnittlich häufig von Armut betroffen und vielfach dauerhaft auf Mindestsicherung angewiesen; Verschlechterungen treffen sie in besonderem Ausmaß (S. 1, 7, 8). Teilhabe und Inklusion sollen als Zielsetzung im Gesetz verankert werden (S. 8). Die argeSODiT unterstützt die Stellungnahme des Bündnisses gegen Armut und Wohnungsnot (S. 1; nicht im Skill).
+
+| Forderung der argeSODiT (Paragraphen des Entwurfs) | Geltendes TMSG | Abgleich |
+|---|---|---|
+| Alleinstehend auch in Wohngemeinschaften mit TTHG-Leistungen, ohne Bindung an eine „Einrichtung“; sonst wären mobil begleitete Wohngemeinschaften ausgeschlossen, Kürzung bis zu 30 v. H. (§ 2 Abs. 2; S. 2–4) | § 2 Abs. 2, 4: keine Haushaltsgemeinschaft „insbesondere“ in „Wohngemeinschaften von Einrichtungen der Teilhabe“ mit TTHG-Leistungen | nicht übernommen; mobil begleitete Wohngemeinschaften nicht ausdrücklich genannt. Offen, ob sie über „insbesondere“ oder „besondere Umstände“ (§ 2 Abs. 4) erfasst sind |
+| Alleinerziehend: „nur“ streichen, „oder war“ ergänzen, damit volljährige Kinder mit Behinderungen erfasst sind (§ 2 Abs. 3; S. 4–5) | § 2 Abs. 3; § 5d Abs. 1 lit. a | in der Definition nicht übernommen; „oder war“ nur beim Zuschlag für Alleinerziehende und nur, wenn zumindest eine der Personen noch minderjährig ist |
+| Satz von 18 v. H. nur in stationären Einrichtungen „mit überwiegender Sicherstellung des Lebensunterhalts“ (§ 5 Abs. 8; S. 5) | § 5b Abs. 2 | nicht übernommen |
+| Erhöhte Familienbeihilfe als Nachweis für den Behinderungszuschlag (§ 5a lit. b; S. 5–6) | § 2 Abs. 8, § 5d Abs. 1 lit. b | übernommen |
+| Erhöhten Bedarf von Menschen mit Behinderungen von der Deckelung (175 v. H.) ausnehmen (§ 5b; S. 6–7) | § 5d Abs. 2, § 5e | nicht übernommen; Zuschläge entfallen, soweit die Deckelung überschritten wird |
+| Freibetrag bei Erwerbseinkommen: erhöhte Familienbeihilfe als Nachweis; bei Alleinerziehenden mit einem Kind mit Behinderungen über das Pflichtschulalter hinaus (§ 15 Abs. 3; S. 7) | § 15 Abs. 3 lit. a | nicht übernommen (Behindertenpass; Ende des Pflichtschulalters); die Erhöhung von 30 auf 35 v. H. wird begrüßt |
+| Beitrag aus Unterhalt höchstens wie bei stationären TTHG-Leistungen (2/3), keine Klage gegen Angehörige (§ 23; S. 7) | §§ 17, 23 | nicht übernommen; zur Unterhaltsverfolgung ab 25 → Reform des Sozialhilfe-Grundsatzgesetzes |
+
+Der Abgleich beruht auf dem Gesetzeswortlaut (RIS, abgerufen 11.12.2026); die Erläuterungen zur Novelle sind nicht geprüft. Dass eine Forderung übernommen wurde, heißt nicht, dass die Stellungnahme der Grund war.
+
 ## Reform des Sozialhilfe-Grundsatzgesetzes (Stand 11.12.2026)
 
 - Änderung des Sozialhilfe-Grundsatzgesetzes (SH-GG, Regierungsvorlage 734 der Beilagen XXVIII. GP), vom Nationalrat am 10.12.2026 beschlossen (Wissensstand LHT/argeSODiT (sts), 11.12.2026). Noch nicht im BGBl. kundgemacht; danach haben die Länder neun Monate zur Umsetzung. **Noch nicht im TMSG umgesetzt**, ein Tiroler Ausführungsgesetz gibt es noch nicht – bis dahin gilt das TMSG wie oben. Grundlage der folgenden Punkte ist der Text der Regierungsvorlage; der im Sozialausschuss (02.12.2026) beschlossene Abänderungsantrag ist nicht geprüft.
@@ -127,6 +145,7 @@ Mit der Feststellung der Erwerbsunfähigkeit (erhöhte Familienbeihilfe) sollen 
 - „Gehalt statt Taschengeld“: Forderungen und Studien im Einzelnen
 - Waisenpension: eigene Krankenversicherung, Ausgleichszulage
 - Erläuterungen zur TMSG-Novelle LGBl. Nr. 38/2026
+- Mobil begleitete Wohngemeinschaften in der Mindestsicherung: Vollzug von § 2 Abs. 4 TMSG (Haushaltsgemeinschaft ja oder nein)
 - SH-GG-Novelle: Abänderungsantrag (Sozialausschuss 02.12.2026), Text nach Kundmachung im BGBl., Tiroler Ausführungsgesetz
 - Auslegung von § 23 Abs. 2 und 3 TTHG bei getrenntem Haushalt (Wohnhaus, Verwandte): Kostenbeitrag der Eltern aus Unterhalt oder aus dem Einkommen des Menschen mit Behinderungen samt Unterhaltsanspruch; Praxis der Bezirksverwaltungsbehörden
 - Ob der Bezug der Mindestsicherung den Unterhaltsanspruch gegen die Eltern mindert (§ 231 Abs. 3 ABGB; Mindestsicherung ist subsidiär, ungeprüft)
