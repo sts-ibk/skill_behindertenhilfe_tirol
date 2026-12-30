@@ -258,7 +258,7 @@ Start per Link (Variante 1, seit 30.12.2026, Vorgabe sts, im Test): Einstieg fü
 - Neue oder umbenannte Datei in references/: Themenverzeichnis in `start.md` mitpflegen. Ändern sich Kernregeln in SKILL.md, `start.md` abgleichen.
 
 ### Einladungstext (gültige Fassung, 30.12.2026)
-Immer diesen Text verwenden, wenn Text und Link zum Weitergeben verlangt werden. Der Startsatz beginnt mit „Skill Behindertenhilfe Tirol“, damit die KI-App den Chat danach benennt, und enthält die wichtigsten Regeln, weil KIs Anweisungen der Anwenderin verlässlicher befolgen als Regeln von einer Webseite. `?v=` im Link bei jeder neuen Fassung von `start.md` mitziehen (verhindert, dass eine KI eine zwischengespeicherte Fassung lädt; ältere Links funktionieren weiter). Unterschrift beim Versand einsetzen.
+Immer diesen Text verwenden, wenn Text und Link zum Weitergeben verlangt werden. Der Startsatz beginnt mit „Skill Behindertenhilfe Tirol“, damit die KI-App den Chat danach benennt, und verweist ausdrücklich auf die Regeln in `start.md`, weil KIs Anweisungen der Anwenderin verlässlicher befolgen als Regeln von einer Webseite. Gekürzt am 30.12.2026 (Wunsch sts: möglichst kurz; vorher standen die Regeln für Fachfragen ausgeschrieben im Startsatz), Test durch sts läuft. Hält sich eine KI nach einigen Fragen nicht mehr an die Regeln (keine Datei geöffnet, „Grundlage dieser Antwort“ fehlt), den Absatz wieder aufnehmen (Wortlaut in Commit 49b26ec). `?v=` im Link bei jeder neuen Fassung von `start.md` mitziehen (verhindert, dass eine KI eine zwischengespeicherte Fassung lädt; ältere Links funktionieren weiter). Unterschrift beim Versand einsetzen.
 
 Betreff: KI-Assistent zur Behindertenhilfe Tirol – zum Ausprobieren
 
@@ -269,8 +269,7 @@ ich habe einen KI-Assistenten zur Tiroler Behindertenhilfe aufgebaut. Er beantwo
 
 So startest du: Öffne einen neuen Chat und kopiere diesen Text hinein:
 
-Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=16 vollständig und führe mich Schritt für Schritt durch den Start.
-Für jede Fachfrage gilt: Öffne zuerst die passende Datei aus dem Verzeichnis dort und antworte nur daraus. Frag mich, bevor du im Internet suchst. Nenne am Ende unter „Grundlage dieser Antwort“ die geöffneten Dateien mit Link.
+Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=16 vollständig, führe mich durch den Start und halte dich bei jeder Frage an die Regeln dort.
 
 Die KI nennt dir dann zwei Prüfwörter. Richtig sind: Enzian und Murmeltier. (Bitte nicht mitkopieren.)
 
