@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 22.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 30.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -231,6 +231,8 @@ Releases: Jede Änderung in `zum_weitergeben/` löst die GitHub-Action `.github/
 Nutzungsstatistik: `pflege/statistik.sh` hängt wöchentlich Release-Downloads (Summe je Datei über alle Releases) und GitHub-Traffic (Aufrufe, Besucherinnen, Klone der letzten 14 Tage; GitHub speichert Traffic nur 14 Tage) an `pflege/statistik.csv` an; wöchentliche geplante Aufgabe „Nutzungsstatistik Skill TTHG“ noch einzurichten (sonst bei Bedarf hier im Projekt ausführen). Live-Ansicht: github.com/sts-ibk/skill_behindertenhilfe_tirol/graphs/traffic. Keine personenbezogenen Daten.
 Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus der Stand-Zeile von SKILL.md, vom Skript erzeugt); der Skill vergleicht damit einmal pro Chat, sofern die KI Links öffnen kann. Stand-Zeile in SKILL.md daher bei jeder inhaltlichen Änderung aktualisieren. Versionskennzeichnung derzeit „Beta“ (seit 30.11.2026, geschlossener Test); steht in SKILL.md (Stand-Zeile) und pflege/readme_vorlage.md – bei Wechsel beide anpassen.
 `zum_weitergeben/` enthält ein ZIP (SKILL.md, references/, quellen/ im Ordner fachsprache-behindertenhilfe-tirol/) und eine Gesamt-Markdown-Datei (SKILL.md und alle references/*.md; Quelltexte nur verlinkt), mit festen Dateinamen ohne Datum (verschickte Links bleiben gültig, Stand steht in den Dateien), dazu LIESMICH.md als Begleitinfo zum Verschicken (Vorlage: `pflege/readme_vorlage.md`). Erzeugen mit `pflege/build_weitergabe.sh` (aus dem Repo-Hauptordner); nach jeder Skill-Änderung neu erzeugen und mitcommitten.
+
+Eigener GPT und Gem (30.12.2026, Entscheidung sts): als Weitergabeweg gestrichen und aus LIESMICH entfernt; beide Funktionen werden von OpenAI bzw. Google eingestellt. Nicht wieder aufnehmen.
 
 ## Original-Links
 Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quelltext“, für die KI) möglichst auch das Original („Original“ beim Land Tirol bzw. „RIS“, für Menschen). Anlagen zur TTHG-Leistungs-Verordnung und zur TTHG-Leistungs-Richtlinie nur als Link auf die jeweilige Unterseite des Landes (hält die Gesamt-Markdown-Datei schlank). Hauptquelle: Seite „Gesetze, Verordnungen und Richtlinien“ (Behindertenhilfe) des Landes; BEP psychosoziale Versorgung auf der Seite „Psychosoziale Versorgung“. Download-Links des Landes ändern sich gelegentlich → bei neuen Fassungen mitprüfen.
