@@ -236,6 +236,7 @@ Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus de
 
 Start per Link (Variante 1, seit 30.12.2026, Vorgabe sts, im Test): Einstieg für alle ist `start.md` im Hauptordner, verschickt als https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md mit einem Startsatz. Die KI führt Schritt für Schritt durch den Start; dauerhafte Einrichtung (Projekt, Skill-ZIP) erst nach einigen Fragen. Dateiname nicht ändern (verschickte Links). Kurz halten: nur Ablauf, Kernregeln und Themenverzeichnis.
 - Prüfwörter: Wort 1 in der letzten Zeile von `start.md`, Wort 2 in der letzten Zeile von `references/glossar.md`; beide müssen dort die letzte Zeile bleiben. Die Anwenderin vergleicht sie mit der Einladung. Bei Änderung auch den Einladungstext anpassen. `build_weitergabe.sh` entfernt Wort 2 aus ZIP und Gesamt-Markdown.
+- Eigene Zeilen im Themenverzeichnis haben auch die EB zum TTHG, die EB zur TMSG-Novelle und die Materialien zum SH-GG (seit 30.12.2026, Fassung /11). Bei jeder Änderung Fassungsnummer und `?v=` in `start.md` gemeinsam hochzählen.
 - Neue oder umbenannte Datei in references/: Themenverzeichnis in `start.md` mitpflegen. Ändern sich Kernregeln in SKILL.md, `start.md` abgleichen.
 
 Eigener GPT und Gem (30.12.2026, Entscheidung sts): als Weitergabeweg gestrichen und aus LIESMICH entfernt; beide Funktionen werden von OpenAI bzw. Google eingestellt. Nicht wieder aufnehmen.
