@@ -175,24 +175,24 @@ Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-
 ### RIS-Quellen
 | Quelle | Gesetzesnummer | Zuletzt geändert durch | Quelltext | Zuletzt geprüft |
 |---|---|---|---|---|
-| TTHG | 20000709 | LGBl. Nr. 18/2026 | gesetz/tthg.md | 23.11.2026 |
-| Meldegesetz 1991 (Bundesrecht, nur § 1; Angabe „zuletzt geändert“ des § 1 prüfen) | 10005799 | BGBl. I Nr. 173/2022 | gesetz/meldegesetz.md | 30.11.2026 |
-| Tarif- und Abrechnungs-Verordnung (nur Paragraphen; Anlage 1 Tarife nicht im RIS) | 20000728 | VBl. Tirol Nr. 62/2025 | verordnungen/tarif-vo.md | 23.11.2026 |
-| Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 23.11.2026 |
-| TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 23.11.2026 |
-| GuKG (Bundesrecht; nur §§ 3a, 3c, 5, 14, 15, 83, 83a je Paragraph prüfen) | 10011026 | §§ 3a, 5, 15, 83, 83a: BGBl. I Nr. 109/2024; § 3c: BGBl. I Nr. 59/2018; § 14: BGBl. I Nr. 75/2016 | gesetz/gukg-auszug.md | 11.12.2026 |
-| FLAG (Bundesrecht; nur §§ 2, 6, 8, 10, 12a, 14 je Paragraph prüfen; Beträge in § 8 jährlich) | 10008220 | § 2: BGBl. I Nr. 84/2026; §§ 6, 8: BGBl. I Nr. 25/2025; § 10: BGBl. I Nr. 50/2015; § 12a: BGBl. I Nr. 152/2002; § 14: BGBl. I Nr. 135/2022 | gesetz/flag-auszug.md | 11.12.2026 |
-| ASVG (Bundesrecht; nur § 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273 je Paragraph prüfen) | 10008147 | § 8: BGBl. I Nr. 14/2026; § 123: BGBl. I Nr. 105/2025; § 252: BGBl. I Nr. 106/2024; § 255: BGBl. I Nr. 162/2015; § 273: BGBl. I Nr. 122/2011 | gesetz/asvg-auszug.md | 11.12.2026 |
-| ABGB (Bundesrecht; nur § 231) | 10001622 | BGBl. I Nr. 15/2013 | gesetz/abgb-auszug.md | 11.12.2026 |
-| TMSG (nur §§ 2, 5a–5e, 15–18, 23 je Paragraph prüfen; SH-GG-Umsetzung beachten) | 20000455 | überwiegend LGBl. Nr. 38/2026; § 16: LGBl. Nr. 52/2017; § 17: LGBl. Nr. 16/2025; § 23: LGBl. Nr. 205/2021 | gesetz/tmsg-auszug.md | 11.12.2026 |
+| TTHG | 20000709 | LGBl. Nr. 18/2026 | gesetz/tthg.md | 30.12.2026 |
+| Meldegesetz 1991 (Bundesrecht, nur § 1; Angabe „zuletzt geändert“ des § 1 prüfen) | 10005799 | BGBl. I Nr. 173/2022 | gesetz/meldegesetz.md | 30.12.2026 |
+| Tarif- und Abrechnungs-Verordnung (nur Paragraphen; Anlage 1 Tarife nicht im RIS) | 20000728 | VBl. Tirol Nr. 62/2025 | verordnungen/tarif-vo.md | 30.12.2026 |
+| Kostenbeitrags-Verordnung | 20000730 | LGBl. Nr. 84/2018 (Stammfassung, bisher nicht geändert) | verordnungen/kostenbeitrags-vo.md | 30.12.2026 |
+| TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 30.12.2026 |
+| GuKG (Bundesrecht; nur §§ 3a, 3c, 5, 14, 15, 83, 83a je Paragraph prüfen) | 10011026 | §§ 3a, 5, 15, 83, 83a: BGBl. I Nr. 109/2024; § 3c: BGBl. I Nr. 59/2018; § 14: BGBl. I Nr. 75/2016 | gesetz/gukg-auszug.md | 30.12.2026 |
+| FLAG (Bundesrecht; nur §§ 2, 6, 8, 10, 12a, 14 je Paragraph prüfen; Beträge in § 8 jährlich) | 10008220 | § 2: BGBl. I Nr. 84/2026; §§ 6, 8: BGBl. I Nr. 25/2025; § 10: BGBl. I Nr. 50/2015; § 12a: BGBl. I Nr. 152/2002; § 14: BGBl. I Nr. 135/2022 | gesetz/flag-auszug.md | 30.12.2026 |
+| ASVG (Bundesrecht; nur § 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273 je Paragraph prüfen) | 10008147 | § 8: BGBl. I Nr. 14/2026; § 123: BGBl. I Nr. 105/2025; § 252: BGBl. I Nr. 106/2024; § 255: BGBl. I Nr. 162/2015; § 273: BGBl. I Nr. 122/2011 | gesetz/asvg-auszug.md | 30.12.2026 |
+| ABGB (Bundesrecht; nur § 231) | 10001622 | BGBl. I Nr. 15/2013 | gesetz/abgb-auszug.md | 30.12.2026 |
+| TMSG (nur §§ 2, 5a–5e, 15–18, 23 je Paragraph prüfen; SH-GG-Umsetzung beachten) | 20000455 | überwiegend LGBl. Nr. 38/2026; § 16: LGBl. Nr. 52/2017; § 17: LGBl. Nr. 16/2025; § 23: LGBl. Nr. 205/2021 | gesetz/tmsg-auszug.md | 30.12.2026 |
 | SH-GG (Bundesrecht; nur §§ 3, 5, 5a, 6, 6a, 7, 9, 10 je Paragraph prüfen; RIS am 30.12.2026 noch ohne die Novelle) | 20010649 | BGBl. I Nr. 148/2026 | gesetz/sh-gg-auszug.md | 30.12.2026 |
-| Verordnung nach § 15 Abs. 2 TMSG | 20001009 | § 1: LGBl. Nr. 44/2026; §§ 2–6: Stammfassung LGBl. Nr. 21/2025 | verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md | 11.12.2026 |
-| AlVG (Bundesrecht; nur §§ 7, 8, 81 [Abs. 17] je Paragraph prüfen) | 10008407 | § 7: BGBl. I Nr. 28/2020; § 8: BGBl. I Nr. 174/2023; § 81: BGBl. I Nr. 25/2025 | gesetz/alvg-auszug.md | 11.12.2026 |
-| AMSG (Bundesrecht; nur § 38a) | 10008905 | BGBl. I Nr. 174/2023 | gesetz/amsg-auszug.md | 11.12.2026 |
-| UN-BRK (Staatsvertrag; nur Art. 3, 19) | 20006062 | BGBl. III Nr. 105/2016 | gesetz/un-brk-auszug.md | 12.12.2026 |
-| BEinstG (Bundesrecht; nur §§ 2, 3, 6, 8, 10, 10a, 14 je Paragraph prüfen; Verfassungsbestimmung BGBl. Nr. 721/1988 unverändert) | 10008253 | § 2: BGBl. I Nr. 72/2013; § 3: BGBl. I Nr. 82/2005; §§ 6, 10a: BGBl. I Nr. 98/2024; § 8: BGBl. I Nr. 78/2021; § 10: BGBl. I Nr. 85/2026; § 14: BGBl. I Nr. 45/2026 | gesetz/beinstg-auszug.md | 15.12.2026 |
-| BBG (Bundesrecht; nur §§ 2, 3, 33) | 10008713 | §§ 2, 33: BGBl. I Nr. 98/2024; § 3: BGBl. I Nr. 60/2001 | gesetz/bbg-auszug.md | 15.12.2026 |
-| ÄrzteG 1998 (Bundesrecht; nur §§ 3, 49 [Abs. 3], 50a, 50b je Paragraph prüfen) | 10011138 | § 3: BGBl. I Nr. 21/2024; § 49: BGBl. I Nr. 65/2026; § 50a: BGBl. I Nr. 75/2016; § 50b: BGBl. I Nr. 108/2023 | gesetz/aerzteg-auszug.md | 11.12.2026 |
+| Verordnung nach § 15 Abs. 2 TMSG | 20001009 | § 1: LGBl. Nr. 44/2026; §§ 2–6: Stammfassung LGBl. Nr. 21/2025 | verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md | 30.12.2026 |
+| AlVG (Bundesrecht; nur §§ 7, 8, 81 [Abs. 17] je Paragraph prüfen) | 10008407 | § 7: BGBl. I Nr. 28/2020; § 8: BGBl. I Nr. 174/2023; § 81: BGBl. I Nr. 25/2025 | gesetz/alvg-auszug.md | 30.12.2026 |
+| AMSG (Bundesrecht; nur § 38a) | 10008905 | BGBl. I Nr. 174/2023 | gesetz/amsg-auszug.md | 30.12.2026 |
+| UN-BRK (Staatsvertrag; nur Art. 3, 19) | 20006062 | BGBl. III Nr. 105/2016 | gesetz/un-brk-auszug.md | 30.12.2026 |
+| BEinstG (Bundesrecht; nur §§ 2, 3, 6, 8, 10, 10a, 14 je Paragraph prüfen; Verfassungsbestimmung BGBl. Nr. 721/1988 unverändert) | 10008253 | § 2: BGBl. I Nr. 72/2013; § 3: BGBl. I Nr. 82/2005; §§ 6, 10a: BGBl. I Nr. 98/2024; § 8: BGBl. I Nr. 78/2021; § 10: BGBl. I Nr. 85/2026; § 14: BGBl. I Nr. 45/2026 | gesetz/beinstg-auszug.md | 30.12.2026 |
+| BBG (Bundesrecht; nur §§ 2, 3, 33) | 10008713 | §§ 2, 33: BGBl. I Nr. 98/2024; § 3: BGBl. I Nr. 60/2001 | gesetz/bbg-auszug.md | 30.12.2026 |
+| ÄrzteG 1998 (Bundesrecht; nur §§ 3, 49 [Abs. 3], 50a, 50b je Paragraph prüfen) | 10011138 | § 3: BGBl. I Nr. 21/2024; § 49: BGBl. I Nr. 65/2026; § 50a: BGBl. I Nr. 75/2016; § 50b: BGBl. I Nr. 108/2023 | gesetz/aerzteg-auszug.md | 30.12.2026 |
 
 Weitere Verordnungen erst aufnehmen, wenn sie im Skill berücksichtigt sind.
 
@@ -209,8 +209,19 @@ Die Anlagen werden von Stefan manuell von PDF in Word umgewandelt; Claude wandel
 
 | Anlagen | RIS: zuletzt geändert durch | in Kraft seit | Kopfzeile Quelltexte | Zuletzt geprüft |
 |---|---|---|---|---|
-| 1–20 | LGBl. Nr. 32/2026 | 01.05.2026 | Nr. 32 (kundgemacht 30.04.2026) – alle passend | 23.11.2026 |
-| 21 (Gewaltschutz) | LGBl. Nr. 35/2026 | 13.05.2026 | Nr. 35 (kundgemacht 12.05.2026) – passend | 23.11.2026 |
+| 1–20 | LGBl. Nr. 32/2026 | 01.05.2026 | Nr. 32 (kundgemacht 30.04.2026) – alle passend | 30.12.2026 |
+| 21 (Gewaltschutz) | LGBl. Nr. 35/2026 | 13.05.2026 | Nr. 35 (kundgemacht 12.05.2026) – passend | 30.12.2026 |
+
+### Prüfung 30.12.2026 (Auftrag sts)
+- Alle Quellen der Tabelle und Anlagen 1–21 am RIS geprüft: keine Änderung; bis Ende 2028 ist für die ausgewerteten Paragraphen auch keine künftige Fassung vorgemerkt (SH-GG-Novelle im RIS noch nicht konsolidiert). LGBl. Tirol seit 20.11.2026 durchgesehen: einschlägig nur LGBl. Nr. 105/2026 (Ausgangsbetrag 2027, bereits vermerkt).
+- Auffällig: Die geplante Aufgabe „RIS-Prüfung“ meldete ihre Läufe als erfolgreich (zuletzt 28.12.2026), hat aber seit 23.11.2026 kein Prüfdatum eingetragen und keinen Commit gemacht. Die geplante Aufgabe „Nutzungsstatistik“ hat ebenfalls nie etwas ins Repo geschrieben. Ursache offen, vermutlich fehlender Schreibzugriff in den geplanten Läufen.
+- Künftig auch Fassungen prüfen, die erst in Kraft treten (Suche mit entered_force_from ab morgen).
+
+### Original-Links der Leistungsbeschreibungen (leistungskatalog.md, letzte Spalte; seit 30.12.2026)
+- Verordnung: PDF je Anlage aus der Kundmachung im RIS (Anlagen 1–20: LGBl. Nr. 32/2026, Anlage 21: LGBl. Nr. 35/2026). Diese Links ändern sich nicht, zeigen aber immer die damalige Fassung: Nach jeder Novelle mit neuen Anlagen auf das neue LGBl. umstellen (Links auf der ELI-Seite des LGBl.).
+- Richtlinie: PDF je Anlage beim Land Tirol. Können sich ändern, ohne dass es auffällt.
+- Zugriff auf tirol.gv.at (getestet 30.12.2026): nur über den Cloud-Browser; Shell und Seitenabruf (WebFetch) sind gesperrt.
+- Vergleichsstand der Landesseite „Anlagen zur TTHG-Leistungs-Richtlinie“ am 30.12.2026, PDF-Größe in KB: 1: 325 · 2: 392 · 3: 394 · 4: 399 · 5: 397 · 6: 396 · 7: 244 · 8: 288 · 9: 293 · 10: 290 · 11: 431. Andere Größe oder anderer Dateiname = mögliche neue Fassung. Seite „Rechtliche Grundlagen“ (Richtlinien): Dateinamen am 30.12.2026 unverändert gegenüber quellen.md.
 
 ## Dateinamen von Vorlagen
 Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen von Mehrfach-Downloads und bezeichnen keine Version. Namen im Repo: siehe „Quelltexte“.
@@ -252,7 +263,7 @@ ich habe einen KI-Assistenten zur Tiroler Behindertenhilfe aufgebaut. Er beantwo
 
 So startest du: Öffne einen neuen Chat und kopiere diesen Text hinein:
 
-Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=14 vollständig und führe mich Schritt für Schritt durch den Start.
+Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=15 vollständig und führe mich Schritt für Schritt durch den Start.
 Für jede Fachfrage gilt: Öffne zuerst die passende Datei aus dem Verzeichnis dort und antworte nur daraus. Frag mich, bevor du im Internet suchst. Nenne am Ende unter „Grundlage dieser Antwort“ die geöffneten Dateien mit Link.
 
 Die KI nennt dir dann zwei Prüfwörter. Richtig sind: Enzian und Murmeltier. (Bitte nicht mitkopieren.)
@@ -265,7 +276,7 @@ lg, [Name]
 Eigener GPT und Gem (30.12.2026, Entscheidung sts): als Weitergabeweg gestrichen und aus LIESMICH entfernt; beide Funktionen werden von OpenAI bzw. Google eingestellt. Nicht wieder aufnehmen.
 
 ## Original-Links
-Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quelltext“, für die KI) möglichst auch das Original („Original“ beim Land Tirol bzw. „RIS“, für Menschen). Anlagen zur TTHG-Leistungs-Verordnung und zur TTHG-Leistungs-Richtlinie nur als Link auf die jeweilige Unterseite des Landes (hält die Gesamt-Markdown-Datei schlank). Hauptquelle: Seite „Gesetze, Verordnungen und Richtlinien“ (Behindertenhilfe) des Landes; BEP psychosoziale Versorgung auf der Seite „Psychosoziale Versorgung“. Download-Links des Landes ändern sich gelegentlich → bei neuen Fassungen mitprüfen.
+Seit 09.12.2026 führt references/quellen.md neben dem Quelltext-Link („Quelltext“, für die KI) möglichst auch das Original („Original“ beim Land Tirol bzw. „RIS“, für Menschen). Anlagen zur TTHG-Leistungs-Verordnung und zur TTHG-Leistungs-Richtlinie seit 30.12.2026 einzeln verlinkt (Wunsch sts), aber nur im Leistungskatalog. Hauptquelle: Seite „Gesetze, Verordnungen und Richtlinien“ (Behindertenhilfe) des Landes; BEP psychosoziale Versorgung auf der Seite „Psychosoziale Versorgung“. Download-Links des Landes ändern sich gelegentlich → bei neuen Fassungen mitprüfen.
 
 ## Schnittstellen zu anderen Systemen (Festlegung 14.12.2026)
 Anlass (Hinweis sts, 14.12.2026): Leistungen nach dem TTHG sind von Leistungen anderer Systeme abzugrenzen; die Schnittstellen sind im Skill noch zu wenig ausgeleuchtet. Fünf Schnittstellen: Alter, Therapien, berufliche Integration, Gesundheitssystem (Pflege), Suchterkrankungen (ergänzt sts 14.12.2026).

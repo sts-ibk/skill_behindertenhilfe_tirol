@@ -1,6 +1,6 @@
 # Eckdaten der Leistungsbeschreibungen
 
-Stand: 30.12.2026. Die Tabelle ersetzt die Leistungsbeschreibung nicht: Für Inhalt, Zielgruppe oder den Unterschied zwischen Leistungen den Link in der ersten Spalte öffnen.
+Stand: 30.12.2026. Die Tabelle ersetzt die Leistungsbeschreibung nicht: Für Inhalt, Zielgruppe oder den Unterschied zwischen Leistungen den Link in der ersten Spalte öffnen. Links auf die Originale (RIS, Land Tirol) → leistungskatalog.md.
 
 VO = TTHG-Leistungs-Verordnung (LGBl. Nr. 32/2026) · RL = TTHG-Leistungs-Richtlinie Anlagennummern gibt es in VO und RL doppelt → immer mit Rechtsgrundlage zitieren. BS = Begleitschlüssel · QG = (Mindest-)Qualifizierungsgrad · SP-ZQ = sozialpsychiatrische Zusatzqualifikation 100 h (Unterstützerinnen und Leitung)
 
