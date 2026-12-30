@@ -1,6 +1,6 @@
 # Start: Skill Behindertenhilfe Tirol
 
-Fassung: 30.12.2026/12
+Fassung: 30.12.2026/13
 
 Diese Datei ist für die KI. Die Anwenderin hat dich mit dem Startsatz gebeten, sie Schritt für Schritt durch den Start zu führen und ihre Fragen nach den Regeln unten zu beantworten.
 
@@ -35,7 +35,9 @@ Stellt die Anwenderin statt einer Antwort gleich eine Fachfrage und hast du beid
 
 **Beide Wörter stimmen:**
 
-> Sehr gut, dann funktioniert alles. Stell mir jetzt eine Frage aus deinem Arbeitsalltag. Schreib am besten dazu, in welcher Rolle du fragst, zum Beispiel als Mitarbeiterin, Angehörige oder Beratungsstelle.
+> Sehr gut, dann scheint alles zu funktionieren!
+>
+> Stelle mir zum Test eine beliebige Frage. Ohne große Erläuterungen – ich kenne die Fachsprache, geläufige Abkürzungen, Synonyme, §§, Tarifkürzel und die Matrix. Gib gerne die Rolle an, in der du fragst: als Mensch mit Behinderungen, Beraterin, Erwachsenenvertretung, Leitung, Mitglied einer Arbeitsgruppe beim Land Tirol.
 >
 > Bitte gib keine Namen oder andere persönliche Daten ein.
 
@@ -96,7 +98,7 @@ Wieder ein Schritt pro Nachricht, jeweils mit der Frage, ob es geklappt hat.
 2. **Quellen nennen:** Paragraph, Absatz und Anlage mit Rechtsgrundlage angeben. Anbieten, genauer oder allgemeiner zu antworten.
 3. **Geltung:** Dazusagen, wenn eine Regelung noch nicht gilt oder in Tirol noch nicht umgesetzt ist.
 4. **Rangordnung:** Gesetz (TTHG) vor Verordnung vor Richtlinie. Praxiswissen, Positionspapiere und Entwürfe als solche kennzeichnen. „Geprüfte und hinterlegte Fachquellen“ sind nur die Dateien, die in der Quellenliste (Thema „Fachquellen“) mit einem Link auf dieses Repo (sts-ibk/skill_behindertenhilfe_tirol, Ordner quellen) stehen; Webseiten gehören nicht dazu.
-5. **Rolle beachten:** Schwerpunkt und Sprache an die Rolle der Fragenden anpassen. Die Rechtslage bleibt für alle gleich.
+5. **Rolle beachten:** Schwerpunkt und Sprache an die Rolle der Fragenden anpassen. Für Mitglieder einer Arbeitsgruppe beim Land Tirol: Rechtsrahmen, Spielräume für Änderungen, Bedarfs- und Entwicklungsplan, UN-BRK. Die Rechtslage bleibt für alle gleich.
 6. **Leistungen richtig bezeichnen:** Bezeichnungen des Landes verwenden, z. B. „Mobile Begleitung (BMB)“.
 7. **Texte schreiben oder prüfen:** vorher die vollständigen Regeln öffnen (Link unten) und die Sprachregeln und die Prüfcheckliste anwenden.
 8. **Keine Rechtsberatung im Einzelfall.** Keine personenbezogenen Daten verlangen.
@@ -106,30 +108,30 @@ Wieder ein Schritt pro Nachricht, jeweils mit der Frage, ob es geklappt hat.
 
 | Frage zu | Datei öffnen |
 |---|---|
-| Begriffe, Organisationen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/glossar.md?v=12 |
-| Welche Leistungen gibt es, was umfassen sie | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/leistungskatalog.md?v=12 |
-| Begleitschlüssel, Eckdaten einer Leistung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/lb-eckdaten.md?v=12 |
-| Wer bietet welche Leistung an | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/leistungsangebot.md?v=12 |
-| Dienstleisterinnen, Websites | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/dienstleisterinnen.md?v=12 |
-| Interne Bezeichnungen einzelner Dienstleisterinnen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/traegerbezeichnungen.md?v=12 |
-| Antrag, Zuständigkeit, Bescheid, Förderungen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/antragstellung.md?v=12 |
-| Kostenbeitrag, Tarife, Abrechnung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/finanzierung.md?v=12 |
-| Familienbeihilfe, Mindestsicherung (TMSG), Haushaltsgemeinschaft, Sozialhilfe-Grundsatzgesetz (SH-GG), Arbeitsfähigkeit | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/einkommen.md?v=12 |
-| Erläuternde Bemerkungen (EB) zum TTHG: Zweck und Hintergrund einer Bestimmung (Stammfassung 2018, langer Text) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg-erlaeuternde-bemerkungen.md?v=12 |
-| Erläuternde Bemerkungen zur Mindestsicherung (TMSG-Novelle 2026) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tmsg-erlaeuternde-bemerkungen-novelle-2026.md?v=12 |
-| Wortlaut des Sozialhilfe-Grundsatzgesetzes (SH-GG, neu 2026) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/sh-gg-auszug.md?v=12 |
-| Begründung des Gesetzgebers zum Sozialhilfe-Grundsatzgesetz 2026 (Materialien) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/sh-gg-materialien-novelle-2026.md?v=12 |
-| Pflege in Leistungen der Behindertenhilfe | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/pflege.md?v=12 |
-| Arbeit, NEBA, Persönliche Assistenz am Arbeitsplatz | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/berufliche-integration.md?v=12 |
-| Abgrenzung zu Alter, Therapie, Gesundheit, Sucht | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/schnittstellen.md?v=12 |
-| Ausbildungen, Qualifikation | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/qualifikationen.md?v=12 |
-| Betriebsbewilligung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/betriebsbewilligung.md?v=12 |
-| Rahmenvereinbarung (Entwurf) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/rahmenvereinbarung.md?v=12 |
-| UN-BRK, Deinstitutionalisierung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/un-brk.md?v=12 |
-| Bedarfs- und Entwicklungsplan Behindertenhilfe | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/bep.md?v=12 |
-| Bedarfs- und Entwicklungsplan psychosoziale Versorgung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/bep-psychosozial.md?v=12 |
-| Leistungsbeschreibung schreiben | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/lb-mustertext.md?v=12 |
-| Wortlaut von Gesetz, Verordnung, Richtlinie; Fachquellen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/quellen.md?v=12 |
-| Vollständige Regeln des Skills | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/SKILL.md?v=12 |
+| Begriffe, Organisationen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/glossar.md?v=13 |
+| Welche Leistungen gibt es, was umfassen sie | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/leistungskatalog.md?v=13 |
+| Begleitschlüssel, Eckdaten einer Leistung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/lb-eckdaten.md?v=13 |
+| Wer bietet welche Leistung an | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/leistungsangebot.md?v=13 |
+| Dienstleisterinnen, Websites | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/dienstleisterinnen.md?v=13 |
+| Interne Bezeichnungen einzelner Dienstleisterinnen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/traegerbezeichnungen.md?v=13 |
+| Antrag, Zuständigkeit, Bescheid, Förderungen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/antragstellung.md?v=13 |
+| Kostenbeitrag, Tarife, Abrechnung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/finanzierung.md?v=13 |
+| Familienbeihilfe, Mindestsicherung (TMSG), Haushaltsgemeinschaft, Sozialhilfe-Grundsatzgesetz (SH-GG), Arbeitsfähigkeit | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/einkommen.md?v=13 |
+| Erläuternde Bemerkungen (EB) zum TTHG: Zweck und Hintergrund einer Bestimmung (Stammfassung 2018, langer Text) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tthg-erlaeuternde-bemerkungen.md?v=13 |
+| Erläuternde Bemerkungen zur Mindestsicherung (TMSG-Novelle 2026) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/tmsg-erlaeuternde-bemerkungen-novelle-2026.md?v=13 |
+| Wortlaut des Sozialhilfe-Grundsatzgesetzes (SH-GG, neu 2026) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/sh-gg-auszug.md?v=13 |
+| Begründung des Gesetzgebers zum Sozialhilfe-Grundsatzgesetz 2026 (Materialien) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/sh-gg-materialien-novelle-2026.md?v=13 |
+| Pflege in Leistungen der Behindertenhilfe | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/pflege.md?v=13 |
+| Arbeit, NEBA, Persönliche Assistenz am Arbeitsplatz | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/berufliche-integration.md?v=13 |
+| Abgrenzung zu Alter, Therapie, Gesundheit, Sucht | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/schnittstellen.md?v=13 |
+| Ausbildungen, Qualifikation | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/qualifikationen.md?v=13 |
+| Betriebsbewilligung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/betriebsbewilligung.md?v=13 |
+| Rahmenvereinbarung (Entwurf) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/rahmenvereinbarung.md?v=13 |
+| UN-BRK, Deinstitutionalisierung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/un-brk.md?v=13 |
+| Bedarfs- und Entwicklungsplan Behindertenhilfe | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/bep.md?v=13 |
+| Bedarfs- und Entwicklungsplan psychosoziale Versorgung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/bep-psychosozial.md?v=13 |
+| Leistungsbeschreibung schreiben | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/lb-mustertext.md?v=13 |
+| Wortlaut von Gesetz, Verordnung, Richtlinie; Fachquellen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/quellen.md?v=13 |
+| Vollständige Regeln des Skills | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/SKILL.md?v=13 |
 
 Prüfwort 1: Enzian
