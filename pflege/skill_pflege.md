@@ -283,6 +283,7 @@ Anlass (Hinweis sts, 14.12.2026): Leistungen nach dem TTHG sind von Leistungen a
 - Praxis Förderungen: Wie werden Anträge zwischen Einreichstellen weitergeleitet und Anteile aufgeteilt? (Wissensstand Fachperson einholen)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
+- Geschäftsordnung (GO) als Quelle aufnehmen (Hinweis sts, 30.12.2026; wird noch bereitgestellt): Status ✖ „nicht vorhanden“. Beim Eintreffen klären, um welche es geht (das TTHG nennt eine des Teilhabebeirats, § 47 Abs. 9, und eine der Nutzerinnenvertretung, § 48 Abs. 7), und ob sie öffentlich im Repo stehen darf. Danach: Quelltext, quellen.md, Abkürzung GO im Glossar; in start.md, Schritt 2, „GO“ in die Aufzählung nach „Tarifkürzel“ aufnehmen und Fassung samt `?v=` hochzählen
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Rückmeldungs-Mails (tthg.skill@gmail.com) prüfen und einarbeiten; Empfindlichkeit nach Erfahrung anpassen
 - Qualifikationsmatrix: Fn. 5 („PABI bei Aurea Next“) ist falsch, richtig PATH; korrigierte Fassung kommt (Stand 08.12.2026) → Quelltext neu erzeugen, qualifikationen.md prüfen
