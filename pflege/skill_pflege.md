@@ -218,7 +218,7 @@ Die Anlagen werden von Stefan manuell von PDF in Word umgewandelt; Claude wandel
 
 ### Prüfung 30.12.2026 (Auftrag sts)
 - Alle Quellen der Tabelle und Anlagen 1–21 am RIS geprüft: keine Änderung; bis Ende 2028 ist für die ausgewerteten Paragraphen auch keine künftige Fassung vorgemerkt (SH-GG-Novelle im RIS noch nicht konsolidiert). LGBl. Tirol seit 20.11.2026 durchgesehen: einschlägig nur LGBl. Nr. 105/2026 (Ausgangsbetrag 2027, bereits vermerkt).
-- Auffällig: Die geplante Aufgabe „RIS-Prüfung“ meldete ihre Läufe als erfolgreich (zuletzt 28.12.2026), hat aber seit 23.11.2026 kein Prüfdatum eingetragen und keinen Commit gemacht. Die geplante Aufgabe „Nutzungsstatistik“ hat ebenfalls nie etwas ins Repo geschrieben. Ursache offen, vermutlich fehlender Schreibzugriff in den geplanten Läufen.
+- Auffällig: Die geplante Aufgabe „RIS-Prüfung“ meldete ihre Läufe als erfolgreich (zuletzt 28.12.2026), hat aber seit 23.11.2026 kein Prüfdatum eingetragen und keinen Commit gemacht. Die geplante Aufgabe „Nutzungsstatistik“ hat ebenfalls nie etwas ins Repo geschrieben. Ursache offen, vermutlich fehlender Schreibzugriff in den geplanten Läufen. Probelauf am 30.12.2026 um 21:38 mit erweitertem Auftrag: nach drei Minuten als erfolgreich beendet, wieder kein Commit und keine Zeile im Prüfprotokoll. Der Bericht des Laufs ist nur für Stefan sichtbar (geplante Aufgabe → Läufe). Bis das gelöst ist, gilt die wöchentliche Prüfung als nicht gesichert: in Projekt-Chats auf Aufforderung prüfen („Prüfe die RIS-Quellen“).
 - Künftig auch Fassungen prüfen, die erst in Kraft treten (Suche mit entered_force_from ab morgen).
 
 ### Original-Links der Leistungsbeschreibungen (leistungskatalog.md, letzte Spalte; seit 30.12.2026)
@@ -312,6 +312,7 @@ Anlass (Hinweis sts, 14.12.2026): Leistungen nach dem TTHG sind von Leistungen a
 5. **Suchterkrankungen** (Hinweis sts 14.12.2026, noch ohne Details) – Vorhanden: Sucht-Richtlinie (Quelltext richtlinien/rl-sucht.md, nicht eingearbeitet; Leistungen außerhalb des TTHG, Präambel: Aufnahme ins TTHG vorgesehen); BEP psychosoziale Versorgung. Offen: Hinweise sts abwarten; Sucht-Richtlinie einarbeiten (steht auch unter Offene Aufgaben); Abgrenzung zur Sozialpsychiatrie nach TTHG und zum Gesundheitssystem; Zusammentreffen von Suchterkrankung und Behinderungen.
 
 ## Offene Aufgaben
+- Geplante Aufgaben (RIS-Prüfung, Nutzungsstatistik) speichern nichts im Repo: Bericht des Probelaufs vom 30.12.2026 auswerten, Ursache beheben, erneut testen
 - Schnittstellen zu anderen Systemen (Alter, Therapien, berufliche Integration, Gesundheitssystem, Suchterkrankungen): Grundstruktur steht (14.12.2026); offene Punkte je Schnittstelle siehe Abschnitt „Schnittstellen zu anderen Systemen“
 - BEP Behindertenhilfe 2027–2031: Original-Link nachtragen, sobald das Land ihn veröffentlicht
 - Fassungen beim Land prüfen (09.12.2026 aufgefallen): Dateien mit 2025er-Präfix „db…“ (Kostenbeitrags-RL db080725, Kurzzeit-RL db270825, Sozialpädiatrie db270525, Persönliches Budget db280525, Therapien db220525, Schulassistenz db080725) – nur neu hochgeladen oder neuere Fassung als im Skill angegeben? Sucht-Richtlinie liegt in zwei Dateien vor (Seite Behindertenhilfe: db170725_Sucht-Richtlinie.pdf; Seite Psychosoziale Versorgung: Suchtrichtlinie07072020.pdf) – Unterschied prüfen
