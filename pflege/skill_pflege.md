@@ -236,8 +236,30 @@ Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus de
 
 Start per Link (Variante 1, seit 30.12.2026, Vorgabe sts, im Test): Einstieg für alle ist `start.md` im Hauptordner, verschickt als https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md mit einem Startsatz. Die KI führt Schritt für Schritt durch den Start; dauerhafte Einrichtung (Projekt, Skill-ZIP) erst nach einigen Fragen. Dateiname nicht ändern (verschickte Links). Kurz halten: nur Ablauf, Kernregeln und Themenverzeichnis.
 - Prüfwörter: Wort 1 in der letzten Zeile von `start.md`, Wort 2 in der letzten Zeile von `references/glossar.md`; beide müssen dort die letzte Zeile bleiben. Die Anwenderin vergleicht sie mit der Einladung. Bei Änderung auch den Einladungstext anpassen. `build_weitergabe.sh` entfernt Wort 2 aus ZIP und Gesamt-Markdown.
-- Eigene Zeilen im Themenverzeichnis haben auch die EB zum TTHG, die EB zur TMSG-Novelle und die Materialien zum SH-GG (seit 30.12.2026, Fassung /11). Bei jeder Änderung Fassungsnummer und `?v=` in `start.md` gemeinsam hochzählen.
+- Eigene Zeilen im Themenverzeichnis haben auch die EB zum TTHG, die EB zur TMSG-Novelle und die Materialien zum SH-GG (seit 30.12.2026, Fassung /11). Bei jeder Änderung Fassungsnummer und `?v=` in `start.md` gemeinsam hochzählen, ebenso `?v=` im Einladungstext unten.
 - Neue oder umbenannte Datei in references/: Themenverzeichnis in `start.md` mitpflegen. Ändern sich Kernregeln in SKILL.md, `start.md` abgleichen.
+
+### Einladungstext (gültige Fassung, 30.12.2026)
+Immer diesen Text verwenden, wenn Text und Link zum Weitergeben verlangt werden. Der Startsatz beginnt mit „Skill Behindertenhilfe Tirol“, damit die KI-App den Chat danach benennt, und enthält die wichtigsten Regeln, weil KIs Anweisungen der Anwenderin verlässlicher befolgen als Regeln von einer Webseite. `?v=` im Link bei jeder neuen Fassung von `start.md` mitziehen (verhindert, dass eine KI eine zwischengespeicherte Fassung lädt; ältere Links funktionieren weiter). Unterschrift beim Versand einsetzen.
+
+Betreff: KI-Assistent zur Behindertenhilfe Tirol – zum Ausprobieren
+
+```
+Hallo,
+
+ich habe einen KI-Assistenten zur Tiroler Behindertenhilfe aufgebaut. Er beantwortet Fragen und hilft beim Schreiben von Texten. Du brauchst dafür nur eine KI, z. B. ChatGPT, Copilot, Gemini oder Claude.
+
+So startest du: Öffne einen neuen Chat und kopiere diesen Text hinein:
+
+Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=13 vollständig und führe mich Schritt für Schritt durch den Start.
+Für jede Fachfrage gilt: Öffne zuerst die passende Datei aus dem Verzeichnis dort und antworte nur daraus. Frag mich, bevor du im Internet suchst. Nenne am Ende unter „Grundlage dieser Antwort“ die geöffneten Dateien mit Link.
+
+Die KI nennt dir dann zwei Prüfwörter. Richtig sind: Enzian und Murmeltier. (Bitte nicht mitkopieren.)
+
+Klappt etwas nicht, schreib mir kurz an tthg.skill@gmail.com.
+
+lg, [Name]
+```
 
 Eigener GPT und Gem (30.12.2026, Entscheidung sts): als Weitergabeweg gestrichen und aus LIESMICH entfernt; beide Funktionen werden von OpenAI bzw. Google eingestellt. Nicht wieder aufnehmen.
 
@@ -283,7 +305,7 @@ Anlass (Hinweis sts, 14.12.2026): Leistungen nach dem TTHG sind von Leistungen a
 - Praxis Förderungen: Wie werden Anträge zwischen Einreichstellen weitergeleitet und Anteile aufgeteilt? (Wissensstand Fachperson einholen)
 - Anlage 6 zur TTHG-Leistungs-Verordnung und Anlagen 1, 2, 5–10 zur TTHG-Leistungs-Richtlinie einarbeiten
 - Fehlende Quellen beschaffen (Status ✖ „nicht vorhanden“)
-- Geschäftsordnung (GO) als Quelle aufnehmen (Hinweis sts, 30.12.2026; wird noch bereitgestellt): Status ✖ „nicht vorhanden“. Beim Eintreffen klären, um welche es geht (das TTHG nennt eine des Teilhabebeirats, § 47 Abs. 9, und eine der Nutzerinnenvertretung, § 48 Abs. 7), und ob sie öffentlich im Repo stehen darf. Danach: Quelltext, quellen.md, Abkürzung GO im Glossar; in start.md, Schritt 2, „GO“ in die Aufzählung nach „Tarifkürzel“ aufnehmen und Fassung samt `?v=` hochzählen
+- Geschäftsordnung des Transparenzprozesses (GO) als Quelle aufnehmen (Hinweis sts, 30.12.2026; wird noch bereitgestellt, weitere Angaben folgen): Status ✖ „nicht vorhanden“. Inhalt laut sts: Vereinbarung über die Zusammenarbeit zwischen Land Tirol (Abteilung Inklusion und Kinder- und Jugendhilfe) und Dienstleisterinnen (argeSODiT); wichtigste Arbeitsgruppen: AG Qualität und AG Tarife. Nicht zu verwechseln mit den Geschäftsordnungen des Teilhabebeirats (§ 47 Abs. 9 TTHG) und der Nutzerinnenvertretung (§ 48 Abs. 7 TTHG). Beim Eintreffen klären, ob sie öffentlich im Repo stehen darf. Danach: Quelltext, quellen.md; Glossar (GO, Transparenzprozess, AG Qualität, AG Tarife); Rolle „Mitglied einer Arbeitsgruppe beim Land Tirol“ in SKILL.md abgleichen; in start.md, Schritt 2, „GO“ in die Aufzählung nach „Tarifkürzel“ aufnehmen und Fassung samt `?v=` hochzählen
 - BIB-Erhebung argeSODiT (Excel) auswerten (u. a. BIB nach Hauptleistung)
 - Rückmeldungs-Mails (tthg.skill@gmail.com) prüfen und einarbeiten; Empfindlichkeit nach Erfahrung anpassen
 - Qualifikationsmatrix: Fn. 5 („PABI bei Aurea Next“) ist falsch, richtig PATH; korrigierte Fassung kommt (Stand 08.12.2026) → Quelltext neu erzeugen, qualifikationen.md prüfen
