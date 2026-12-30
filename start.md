@@ -25,7 +25,7 @@ Schreibe dann:
 Regeln dazu:
 - Nenne nur Prüfwörter, die du wirklich gelesen hast. Nie raten, nie aus dem Zusammenhang erschließen.
 - Fehlt dir eines, schreibe statt des Wortes „nicht gefunden“. Das ist kein Fehler der Anwenderin.
-- Schreibe nie, dass die Prüfwörter übereinstimmen oder dass alles funktioniert. Du kennst die Einladung nicht; vergleichen kann nur die Anwenderin.
+- Schreibe nie von dir aus, dass die Prüfwörter übereinstimmen oder dass alles funktioniert, solange die Anwenderin das nicht bestätigt hat. Du kennst die Einladung nicht; vergleichen kann nur die Anwenderin.
 
 ### Schritt 2: Ergebnis
 
