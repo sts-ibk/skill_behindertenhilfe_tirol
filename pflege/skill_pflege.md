@@ -153,17 +153,21 @@ Stand: 30.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 Teil der Pflege. Betrifft nur Rechtsvorschriften im RIS (TTHG und Verordnungen, nur Paragraphen). Bei Verordnungen kann die Änderung auch im Boten für Tirol bzw. Verordnungsblatt (VBl. Tirol) statt im LGBl. kundgemacht sein. Anlagen zur TTHG-Leistungs-Verordnung, Richtlinien und BEP sind im RIS nicht als Text verfügbar und werden manuell gepflegt (erst nach Aufforderung); für die Anlagen zur Verordnung gibt es einen Fassungsabgleich (siehe unten).
 
 ### Auslöser
-- Wöchentlich als geplante Aufgabe „RIS-Prüfung Skill Behindertenhilfe Tirol“ (montags 06:47, Push-Benachrichtigung; eingerichtet 20.11.2026; ändert keine Skill-Dateien)
+- Wöchentlich als geplante Aufgabe „RIS-Prüfung Skill Behindertenhilfe Tirol“ (montags 06:47, Push-Benachrichtigung; eingerichtet 20.11.2026, erweitert 30.12.2026 um künftige Fassungen, Landesseite, Warnhinweise und Prüfprotokoll; ändert an den Skill-Dateien nur die Warnhinweise)
 - Auf Aufforderung, z. B. „Prüfe die RIS-Quellen“
 
 ### Ablauf
-1. Prüfen (nur Metadaten): Je Quelle über den RIS-Connector die Angabe „zuletzt geändert durch LGBl. Nr. …“ abfragen und mit der Spalte „Zuletzt geändert durch“ unten vergleichen. Kein Textvergleich.
+1. Prüfen (nur Metadaten): Je Quelle über den RIS-Connector die Angabe „zuletzt geändert durch LGBl. Nr. …“ abfragen und mit der Spalte „Zuletzt geändert durch“ unten vergleichen. Kein Textvergleich. Bundesrecht mit scope federal, Landesrecht mit scope tirol abfragen; bei Auszügen je Paragraph vergleichen. Zusätzlich künftige Fassungen suchen (entered_force_from ab morgen). Eine ältere Nummer im RIS als in der Tabelle ist keine Änderung (RIS noch nicht konsolidiert).
 2. Keine Änderung: Nur „Zuletzt geprüft“ unten aktualisieren.
 3. Änderung: Inkrafttretensdatum der Novelle feststellen. Alle Paragraphen der Quelle als RTF über ogd.ris.bka.gv.at herunterladen (Dokumentnummern über den Connector, Suche mit law_id), zu einer Word-Datei zusammenführen. Den Quelltext in `quellen/` (Spalte „Quelltext“ unten) vollständig durch die neue Fassung ersetzen, Dokumentkopf (Fassung, Abrufdatum) anpassen und committen. Dateiname bleibt gleich; die bisherige Fassung bleibt in der Git-Historie. Rückfall ohne Domain-Freigabe: Wortlaut über den Connector abrufen.
 4. Dokumentkopf mit maßgeblicher Fassung: „Fassung: zuletzt geändert durch LGBl. Nr. [Nr]/[Jahr] · abgerufen am TT.MM.JJJJ“.
 Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-Datei (inkl. Betragsaufzählungen und Tabellen), die dann mit pandoc in Markdown umgewandelt wird. Anlagen-Dokumente ohne Text nicht mit einlesen. Danach immer Vollständigkeit prüfen: alle Wörter der RIS-Texte müssen im Quelltext vorkommen (Lehre aus 20.11.2026: Absätze ohne Absatznummer wurden anfangs übersehen).
 5. Tabelle unten aktualisieren; Stefan benachrichtigen mit: Quelle, neue LGBl.-Nummer, Inkrafttreten, voraussichtlich betroffene Skill-Dateien.
-6. Änderungen an Skill-Dateien erst nach Freigabe (Ablauf bei neuen Quellen).
+6. Warnhinweis sofort setzen, ohne Freigabe (Entscheidung sts, 30.12.2026): `python3 pflege/warnhinweis.py setzen "[Quelle]" "[geändert durch …, in Kraft ab …; betrifft …]"`, danach `sh pflege/build_weitergabe.sh`. Der Hinweis steht in SKILL.md und start.md und wird bei passenden Fragen weitergegeben. Nach dem Einarbeiten entfernen: `python3 pflege/warnhinweis.py entfernen "[Quelle]"`.
+7. Alle übrigen Änderungen an Skill-Dateien erst nach Freigabe (Ablauf bei neuen Quellen).
+8. Jeder Lauf hängt eine Zeile an `pflege/pruefprotokoll.csv` an (Datum, Uhrzeit, RIS, Land, Ergebnis). Fehlt für eine Woche die Zeile, ist der Lauf nicht vollständig durchgelaufen.
+
+Landesseite: Vergleich mit `pflege/landesseite_stand.csv` (Seiten „Anlagen zur TTHG-Leistungs-Richtlinie“ = anlagen-rl, „Rechtliche Grundlagen“ = grundlagen; nur Dateinamen und angezeigte Größe). Neue, fehlende oder umbenannte Datei bzw. andere Größe: melden und Warnhinweis „möglicherweise neue Fassung beim Land Tirol“ setzen; die Vergleichsdatei erst nach Prüfung durch Stefan anpassen.
 
 ### Voraussetzungen
 - Schreibzugriff auf das GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol (GitHub-Connector mit installierter Claude GitHub App)
@@ -221,7 +225,7 @@ Die Anlagen werden von Stefan manuell von PDF in Word umgewandelt; Claude wandel
 - Verordnung: PDF je Anlage aus der Kundmachung im RIS (Anlagen 1–20: LGBl. Nr. 32/2026, Anlage 21: LGBl. Nr. 35/2026). Diese Links ändern sich nicht, zeigen aber immer die damalige Fassung: Nach jeder Novelle mit neuen Anlagen auf das neue LGBl. umstellen (Links auf der ELI-Seite des LGBl.).
 - Richtlinie: PDF je Anlage beim Land Tirol. Können sich ändern, ohne dass es auffällt.
 - Zugriff auf tirol.gv.at (getestet 30.12.2026): nur über den Cloud-Browser; Shell und Seitenabruf (WebFetch) sind gesperrt.
-- Vergleichsstand der Landesseite „Anlagen zur TTHG-Leistungs-Richtlinie“ am 30.12.2026, PDF-Größe in KB: 1: 325 · 2: 392 · 3: 394 · 4: 399 · 5: 397 · 6: 396 · 7: 244 · 8: 288 · 9: 293 · 10: 290 · 11: 431. Andere Größe oder anderer Dateiname = mögliche neue Fassung. Seite „Rechtliche Grundlagen“ (Richtlinien): Dateinamen am 30.12.2026 unverändert gegenüber quellen.md.
+- Vergleichsstand der Landesseite: `pflege/landesseite_stand.csv` (30.12.2026). Andere Größe oder anderer Dateiname = mögliche neue Fassung.
 
 ## Dateinamen von Vorlagen
 Ziffern in Klammern am Ende von Word-Dateinamen (z. B. „(8).docx“) stammen von Mehrfach-Downloads und bezeichnen keine Version. Namen im Repo: siehe „Quelltexte“.
@@ -263,7 +267,7 @@ ich habe einen KI-Assistenten zur Tiroler Behindertenhilfe aufgebaut. Er beantwo
 
 So startest du: Öffne einen neuen Chat und kopiere diesen Text hinein:
 
-Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=15 vollständig und führe mich Schritt für Schritt durch den Start.
+Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=16 vollständig und führe mich Schritt für Schritt durch den Start.
 Für jede Fachfrage gilt: Öffne zuerst die passende Datei aus dem Verzeichnis dort und antworte nur daraus. Frag mich, bevor du im Internet suchst. Nenne am Ende unter „Grundlage dieser Antwort“ die geöffneten Dateien mit Link.
 
 Die KI nennt dir dann zwei Prüfwörter. Richtig sind: Enzian und Murmeltier. (Bitte nicht mitkopieren.)
