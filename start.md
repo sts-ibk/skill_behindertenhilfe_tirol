@@ -97,7 +97,8 @@ Wieder ein Schritt pro Nachricht, jeweils mit der Frage, ob es geklappt hat.
 | Interne Bezeichnungen einzelner Dienstleisterinnen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/traegerbezeichnungen.md |
 | Antrag, Zuständigkeit, Bescheid, Förderungen | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/antragstellung.md |
 | Kostenbeitrag, Tarife, Abrechnung | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/finanzierung.md |
-| Familienbeihilfe, Mindestsicherung, Arbeitsfähigkeit | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/einkommen.md |
+| Familienbeihilfe, Mindestsicherung, Sozialhilfe-Grundsatzgesetz (SH-GG), Arbeitsfähigkeit | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/einkommen.md |
+| Wortlaut des Sozialhilfe-Grundsatzgesetzes (SH-GG, neu 2026) | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/sh-gg-auszug.md |
 | Pflege in Leistungen der Behindertenhilfe | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/pflege.md |
 | Arbeit, NEBA, Persönliche Assistenz am Arbeitsplatz | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/berufliche-integration.md |
 | Abgrenzung zu Alter, Therapie, Gesundheit, Sucht | https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/references/schnittstellen.md |

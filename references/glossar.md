@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 22.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 30.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -76,8 +76,8 @@ Stand: 22.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - „Kindstatus“: Bild aus der Praxis, kein Rechtsbegriff – nicht selbsterhaltungsfähige Menschen mit Behinderungen behalten lebenslang Unterhaltsanspruch gegen die Eltern, Familienbeihilfe, Mitversicherung und ggf. Waisenpension
 - Erhöhte Familienbeihilfe: Familienbeihilfe samt Erhöhungsbetrag für erheblich behinderte Kinder (§ 8 Abs. 4, 5 FLAG); gilt bei vielen Anträgen als Nachweis einer Behinderung; kein Einkommen
 - Mitversicherung (Angehörigeneigenschaft, § 123 ASVG), Waisenpension (§ 252 ASVG)
-- Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz; Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
-- Grundleistung – Integration: Leistungsart nach der Reform des Sozialhilfe-Grundsatzgesetzes (§ 5a i. d. F. der Regierungsvorlage) für Arbeitsfähige, die nicht ins Erwerbsleben integriert und nicht ausgenommen sind; noch nicht geltendes Recht in Tirol
+- Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz (SH-GG, Grundsatzgesetz des Bundes, novelliert mit BGBl. I Nr. 148/2026, in Tirol noch nicht umgesetzt → `references/einkommen.md`); Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
+- Grundleistung – Integration: Leistungsart nach der Reform des Sozialhilfe-Grundsatzgesetzes (§ 5a SH-GG i. d. F. BGBl. I Nr. 148/2026) für Arbeitsfähige, die nicht ins Erwerbsleben integriert und nicht ausgenommen sind; in Tirol erst nach Umsetzung im TMSG
 
 ## Begriffe zur beruflichen Integration (→ `references/berufliche-integration.md`)
 
