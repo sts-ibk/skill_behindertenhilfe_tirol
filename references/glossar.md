@@ -153,3 +153,5 @@ Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen 
 - OPCAT-Kommission (Kommission 1 der Volksanwaltschaft, Tirol und Vorarlberg): präventive Menschenrechtskontrolle als Nationaler Präventionsmechanismus nach dem UN-Fakultativprotokoll zur Anti-Folter-Konvention (OPCAT) und Art. 16 Abs. 3 UN-BRK; besucht Orte mit Freiheitsbeschränkungen sowie Einrichtungen für Menschen mit Behinderungen, meist unangekündigt, mit Akteneinsicht und vertraulichen Gesprächen; Ergebnisse im Jahresbericht der Volksanwaltschaft – kommission1@volksanwaltschaft.gv.at – https://volksanwaltschaft.gv.at/
 - Erwachsenenschutzverein (VertretungsNetz): Erwachsenenvertretung (Beratung, Errichtung und Übernahme von Vertretungen); in Tirol Adamgasse 2a, Innsbruck – https://www.vertretungsnetz.at/
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
+
+Prüfwort 2: Murmeltier

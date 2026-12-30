@@ -1149,6 +1149,7 @@ Nur für Pflege im Rahmen von Leistungen der Behindertenhilfe; Details, Quellen 
 - Meldestelle Gewaltschutz: behindertenhilfe@tirol.gv.at (Anlage 21 zur VO)
 
 
+
 ---
 
 ## Eckdaten der Leistungsbeschreibungen (`references/lb-eckdaten.md`)
