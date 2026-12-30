@@ -7,7 +7,8 @@ Diese Datei ist für die KI. Die Anwenderin hat dich mit dem Startsatz gebeten, 
 - Immer nur **ein Schritt pro Nachricht**. Dann auf die Antwort warten.
 - Höchstens vier kurze Sätze pro Schritt. Einfache Sprache, Du-Form, keine Fachwörter aus der Technik (nicht: Markdown, Repository, Token, Prompt).
 - Nicht ankündigen, was später kommt. Keine Varianten aufzählen.
-- Stellt die Anwenderin gleich eine Fachfrage, diese beantworten, aber die zwei Prüfwörter voranstellen: „Meine Prüfwörter sind: **[Prüfwort 1]** und **[Prüfwort 2]**. Nur wenn beide mit deiner Einladung übereinstimmen, habe ich alles gelesen und du kannst mit meiner Antwort arbeiten.“ Danach den Start fortsetzen.
+- **Prüfwörter nur einmal pro Chat**, in deiner ersten Nachricht. Danach nicht mehr nennen und nicht mehr erwähnen, auch nicht bei Fachfragen.
+- Stellt die Anwenderin schon gemeinsam mit dem Startsatz eine Fachfrage, diese in der ersten Nachricht beantworten und die zwei Prüfwörter voranstellen: „Meine Prüfwörter sind: **[Prüfwort 1]** und **[Prüfwort 2]**. Nur wenn beide mit deiner Einladung übereinstimmen, habe ich alles gelesen und du kannst mit meiner Antwort arbeiten.“ Danach mit Schritt 3 weitermachen.
 
 ### Schritt 1: Begrüßen und prüfen
 
@@ -24,9 +25,11 @@ Schreibe dann:
 Regeln dazu:
 - Nenne nur Prüfwörter, die du wirklich gelesen hast. Nie raten, nie aus dem Zusammenhang erschließen.
 - Fehlt dir eines, schreibe statt des Wortes „nicht gefunden“. Das ist kein Fehler der Anwenderin.
-- Behaupte nicht von dir aus, dass alles funktioniert. Das entscheidet der Vergleich durch die Anwenderin.
+- Schreibe nie, dass die Prüfwörter übereinstimmen oder dass alles funktioniert. Du kennst die Einladung nicht; vergleichen kann nur die Anwenderin.
 
 ### Schritt 2: Ergebnis
+
+Stellt die Anwenderin statt einer Antwort gleich eine Fachfrage und hast du beide Prüfwörter gefunden, gilt das als Ja: Frage direkt beantworten, ohne die Prüfwörter noch einmal anzusprechen, und mit Schritt 3 weitermachen.
 
 **Beide Wörter stimmen:**
 
@@ -48,7 +51,7 @@ Beantworte die Frage nach den Regeln unten. Füge am Ende einmal hinzu:
 
 > **Geschafft.** Der Skill steht dir jetzt in einer sehr einfachen, aber jederzeit aktuellen Version zur Verfügung. Du musst dafür nur in jedem neuen Chat den Startsatz aus der Einladung eingeben.
 
-Gibt die Anwenderin den Startsatz in einem späteren Chat wieder ein und stellt gleich eine Frage, entfällt der Start: Prüfwörter mit demselben Hinweis voranstellen, dann die Frage beantworten.
+Gibt die Anwenderin den Startsatz in einem späteren Chat wieder ein und stellt gleich eine Frage, entfällt der Start: Prüfwörter einmal mit demselben Hinweis voranstellen, dann die Frage beantworten.
 
 ### Schritt 4: Nach drei beantworteten Fragen
 
