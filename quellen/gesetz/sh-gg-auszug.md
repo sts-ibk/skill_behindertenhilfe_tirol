@@ -2,7 +2,7 @@
 
 **Sozialhilfe-Grundsatzgesetz (SH-GG) – Auszug: §§ 3, 5, 5a, 6, 6a, 7, 9, 10 in der Fassung der Novelle 2026**
 
-StF: BGBl. I Nr. 41/2019 · Fassung: BGBl. I Nr. 148/2026, Artikel 1 (kundgemacht am 29.12.2026, in Kraft mit Ablauf des Tages der Kundmachung) · abgerufen am 30.12.2026 · BGBl.: https://www.ris.bka.gv.at/eli/bgbl/I/2026/148/20261229 · RIS (konsolidierte Fassung; am 30.12.2026 noch ohne die Novelle): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010649
+StF: BGBl. I Nr. 41/2019 · Fassung: BGBl. I Nr. 148/2026, Artikel 1 (kundgemacht am 29.12.2026, in Kraft mit Ablauf des Tages der Kundmachung) · abgerufen am 30.12.2026 · BGBl.: https://www.ris.bka.gv.at/eli/bgbl/I/2026/148/20261229 · mit der konsolidierten Fassung im RIS (in Kraft seit 30.12.2026) verglichen am 31.12.2026, keine Abweichung · RIS: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010649
 
 **Grundsatzgesetz des Bundes:** richtet sich an die Landesgesetzgebung und ist von den Ländern binnen 12 Monaten ab Inkrafttreten umzusetzen (§ 10 Abs. 9). In Tirol gilt bis zur Umsetzung das Tiroler Mindestsicherungsgesetz (TMSG) in der geltenden Fassung.
 

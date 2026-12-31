@@ -1,6 +1,6 @@
 # Pflege des Skills „Fachsprache Behindertenhilfe Tirol“
 
-Stand: 30.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
+Stand: 31.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Skills, wird nicht weitergegeben. Liegt im öffentlichen GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol im Ordner `pflege/`; dieser Ordner gehört nicht zum Weitergabepaket. Öffentlich lesbar – keine vertraulichen Angaben eintragen.
 
 ## Trennung der Ebenen
 - Nutzungsebene = `SKILL.md`, `references/*` und `quellen/*` im Repo (wird weitergegeben bzw. verlinkt). Enthält nur Inhalte, Grundlagen mit Fassung, Quelltexte, nicht berücksichtigte Quellen und bekannte Fehler in Quellen.
@@ -63,6 +63,7 @@ Stand: 30.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 - ✖ Erläuterungen zur Änderung der Tarif- und Abrechnungs-Verordnung (kein Quelltext; Original beim Land, Link in quellen.md seit 09.12.2026)
 - ✖ Arbeitsplatzzuschuss-Verordnung, Aufwertungszahl-Verordnung 2026, Schlichtungsstelle-Verordnung (nicht vorhanden)
 - ✔ Verordnung nach § 15 Abs. 2 TMSG (nicht anrechenbare Leistungen), LGBl. Nr. 21/2025 i. d. F. LGBl. Nr. 44/2026, §§ 1–6 (Quelltext: verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md, aus dem RIS am 11.12.2026; einkommen.md)
+- ✔ Ausgangsbetragsverordnungen nach § 5a Abs. 2 TMSG, 2027 (LGBl. Nr. 105/2026) und 2026 (LGBl. Nr. 98/2025, Anlage LGBl. Nr. 46/2026) (Quelltext: verordnungen/tmsg-vo-ausgangsbetrag.md, Paragraphen aus dem RIS, Anlagen aus den PDF der Kundmachungen am 31.12.2026, Beträge nachgerechnet; einkommen.md, quellen.md, SKILL.md, start.md Fassung /17). Beträge für stationären Satz, Zuschlag, Freibetrag und Schonvermögen in einkommen.md sind selbst gerechnet
 - ✔ Erläuternde Bemerkungen zur TMSG-Novelle LGBl. Nr. 38/2026, Auszug zu §§ 2, 5–5e, 15, 18 (Quelltext: gesetz/tmsg-erlaeuternde-bemerkungen-novelle-2026.md, aus PDF am 30.12.2026, Wortabgleich ohne Abweichung; einkommen.md, glossar.md, quellen.md, SKILL.md, start.md Fassung /10). Herkunft: PDF aus der Landtagsevidenz (131/2026), bereitgestellt von Fachperson sts (Lebenshilfe Tirol/argeSODiT) am 30.12.2026; kein PDF im Repo, weil öffentlich abrufbar. Geklärt: mobil begleitete Wohngemeinschaften. Offen geblieben: Zuschlag § 5d beim stationären Satz, stationärer Satz bei BWG/PWG. Verweis auf § 5a Abs. 1 lit. b in den EB zu § 2 vermutlich Fehler (im Quelltext vermerkt)
 - ✖ Heimaufenthaltsgesetz (HeimAufG, Bundesrecht; fbM, Meldepflicht) – nicht vorhanden, in quellen.md als fehlend vermerkt (08.12.2026)
 
@@ -148,27 +149,53 @@ Stand: 30.12.2026. Nur für die Pflege im Projekt „tthg“. Nicht Teil des Ski
 
 - ✔ Wissensstand LHT/argeSODiT (sts), 12.12.2026: Entschließung 83/24 von allen Landtagsparteien mitgetragen; Wortlaut aus dem BEP Behindertenhilfe reicht als Quelle (Entscheidung sts, amtliche Fundstelle im Landtagsportal nicht nötig) → un-brk.md, quellen.md
 
-## Aktualisierung der RIS-Quellen
+## Aktualisierung der Quellen
 
-Teil der Pflege. Betrifft nur Rechtsvorschriften im RIS (TTHG und Verordnungen, nur Paragraphen). Bei Verordnungen kann die Änderung auch im Boten für Tirol bzw. Verordnungsblatt (VBl. Tirol) statt im LGBl. kundgemacht sein. Anlagen zur TTHG-Leistungs-Verordnung, Richtlinien und BEP sind im RIS nicht als Text verfügbar und werden manuell gepflegt (erst nach Aufforderung); für die Anlagen zur Verordnung gibt es einen Fassungsabgleich (siehe unten).
+Teil der Pflege. **Eine Logik für alle Quellen (Entscheidung sts, 31.12.2026)**, egal ob TTHG, Tiroler Verordnung, Auszug aus einem anderen Gesetz, Leistungsbeschreibung oder Richtlinie:
+
+1. **Prüfen:** jede Woche, ob es eine neue oder künftige Fassung gibt.
+2. **Warnen:** sofort Warnhinweis in SKILL.md und start.md setzen und Stefan melden, ohne Freigabe.
+3. **Quelltext ersetzen:** sofort durch die neue geltende Fassung, ohne Freigabe, aber nur, wenn der amtliche Text maschinell abrufbar ist und der Wortabgleich keine Abweichung zeigt. Sonst Quelltext lassen, Grund melden; Stefan stellt die Datei bereit.
+4. **Übrige Skill-Dateien** (SKILL.md, start.md, references/): erst nach Freigabe. Danach Warnhinweis entfernen.
+
+Unterschiede gibt es nur dort, wo die Technik nicht mehr zulässt:
+
+| Art der Quelle | Prüfen | Warnen | Quelltext automatisch ersetzen |
+|---|---|---|---|
+| TTHG, Tiroler Verordnungen (Tabelle „RIS-Quellen“) | RIS | ja | ja |
+| Auszüge aus Landes- und Bundesgesetzen, UN-BRK (Tabelle „RIS-Quellen“) | RIS, je Paragraph bzw. Artikel | ja | ja, nur die hinterlegten Paragraphen bzw. Absätze |
+| Ausgangsbetragsverordnung (jährlich neue Verordnung) | RIS, Titelsuche | ja | ja, neues Jahr oben ergänzen, Vorvorjahr entfernen |
+| Anlagen 1–21 zur TTHG-Leistungs-Verordnung | RIS-Metadaten | ja | ja, aus der PDF der Kundmachung, wenn der Wortabgleich gelingt |
+| Richtlinien des Landes und ihre Anlagen, Anlage Tarife | Landesseite (Dateiname, Größe) | ja | nein: tirol.gv.at ist nur im Browser lesbar; Stefan lädt die Datei hoch |
+| Richtlinien des Bundes (NEBA, Persönliche Assistenz am Arbeitsplatz, Berufsausbildungsassistenz) | Website des Sozialministeriums (Dateiname, Größe) | ja | nein: Website in der Arbeitsumgebung gesperrt; Stefan lädt die Datei hoch |
+| Einmalige Dokumente (Erläuternde Bemerkungen, Materialien, BEP, Dokumente des UN-Ausschusses, Fachpositionen, Protokolle, Matrix, Formulare, Liste der Dienstleisterinnen) | keine regelmäßige Prüfung; sie gehören zu einer bestimmten Fassung | bei neuer Fassung durch Stefan | nein: neues Dokument nach „Ablauf bei neuen Quellen“. Bei einer Gesetzesänderung in der Meldung auf neue Materialien hinweisen |
+
+Bei Verordnungen kann die Änderung auch im Boten für Tirol bzw. Verordnungsblatt (VBl. Tirol) statt im LGBl. kundgemacht sein.
 
 ### Auslöser
-- Wöchentlich als geplante Aufgabe „RIS-Prüfung Skill Behindertenhilfe Tirol“ (montags 06:47, Push-Benachrichtigung; eingerichtet 20.11.2026, erweitert 30.12.2026 um künftige Fassungen, Landesseite, Warnhinweise und Prüfprotokoll, am 30.12.2026 außerhalb des Projekts neu angelegt, die alte Aufgabe ist ausgeschaltet; ändert an den Skill-Dateien nur die Warnhinweise)
+- Wöchentlich als geplante Aufgabe „RIS-Prüfung Skill Behindertenhilfe Tirol“ (montags 06:47, Push-Benachrichtigung; eingerichtet 20.11.2026, erweitert 30.12.2026 um künftige Fassungen, Landesseite, Warnhinweise und Prüfprotokoll, am 30.12.2026 außerhalb des Projekts neu angelegt, die alte Aufgabe ist ausgeschaltet; ändert an den Skill-Dateien nur die Warnhinweise und die Quelltexte; am 31.12.2026 auf die einheitliche Logik für alle Quellen umgestellt)
 - Auf Aufforderung, z. B. „Prüfe die RIS-Quellen“
 - Landesseite: etwa einmal im Monat auf Aufforderung im Chat („Prüfe die Landesseite“), solange die geplante Aufgabe sie nicht prüfen kann (siehe „Prüfung 30.12.2026“)
 
 ### Ablauf
 1. Prüfen (nur Metadaten): Je Quelle über den RIS-Connector die Angabe „zuletzt geändert durch LGBl. Nr. …“ abfragen und mit der Spalte „Zuletzt geändert durch“ unten vergleichen. Kein Textvergleich. Bundesrecht mit scope federal, Landesrecht mit scope tirol abfragen; bei Auszügen je Paragraph vergleichen. Zusätzlich künftige Fassungen suchen (entered_force_from ab morgen). Eine ältere Nummer im RIS als in der Tabelle ist keine Änderung (RIS noch nicht konsolidiert).
+   Bei Auszügen zusätzlich je Gesetz nach Paragraphen suchen, die seit der letzten Prüfung neu in Kraft getreten sind oder künftig in Kraft treten (entered_force_from), auch außerhalb des Auszugs. Haben sie einen Bezug zu Menschen mit Behinderungen oder zu einer hinterlegten Stelle (v. a. TMSG bei der Umsetzung des SH-GG, SH-GG), nur melden, keinen Warnhinweis setzen, außer eine hinterlegte Bestimmung wird dadurch ersetzt.
+   Ausgangsbetrag: im Landesrecht nach dem Titel „Ausgangsbetrages“ suchen; eine Verordnung für ein weiteres Jahr oder eine Änderung der Anlage ist eine Änderung.
 2. Keine Änderung: Nur „Zuletzt geprüft“ unten aktualisieren.
-3. Änderung: Inkrafttretensdatum der Novelle feststellen. Alle Paragraphen der Quelle als RTF über ogd.ris.bka.gv.at herunterladen (Dokumentnummern über den Connector, Suche mit law_id), zu einer Word-Datei zusammenführen. Den Quelltext in `quellen/` (Spalte „Quelltext“ unten) vollständig durch die neue Fassung ersetzen, Dokumentkopf (Fassung, Abrufdatum) anpassen und committen. Dateiname bleibt gleich; die bisherige Fassung bleibt in der Git-Historie. Rückfall ohne Domain-Freigabe: Wortlaut über den Connector abrufen.
+3. Änderung: Inkrafttretensdatum der Novelle feststellen. Künftige Fassung: nur Warnhinweis, Quelltext erst ab Inkrafttreten ersetzen. Bei vollständig hinterlegten Quellen alle Paragraphen als RTF über ogd.ris.bka.gv.at herunterladen (Dokumentnummern über den Connector, Suche mit law_id), zu einer Word-Datei zusammenführen. Den Quelltext in `quellen/` (Spalte „Quelltext“ unten) vollständig durch die neue Fassung ersetzen, Dokumentkopf (Fassung, Abrufdatum) anpassen und committen. Dateiname bleibt gleich; die bisherige Fassung bleibt in der Git-Historie. Rückfall ohne Domain-Freigabe: Wortlaut über den Connector abrufen.
+   - Auszüge: nur die geänderten Paragraphen ersetzen, im selben Umfang wie bisher (bei Teilauszügen dieselben Absätze; Hinweise wie „nur Abs. 1“ und Anmerkungen beibehalten). Text mit `pflege/ris2md.py` aus der RIS-HTML-Datei erzeugen. Im Dokumentkopf Fassung, Inkrafttreten und Abrufdatum des Paragraphen anpassen. Lässt sich der bisherige Umfang nicht eindeutig zuordnen (Paragraph aufgehoben, Absätze neu nummeriert): nicht ersetzen, melden.
+   - Anlagen (Leistungs-Verordnung, Ausgangsbetrag): In der konsolidierten Fassung ohne Text. Link zur PDF auf der ELI-Seite des LGBl. (`https://www.ris.bka.gv.at/eli/lgbl/TI/JJJJ/Nr/JJJJMMTT`), Abruf über `https://ogd.ris.bka.gv.at/Dokumente/LgblAuth/…`. Struktur (Überschriften, Tabellen) der bisherigen Datei übernehmen.
+   - Wortabgleich ist Pflicht: Alle Wörter und Zahlen des amtlichen Texts müssen im Quelltext in derselben Reihenfolge vorkommen. Bei Abweichung nicht ersetzen, melden.
 4. Dokumentkopf mit maßgeblicher Fassung: „Fassung: zuletzt geändert durch LGBl. Nr. [Nr]/[Jahr] · abgerufen am TT.MM.JJJJ“.
 Werkzeug: Skript `pflege/build_docx.py` baut aus den RIS-HTML-Dateien eine Word-Datei (inkl. Betragsaufzählungen und Tabellen), die dann mit pandoc in Markdown umgewandelt wird. Anlagen-Dokumente ohne Text nicht mit einlesen. Danach immer Vollständigkeit prüfen: alle Wörter der RIS-Texte müssen im Quelltext vorkommen (Lehre aus 20.11.2026: Absätze ohne Absatznummer wurden anfangs übersehen).
 5. Tabelle unten aktualisieren; Stefan benachrichtigen mit: Quelle, neue LGBl.-Nummer, Inkrafttreten, voraussichtlich betroffene Skill-Dateien.
 6. Warnhinweis sofort setzen, ohne Freigabe (Entscheidung sts, 30.12.2026): `python3 pflege/warnhinweis.py setzen "[Quelle]" "[geändert durch …, in Kraft ab …; betrifft …]"`, danach `sh pflege/build_weitergabe.sh`. Der Hinweis steht in SKILL.md und start.md und wird bei passenden Fragen weitergegeben. Nach dem Einarbeiten entfernen: `python3 pflege/warnhinweis.py entfernen "[Quelle]"`.
-7. Alle übrigen Änderungen an Skill-Dateien erst nach Freigabe (Ablauf bei neuen Quellen).
+7. Alle übrigen Änderungen an Skill-Dateien erst nach Freigabe (Ablauf bei neuen Quellen). Das gilt auch für die Fassungsangaben in SKILL.md und references/quellen.md.
 8. Jeder Lauf hängt eine Zeile an `pflege/pruefprotokoll.csv` an (Datum, Uhrzeit, RIS, Land, Ergebnis). Fehlt für eine Woche die Zeile, ist der Lauf nicht vollständig durchgelaufen.
 
 Landesseite: Vergleich mit `pflege/landesseite_stand.csv` (Seiten „Anlagen zur TTHG-Leistungs-Richtlinie“ = anlagen-rl, „Rechtliche Grundlagen“ = grundlagen; nur Dateinamen und angezeigte Größe). Neue, fehlende oder umbenannte Datei bzw. andere Größe: melden und Warnhinweis „möglicherweise neue Fassung beim Land Tirol“ setzen; die Vergleichsdatei erst nach Prüfung durch Stefan anpassen.
+
+Richtlinien des Bundes (seit 31.12.2026): dieselbe Vergleichsdatei, Seite bund-richtlinien = https://www.sozialministerium.gv.at/Ministerium/Rechtliches-und-Foerderungen/Foerderungen-und-Richtlinien.html. Im Cloud-Browser prüfen; fehlt er, mit WebFetch (liefert teils eine Monate alte Kopie, Datum der Kopie melden). Dort steht bei der Persönlichen Assistenz am Arbeitsplatz noch die alte Fassung vom 01.04.2021, die Berufsausbildungsassistenz fehlt; für diese beiden zählt, ob ein neuer Eintrag erscheint oder sich der alte ändert. Die Seite des Sozialministeriumservice mit der geltenden Fassung der Persönlichen Assistenz (01.11.2024) war am 31.12.2026 mit WebFetch nicht abrufbar.
 
 ### Voraussetzungen
 - Schreibzugriff auf das GitHub-Repo sts-ibk/skill_behindertenhilfe_tirol (GitHub-Connector mit installierter Claude GitHub App)
@@ -187,11 +214,12 @@ Landesseite: Vergleich mit `pflege/landesseite_stand.csv` (Seiten „Anlagen zur
 | TTHG-Leistungs-Verordnung (nur Paragraphen; Anlagen 1–21 nicht im RIS) | 20000963 | LGBl. Nr. 35/2026 | verordnungen/leistungs-vo.md | 30.12.2026 |
 | GuKG (Bundesrecht; nur §§ 3a, 3c, 5, 14, 15, 83, 83a je Paragraph prüfen) | 10011026 | §§ 3a, 5, 15, 83, 83a: BGBl. I Nr. 109/2024; § 3c: BGBl. I Nr. 59/2018; § 14: BGBl. I Nr. 75/2016 | gesetz/gukg-auszug.md | 30.12.2026 |
 | FLAG (Bundesrecht; nur §§ 2, 6, 8, 10, 12a, 14 je Paragraph prüfen; Beträge in § 8 jährlich) | 10008220 | § 2: BGBl. I Nr. 84/2026; §§ 6, 8: BGBl. I Nr. 25/2025; § 10: BGBl. I Nr. 50/2015; § 12a: BGBl. I Nr. 152/2002; § 14: BGBl. I Nr. 135/2022 | gesetz/flag-auszug.md | 30.12.2026 |
-| ASVG (Bundesrecht; nur § 8 Abs. 1 Z 3 lit. m, §§ 123, 252, 255, 273 je Paragraph prüfen) | 10008147 | § 8: BGBl. I Nr. 14/2026; § 123: BGBl. I Nr. 105/2025; § 252: BGBl. I Nr. 106/2024; § 255: BGBl. I Nr. 162/2015; § 273: BGBl. I Nr. 122/2011 | gesetz/asvg-auszug.md | 30.12.2026 |
+| ASVG (Bundesrecht; nur § 8 Abs. 1 Z 3 lit. m, §§ 123, 137, 151, 154, 252, 255, 273 je Paragraph prüfen) | 10008147 | § 8: BGBl. I Nr. 14/2026; § 123: BGBl. I Nr. 105/2025; § 137: BGBl. I Nr. 156/2004; § 151: BGBl. I Nr. 145/2003; § 154: BGBl. I Nr. 67/2001; § 252: BGBl. I Nr. 106/2024; § 255: BGBl. I Nr. 162/2015; § 273: BGBl. I Nr. 122/2011 | gesetz/asvg-auszug.md | 30.12.2026 |
 | ABGB (Bundesrecht; nur § 231) | 10001622 | BGBl. I Nr. 15/2013 | gesetz/abgb-auszug.md | 30.12.2026 |
-| TMSG (nur §§ 2, 5a–5e, 15–18, 23 je Paragraph prüfen; SH-GG-Umsetzung beachten) | 20000455 | überwiegend LGBl. Nr. 38/2026; § 16: LGBl. Nr. 52/2017; § 17: LGBl. Nr. 16/2025; § 23: LGBl. Nr. 205/2021 | gesetz/tmsg-auszug.md | 30.12.2026 |
-| SH-GG (Bundesrecht; nur §§ 3, 5, 5a, 6, 6a, 7, 9, 10 je Paragraph prüfen; RIS am 30.12.2026 noch ohne die Novelle) | 20010649 | BGBl. I Nr. 148/2026 | gesetz/sh-gg-auszug.md | 30.12.2026 |
+| TMSG (nur §§ 2, 5a–5e, 15–18, 23 je Paragraph prüfen; SH-GG-Umsetzung beachten) | 20000455 | überwiegend LGBl. Nr. 38/2026; § 16: LGBl. Nr. 52/2017; § 17: LGBl. Nr. 16/2025; § 23: LGBl. Nr. 205/2021 | gesetz/tmsg-auszug.md | 31.12.2026 |
+| SH-GG (Bundesrecht; nur §§ 3, 5, 5a, 6, 6a, 7, 9, 10 je Paragraph prüfen) | 20010649 | BGBl. I Nr. 148/2026 | gesetz/sh-gg-auszug.md | 31.12.2026 |
 | Verordnung nach § 15 Abs. 2 TMSG | 20001009 | § 1: LGBl. Nr. 44/2026; §§ 2–6: Stammfassung LGBl. Nr. 21/2025 | verordnungen/tmsg-vo-nicht-anrechenbare-leistungen.md | 30.12.2026 |
+| Ausgangsbetragsverordnungen nach § 5a Abs. 2 TMSG (jedes Jahr neue Gesetzesnummer; Titelsuche „Ausgangsbetrages“) | 2027: 20001083; 2026: 20001042 | 2027: LGBl. Nr. 105/2026; 2026: LGBl. Nr. 46/2026 | verordnungen/tmsg-vo-ausgangsbetrag.md | 31.12.2026 |
 | AlVG (Bundesrecht; nur §§ 7, 8, 81 [Abs. 17] je Paragraph prüfen) | 10008407 | § 7: BGBl. I Nr. 28/2020; § 8: BGBl. I Nr. 174/2023; § 81: BGBl. I Nr. 25/2025 | gesetz/alvg-auszug.md | 30.12.2026 |
 | AMSG (Bundesrecht; nur § 38a) | 10008905 | BGBl. I Nr. 174/2023 | gesetz/amsg-auszug.md | 30.12.2026 |
 | UN-BRK (Staatsvertrag; nur Art. 3, 19) | 20006062 | BGBl. III Nr. 105/2016 | gesetz/un-brk-auszug.md | 30.12.2026 |
@@ -205,17 +233,22 @@ Umwandlung der RIS-Paragraphen: `pflege/ris2md.py datei.html` (RIS-OGD-HTML eine
 
 ### Anlagen zur TTHG-Leistungs-Verordnung (Abgleich)
 
-Die Anlagen werden von Stefan manuell von PDF in Word umgewandelt; Claude wandelt sie in Markdown um und legt sie in `quellen/verordnungen/` ab; ihr Text wird nicht automatisch ersetzt. Geprüft wird nur, ob jede hochgeladene Anlage zur geltenden Verordnung passt.
+Bis 31.12.2026 wandelte Stefan die Anlagen manuell von PDF in Word um, Claude legte sie als Markdown in `quellen/verordnungen/` ab. Seither gilt die einheitliche Logik: Bei einer Änderung im RIS wird der Quelltext aus der PDF der Kundmachung ersetzt, wenn der Wortabgleich gelingt; sonst liefert Stefan eine Word-Fassung.
 
 - Prüfmerkmal: Kopfzeile der Anlage (Word bzw. Quelltext) „Tir. LGBl. – Kundgemacht am … – Nr. …“ gegen die RIS-Metadaten der jeweiligen Anlage („zuletzt geändert durch LGBl. Nr. …“; im RIS ist jede Anlage ein eigenes Dokument ohne Text).
-- Wöchentlich mitprüfen: Ändert sich die LGBl.-Nummer einer Anlage im RIS, Stefan melden, welche Anlagen neu umzuwandeln sind (Nummer, Titel, neue LGBl.-Nummer, Inkrafttreten). Keine Dateien ändern.
+- Wöchentlich mitprüfen: Ändert sich die LGBl.-Nummer einer Anlage im RIS, Warnhinweis setzen, Quelltext nach obiger Regel ersetzen und Stefan melden (Nummer, Titel, neue LGBl.-Nummer, Inkrafttreten, ob ersetzt oder umzuwandeln).
 - Bei neu hochgeladenen Anlagen: Kopfzeile gegen RIS prüfen und Ergebnis melden; passt sie nicht, ist es eine alte Fassung.
-- Anlagen zur TTHG-Leistungs-Richtlinie: nicht im RIS, kein automatischer Abgleich.
+- Anlagen zur TTHG-Leistungs-Richtlinie: nicht im RIS, Abgleich über die Landesseite.
 
 | Anlagen | RIS: zuletzt geändert durch | in Kraft seit | Kopfzeile Quelltexte | Zuletzt geprüft |
 |---|---|---|---|---|
 | 1–20 | LGBl. Nr. 32/2026 | 01.05.2026 | Nr. 32 (kundgemacht 30.04.2026) – alle passend | 30.12.2026 |
 | 21 (Gewaltschutz) | LGBl. Nr. 35/2026 | 13.05.2026 | Nr. 35 (kundgemacht 12.05.2026) – passend | 30.12.2026 |
+
+### Umstellung 31.12.2026 (Auftrag sts: „überall für alle Quellen dieselbe Logik“)
+- Anlass: Frage, ob TMSG und SH-GG gleich behandelt werden wie das TTHG. Bisher wurden Auszüge und Anlagen nur gemeldet, nicht ersetzt.
+- Lücken geschlossen: §§ 137, 151, 154 ASVG fehlten in der Prüftabelle (seit 14.12.2026 im Auszug; geprüft, unverändert); Ausgangsbetragsverordnungen neu als Quelltext und in der Prüftabelle; Richtlinien des Bundes neu im Seitenvergleich; RIS-Link zum SH-GG in quellen.md; eigene Zeilen für TMSG-Wortlaut und Ausgangsbetrag in start.md.
+- SH-GG: Die Novelle BGBl. I Nr. 148/2026 ist seit 31.12.2026 in der konsolidierten Fassung im RIS (in Kraft seit 30.12.2026). Auszug Wort für Wort verglichen, keine Abweichung.
 
 ### Prüfung 30.12.2026 (Auftrag sts)
 - Alle Quellen der Tabelle und Anlagen 1–21 am RIS geprüft: keine Änderung; bis Ende 2028 ist für die ausgewerteten Paragraphen auch keine künftige Fassung vorgemerkt (SH-GG-Novelle im RIS noch nicht konsolidiert). LGBl. Tirol seit 20.11.2026 durchgesehen: einschlägig nur LGBl. Nr. 105/2026 (Ausgangsbetrag 2027, bereits vermerkt).
@@ -253,7 +286,7 @@ Aktualitätsprüfung: `zum_weitergeben/stand.txt` („Version · Stand“ aus de
 
 Start per Link (Variante 1, seit 30.12.2026, Vorgabe sts, im Test): Einstieg für alle ist `start.md` im Hauptordner, verschickt als https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md mit einem Startsatz. Die KI führt Schritt für Schritt durch den Start; dauerhafte Einrichtung (Projekt, Skill-ZIP) erst nach einigen Fragen. Dateiname nicht ändern (verschickte Links). Kurz halten: nur Ablauf, Kernregeln und Themenverzeichnis.
 - Prüfwörter: Wort 1 in der letzten Zeile von `start.md`, Wort 2 in der letzten Zeile von `references/glossar.md`; beide müssen dort die letzte Zeile bleiben. Die Anwenderin vergleicht sie mit der Einladung. Bei Änderung auch den Einladungstext anpassen. `build_weitergabe.sh` entfernt Wort 2 aus ZIP und Gesamt-Markdown.
-- Eigene Zeilen im Themenverzeichnis haben auch die EB zum TTHG, die EB zur TMSG-Novelle und die Materialien zum SH-GG (seit 30.12.2026, Fassung /11). Bei jeder Änderung Fassungsnummer und `?v=` in `start.md` gemeinsam hochzählen, ebenso `?v=` im Einladungstext unten.
+- Eigene Zeilen im Themenverzeichnis haben auch die EB zum TTHG, die EB zur TMSG-Novelle und die Materialien zum SH-GG (seit 30.12.2026, Fassung /11), der Wortlaut des TMSG und der Ausgangsbetrag (seit 31.12.2026, Fassung /17). Bei jeder Änderung Fassungsnummer und `?v=` in `start.md` gemeinsam hochzählen, ebenso `?v=` im Einladungstext unten.
 - Leistungsbeschreibungen (30.12.2026, Fassung /14, Auftrag sts): leistungskatalog.md und lb-eckdaten.md verlinken jede Leistungsbeschreibung direkt; Regel in SKILL.md und start.md, sie bei Fragen zu Inhalt oder Unterschied zu öffnen. Anlass: Testfrage „Unterschied MOBE – PA“ blieb unbeantwortet, obwohl beide hinterlegt sind. Bei neuen oder umbenannten Anlagen Links in beiden Dateien mitpflegen.
 - Neue oder umbenannte Datei in references/: Themenverzeichnis in `start.md` mitpflegen. Ändern sich Kernregeln in SKILL.md, `start.md` abgleichen.
 
@@ -269,7 +302,7 @@ ich habe einen KI-Assistenten zur Tiroler Behindertenhilfe aufgebaut. Er beantwo
 
 So startest du: Öffne einen neuen Chat und kopiere diesen Text hinein:
 
-Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=16 vollständig, führe mich durch den Start und halte dich bei jeder Frage an die Regeln dort.
+Skill Behindertenhilfe Tirol: Lies https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/start.md?v=17 vollständig, führe mich durch den Start und halte dich bei jeder Frage an die Regeln dort.
 
 Die KI nennt dir dann zwei Prüfwörter. Richtig sind: Enzian und Murmeltier. (Bitte nicht mitkopieren.)
 
@@ -318,7 +351,7 @@ Anlass (Hinweis sts, 14.12.2026): Leistungen nach dem TTHG sind von Leistungen a
 - Schnittstellen zu anderen Systemen (Alter, Therapien, berufliche Integration, Gesundheitssystem, Suchterkrankungen): Grundstruktur steht (14.12.2026); offene Punkte je Schnittstelle siehe Abschnitt „Schnittstellen zu anderen Systemen“
 - BEP Behindertenhilfe 2027–2031: Original-Link nachtragen, sobald das Land ihn veröffentlicht
 - Fassungen beim Land prüfen (09.12.2026 aufgefallen): Dateien mit 2025er-Präfix „db…“ (Kostenbeitrags-RL db080725, Kurzzeit-RL db270825, Sozialpädiatrie db270525, Persönliches Budget db280525, Therapien db220525, Schulassistenz db080725) – nur neu hochgeladen oder neuere Fassung als im Skill angegeben? Sucht-Richtlinie liegt in zwei Dateien vor (Seite Behindertenhilfe: db170725_Sucht-Richtlinie.pdf; Seite Psychosoziale Versorgung: Suchtrichtlinie07072020.pdf) – Unterschied prüfen
-- Einkommen: Waisenpension (eigene Krankenversicherung, Ausgleichszulage), SH-GG-Novelle (Tiroler Ausführungsgesetz), Ausgangsbetrag 2027 (LGBl. Nr. 105/2026, Euro-Beträge), „Gehalt statt Taschengeld“ (WU-Studie 2023, Forderungspapier Lebenshilfe Österreich, Ministerratsvortrag 2024) auswerten, Arbeitsübereinkommen AF25 Tirol als Dokument beschaffen
+- Einkommen: Waisenpension (eigene Krankenversicherung, Ausgleichszulage), SH-GG-Novelle (Tiroler Ausführungsgesetz), „Gehalt statt Taschengeld“ (WU-Studie 2023, Forderungspapier Lebenshilfe Österreich, Ministerratsvortrag 2024) auswerten, Arbeitsübereinkommen AF25 Tirol als Dokument beschaffen
 - Die als Quelltext vorhandenen Richtlinien einarbeiten (Sozialpädiatrische Versorgung, Persönliches Budget, Sucht; Förder-Richtlinie nur noch Fördertatbestände und Beträge)
 - Widerspruch klären: Förderformular „kein Rechtsanspruch“ auf Leistungen der diversen Kostenträger vs. § 2 Abs. 3 TTHG (Rechtsanspruch auf Zuschüsse dem Grunde nach). Im Skill derzeit beide Stellen nennen, nicht auflösen (14.12.2026)
 - Praxis Förderungen: Wie werden Anträge zwischen Einreichstellen weitergeleitet und Anteile aufgeteilt? (Wissensstand Fachperson einholen)
