@@ -1,6 +1,6 @@
 # Glossar Behindertenhilfe Tirol
 
-Stand: 30.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 31.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 ## Grundbegriffe (TTHG)
 
@@ -75,6 +75,8 @@ Stand: 30.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - „Arbeitsfähig bis 25“ (AF25): Initiative von AMS, Sozialministeriumservice und Ländern seit 01.01.2024; bis 25 keine Untersuchung der Arbeitsfähigkeit, Teilnahme freiwillig; Perspektivenplan: Empfehlung des Jugendcoachings (Angebot von AMS bzw. Sozialministeriumservice, Tagesstruktur oder therapeutische Maßnahme)
 - „Kindstatus“: Bild aus der Praxis, kein Rechtsbegriff – nicht selbsterhaltungsfähige Menschen mit Behinderungen behalten lebenslang Unterhaltsanspruch gegen die Eltern, Familienbeihilfe, Mitversicherung und ggf. Waisenpension
 - Erhöhte Familienbeihilfe: Familienbeihilfe samt Erhöhungsbetrag für erheblich behinderte Kinder (§ 8 Abs. 4, 5 FLAG); gilt bei vielen Anträgen als Nachweis einer Behinderung; kein Einkommen
+- Behindertenpass (§§ 40–46 BBG): amtlicher Ausweis des Sozialministeriumservice ab einem Grad der Behinderung von 50 %; Nachweis u. a. für Zuschlag und Freibetrag in der Mindestsicherung (§§ 2 Abs. 8, 15 Abs. 3 TMSG); ≠ Feststellung als begünstigte Behinderte (§ 14 BEinstG), ≠ dauernde Selbsterhaltungsunfähigkeit (§ 8 Abs. 6 FLAG) → `references/einkommen.md`
+- Unterstützungsfonds für Menschen mit Behinderung (§§ 22–27 BBG): Geldleistung des Bundes in sozialer Notlage, z. B. für Wohnraumadaptierung; kein Rechtsanspruch; ≠ Förderungen nach § 20 TTHG → `references/schnittstellen.md`
 - Mitversicherung (Angehörigeneigenschaft, § 123 ASVG), Waisenpension (§ 252 ASVG)
 - Mindestsicherung (TMSG) = in Tirol die Sozialhilfe nach dem Sozialhilfe-Grundsatzgesetz (SH-GG, Grundsatzgesetz des Bundes, novelliert mit BGBl. I Nr. 148/2026, in Tirol noch nicht umgesetzt → `references/einkommen.md`); Bemessungsgrundlage, Ausgangsbetrag, Zuschlag (§ 5d), stationärer Satz (§ 5b Abs. 2), Haushaltsgemeinschaft (§ 2 Abs. 4), Klagsverpflichtung (umgangssprachlich für die Pflicht, Unterhalt gegen die Eltern zu verfolgen, § 17)
 - Haushaltsgemeinschaft (§ 2 Abs. 4 TMSG, § 5 Abs. 2 SH-GG): mehrere in einer Wohneinheit oder Wohngemeinschaft lebende Personen, soweit gemeinsame Wirtschaftsführung nicht ausgeschlossen werden kann; Folge: niedrigere Sätze und Deckelung in der Mindestsicherung. Im Wohnhaus (Wohngemeinschaften von Einrichtungen der Teilhabe) besteht keine; bei den Eltern „jedenfalls“; bei mobil begleiteten Wohngemeinschaften keine, wenn jede Person vollständig für sich allein wirtschaftet (EB zu § 2 TMSG) (→ `references/einkommen.md`, Haushaltsgemeinschaft nach Wohnform). ≠ gemeinsamer Haushalt (Anrechnung des Einkommens Unterhaltspflichtiger, § 18 Abs. 2 TMSG; Kostenbeitrag, § 23 Abs. 3 TTHG)
@@ -88,6 +90,7 @@ Stand: 30.12.2026. Generisches Femininum. „EB“ = Erläuternde Bemerkungen zu
 - Persönliche Assistenz am Arbeitsplatz: zwei Leistungen gleichen Namens – BBA nach § 11 Abs. 2 lit. h TTHG (nur mit Inklusiver Arbeit) und PAA des Sozialministeriumservice nach Richtlinie; immer angeben, welche gemeint ist (→ Sprachregel 14 in SKILL.md)
 - Assistenz-Servicestelle: Trägerorganisation, über die die PAA des Sozialministeriumservice organisiert wird (mindestens eine je Bundesland, PAA-Richtlinie)
 - Assistenzkonferenz: regionale Begleitgruppe des Sozialministeriumservice je Bundesland zur PAA, in der u. a. das Land vertreten sein soll; berät, genehmigt nicht (PAA-Richtlinie)
+- Schlichtung ist mehrdeutig: (1) Schlichtungsstelle nach §§ 36, 37 TTHG – für bestimmte Leistungen der Privatwirtschaftsverwaltung (§ 5 Abs. 1 lit. a, b, c, h) und das persönliche Budget (§ 15 Abs. 1 lit. f), verpflichtend vor dem Gerichtsweg; (2) Schlichtungsverfahren beim Sozialministeriumservice – Diskriminierung wegen einer Behinderung nach dem Behindertengleichstellungsrecht des Bundes, kostenfrei, ohne Behindertenpass möglich (Webquelle, Abruf 31.12.2026: https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/gleichstellung/schlichtung.html). Immer angeben, welche gemeint ist
 - Integrativer Betrieb: Unternehmen nach § 11 BEinstG mit geförderten Arbeitsplätzen für begünstigte Behinderte (im Skill nur erwähnt)
 
 ## Begriffe aus den Bedarfs- und Entwicklungsplänen (keine Rechtsbegriffe)

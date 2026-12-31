@@ -1,6 +1,6 @@
 # Schnittstellen zu anderen Systemen
 
-Stand: 15.12.2026. **Im Aufbau:** Die Abschnitte sind noch nicht vollständig ausgearbeitet; was fehlt, steht jeweils unter „Noch nicht im Skill“. Generisches Femininum; Zitate in Originalschreibweise. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
+Stand: 31.12.2026. **Im Aufbau:** Die Abschnitte sind noch nicht vollständig ausgearbeitet; was fehlt, steht jeweils unter „Noch nicht im Skill“. Generisches Femininum; Zitate in Originalschreibweise. „EB“ = Erläuternde Bemerkungen zum TTHG (Stammfassung 2018), Auslegungshilfe.
 
 Leistungen nach dem TTHG sind von Leistungen anderer Systeme abzugrenzen. Diese Datei stellt die anderen Systeme nur so weit dar, wie es für die Abgrenzung nötig ist. Bereits ausgearbeitete Themen stehen in eigenen Dateien und werden hier nur verlinkt.
 
@@ -70,8 +70,23 @@ In dieser Reihenfolge prüfen:
 - **Abgrenzungskriterium:** Förderungen für Hilfsmittel, Kraftfahrzeug und Wohnraum nach § 20 TTHG und der Förder-Richtlinie sind nachrangig (§ 2 Abs. 2 TTHG). Leistungspflichten Dritter werden von der Bemessungsgrundlage abgezogen, auch wenn sie nicht in Anspruch genommen wurden (§ 2 Abs. 5 Förder-Richtlinie). Keine Wahl der Stelle, die mehr zahlt.
 - **Krankenversicherung:** Heilbehelfe (§ 137 ASVG) und Zuschüsse zu Hilfsmitteln nach der Satzung (§ 154 ASVG), jeweils mit Selbstbehalt; dieser entfällt u. a. bei Anspruch auf erhöhte Familienbeihilfe (§ 137 Abs. 4 ASVG) – Quelltext: [ASVG-Auszug](https://raw.githubusercontent.com/sts-ibk/skill_behindertenhilfe_tirol/main/quellen/gesetz/asvg-auszug.md). Unfallversicherung und medizinische Rehabilitation gehen § 154 ASVG vor.
 - **Gemeinsames Antragsformular** und Weiterleitung zur Mitfinanzierung, Berechnung der Landesförderung → `references/antragstellung.md`, Abschnitte „Förderungen nach der Förder-Richtlinie“ und „Vorrang anderer Kostenträgerinnen“.
+- **Unterstützungsfonds für Menschen mit Behinderung (Bund, §§ 22–27 BBG):** Geldleistung für Menschen, die durch ein Ereignis im Zusammenhang mit ihrer Behinderung in eine soziale Notlage geraten sind (§ 22 Abs. 1 BBG); kein Rechtsanspruch (§ 25 Abs. 1). Überschneidet sich mit § 20 TTHG und der Förder-Richtlinie.
+    - Laut [Richtlinien zum Fonds](https://www.sozialministeriumservice.gv.at/dam/jcr:d520bcc5-1e84-41ef-ad04-6a9b2c41c238/richtlinien_u-fonds_aktuell.pdf) (in Kraft seit 01.01.2018; Webquelle, Abruf 31.12.2026, kein Quelltext im Skill): Wohn- und Sanitärraumadaptierung, Treppenlift, Kommunikationshilfsmittel, behinderungsbedingter PKW-Umbau, Assistenzhund; Grad der Behinderung mindestens 50 vH; monatliches Nettoeinkommen höchstens das Doppelte des Ausgleichszulagenrichtsatzes, höher bei Unterhaltspflichten; grundsätzlich höchstens 6.000 Euro und eine Zuwendung je Vorhaben. Zuschüsse anderer Stellen werden bei der Höhe berücksichtigt.
+    - **Reihenfolge beachten:** Beim Fonds ist der Antrag grundsätzlich **vor** Beginn des Vorhabens zu stellen; beim Land genügt er bis 12 Monate danach (§ 15 Abs. 3 Förder-Richtlinie). Wer beide Stellen nutzen will, stellt den Antrag beim Fonds daher vor Beginn; beim Land ist vorab eine vorläufige Förderzusage mit Kostenvoranschlag möglich (§ 17 Förder-Richtlinie).
+    - Zugesagte oder gewährte Beträge des Fonds mindern die Förderung des Landes (§ 2 Abs. 5 Förder-Richtlinie). Ob der Fonds ohne Rechtsanspruch auch als „Leistungspflicht Dritter“ zählt, wenn niemand einen Antrag gestellt hat, regelt die Richtlinie nicht ausdrücklich.
+    - Antrag: https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/finanzielle-unterstuetzung/sonstige-finanzielle-vorteile-und-unterstuetzungen.html
+- **Mobilitätszuschuss – Bund oder Land, nicht beides:**
+
+    | | Bund (Sozialministeriumservice) | Land (§ 5 Förder-Richtlinie) |
+    |---|---|---|
+    | Zweck | Mehrkosten für Fahrten zur Arbeit oder Berufsausbildung mit eigenem Kraftfahrzeug | Fahrten zu privaten Zwecken |
+    | Voraussetzung | Dienstverhältnis, selbständige Tätigkeit über der Geringfügigkeitsgrenze oder Berufsausbildung; Behindertenpass mit Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel“ | gehunfähig; einkommensabhängig |
+    | Ausgeschlossen | wer einen Fahrtkostenzuschuss des Landes erhält | Berufstätige, Lehrlinge, beim AMS Gemeldete, Personen mit Anspruch beim Sozialministeriumservice, vollstationär Untergebrachte |
+    | Höhe | 344 Euro für 2026 | Tabelle in Anhang 3 der Förder-Richtlinie |
+
+    Bund: [Richtlinie Mobilitätsförderungen](https://www.sozialministerium.gv.at/dam/jcr:49d42774-bdce-4a8c-91e4-20b0643334a4/13_RL_Mobilit%C3%A4tsf%C3%B6rderungen_1.11.2022.pdf) (in Kraft seit 01.11.2022) und [Website](https://www.sozialministeriumservice.gv.at/leistungen-fuer/menschen-mit-behinderung/finanzielle-unterstuetzung/mobilitaetsfoerderungen.html), Webquellen, Abruf 31.12.2026. Der Bund fördert außerdem Anschaffung und Umbau eines Kraftfahrzeugs sowie Assistenzhunde, jeweils für Beruf, Ausbildung oder Arbeitssuche.
 - **Abgrenzung zur Pflege:** Pflegeleistungen und Hilfsmittel zur Erleichterung der Pflege fallen nicht unter die Förder-Richtlinie (§ 1); Pflegebetten nur mit ärztlich bestätigter Notwendigkeit (§ 8).
-- **Noch nicht im Skill:** Satzungen und Krankenordnungen der Krankenversicherungsträger (Höchstbeträge, Bewilligung, Gebrauchsdauer); Leistungen der AUVA, der PVA (medizinische Rehabilitation) und des Sozialministeriumservice (Unterstützungsfonds, Zuschüsse bei Berufstätigkeit).
+- **Noch nicht im Skill:** Satzungen und Krankenordnungen der Krankenversicherungsträger (Höchstbeträge, Bewilligung, Gebrauchsdauer); Leistungen der AUVA, der PVA (medizinische Rehabilitation); Richtlinien des Sozialministeriumservice nur als Webquelle, nicht als Quelltext.
 
 ## Suchterkrankungen
 
