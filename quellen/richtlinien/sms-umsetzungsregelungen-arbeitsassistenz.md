@@ -206,7 +206,9 @@ Exemplarisch können hierfür folgende Herausforderungen angeführt werden:
 - Instabilität der Jugendlichen
 - Geringe Frustrationstoleranz und geringer Selbstwert
 - Perspektivenlosigkeit
-- Eingeschränkte Selbstständigkeit (Minderjährigkeit) <!-- S. 17 --> Aufgrund der altersspezifischen Herausforderungen ist es bei Bedarf möglich, dass die Jugendarbeitsassistenz auch aufsuchend (Jugendzentren, etc.) tätig ist. Der ganzheitliche und systemische Ansatz besitzt zentrale und unabdingbare Bedeutung. Zu diesem Zweck wären mit den regionalen Kooperationspartner:innen geeignete Vernetzungsplattformen zu nutzen oder ggf. einzurichten, um einen regelmäßigen persönlichen und inhaltlichen Austausch für eine gute Zusammenarbeit zu gewährleisten.
+- Eingeschränkte Selbstständigkeit (Minderjährigkeit)
+
+<!-- S. 17 --> Aufgrund der altersspezifischen Herausforderungen ist es bei Bedarf möglich, dass die Jugendarbeitsassistenz auch aufsuchend (Jugendzentren, etc.) tätig ist. Der ganzheitliche und systemische Ansatz besitzt zentrale und unabdingbare Bedeutung. Zu diesem Zweck wären mit den regionalen Kooperationspartner:innen geeignete Vernetzungsplattformen zu nutzen oder ggf. einzurichten, um einen regelmäßigen persönlichen und inhaltlichen Austausch für eine gute Zusammenarbeit zu gewährleisten.
 
 Ein wichtiger Teil der Jugendarbeitsassistenz ist die Funktion der Vernetzung und des Case Managements in Zusammenarbeit mit Erziehungsberechtigten und familiärem Umfeld, sozialen und medizinischen Dienstleister:innen, Unternehmen, Behörden, Förderungsgebern und anderen Kooperationspartner:innen.
 
@@ -513,7 +515,9 @@ Erforderlich sind Kenntnisse über relevante rechtliche Grundlagen (Arbeits- und
 - Beratungs- und Coaching-Techniken
 - der Arbeit mit Gruppen
 - Prozesssteuerung
-- Case Management <!-- S. 38 --> Außerdem sollen die Arbeitsassistent:innen über Kenntnisse der Grundlagen der beruflichen Integration, sowie über gendersensible Gesprächs- und Beratungstechniken verfügen. Erforderlichenfalls ist der Nachweis, der für die Tätigkeit eines:einer Arbeitsassistent:in notwendigen Zusatzqualifikation zu erbringen bzw. binnen drei Jahren zu erwerben, falls keine entsprechenden bewerbenden Personen gefunden werden.
+- Case Management
+
+<!-- S. 38 --> Außerdem sollen die Arbeitsassistent:innen über Kenntnisse der Grundlagen der beruflichen Integration, sowie über gendersensible Gesprächs- und Beratungstechniken verfügen. Erforderlichenfalls ist der Nachweis, der für die Tätigkeit eines:einer Arbeitsassistent:in notwendigen Zusatzqualifikation zu erbringen bzw. binnen drei Jahren zu erwerben, falls keine entsprechenden bewerbenden Personen gefunden werden.
 
 ### 10.2 Qualifikationen der Betriebskontakter:innen
 
